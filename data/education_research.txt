@@ -1615,6 +1615,7 @@
 14490 # Nexavo Ltd.
 14512 # Bentley University
 14513 # Des Moines Area Community College
+14518 # Sanford Burnham Prebys Medical Discovery Institute
 14529 # Saint Joseph's University
 14550 # Middlebury College
 14553 # FACULDADES CATOLICAS
@@ -2042,7 +2043,6 @@
 21182 # Opole University
 21274 # State Scientific Enterprise 'United Institute of Informatics Problems of National Academy of Sciences of Belarus' (UIIP NASB)
 21320 # GEANT Vereniging
-21324 # OSRODEK STUDIoW WSCHODNICH IM. MARKA KARPIA W WARSZAWIE
 21506 # Fundação Universidade de Brasília
 21517 # Kennesaw State University
 21520 # Instituto Tecnologico Autonomo de Mexico(ITAM)
@@ -2317,6 +2317,7 @@
 25304 # Universitatea TRANSILVANIA Brasov
 25326 # Constantin Brancoveanu University
 25343 # Coventry University
+25344 # Technofutur TIC ASBL
 25354 # Entidad Publica Empresarial Red.es
 25371 # Keldysh Institute of Applied Mathematics, Russian Academy of Sciences
 25468 # Rzeszow University of Technology
@@ -2661,7 +2662,6 @@
 31249 # Instituto de Empresa, S.L.
 31344 # Joint Stock Company "State Scientific Center of the Russian Federation - Physical and Energy Institute named after A.I. Leipunsky"
 31381 # Wyzsza Szkola Informatyki i Zarzadzania
-31401 # Credito Agricola Servicos - Centro de Servicos Partilhados,ACE
 31492 # UZSCINET
 31575 # National Research University of Electronic Technology
 31646 # Akademia Humanistyczno-Ekonomiczna w Lodzi
@@ -6207,7 +6207,7 @@
 204388 # ZAKLAD DOSKONALENIA ZAWODOWEGO W KATOWICACH
 204437 # Federal Institute of Technology Zurich (ETHZ)
 204505 # Academic Computer Centre CYFRONET AGH
-204515 # Association Crans
+204515 # Association pour l'union des reseaux des residences etudiantes (AURORE)
 204575 # TECHCOLLEGE S/I
 204626 # Modern University College
 204679 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
@@ -6324,6 +6324,7 @@
 211008 # Arturs Lihners
 211013 # Reseau scientifique valaisan (VSnet)
 211072 # MFI INVESTMENTS LIMITED
+211155 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 211218 # KYIV NATIONAL UNIVERSITY OF CONSTRUCTION AND ARCHITECTURE
 211249 # Yildiz Teknik Universitesi
 211258 # Federal state autonomous institution of higher education "Moscow State Institute of International Relations (University)"
@@ -6346,6 +6347,7 @@
 211817 # Wirtschafts- und Sozialwissenschaftliches Rechenzentrum
 211850 # Groupe ESIEA Association declaree
 211870 # Nikolaus Walther
+211941 # UnternehmerTUM GmbH
 212023 # University of Plovdiv "Paisiy Hilendarski"
 212034 # Zezhu Yu
 212058 # Istanbul Bilgi University
@@ -6452,6 +6454,7 @@
 218181 # Technische Universitaet Wien
 218182 # Technische Universitaet Wien
 218183 # Technische Universitaet Wien
+218259 # Ella Alexandrovna Shakhnazarova
 218264 # Universitaet Kassel
 218294 # Meridian Backbone
 218338 # Dominic Grimm

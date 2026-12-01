@@ -1443,7 +1443,7 @@
 5600 # BNW TECHNOLOGY LTD
 5602 # Retelit Digital Services S.p.A.
 5603 # Telekom Slovenije, d.d.
-5604 # TalkTalk Communications Limited
+5604 # Telecomms Remainco Limited
 5605 # NetUSE AG
 5606 # GTS Telecom SRL
 5607 # Sky UK Limited
@@ -1859,7 +1859,7 @@
 6723 # "AS6723" LIMITED LIABILITY COMPANY
 6726 # SWAN, a.s.
 6727 # GTT - EMEA Ltd.
-6728 # TalkTalk Communications Limited
+6728 # Telecomms Remainco Limited
 6730 # Sunrise GmbH
 6731 # MTS PJSC
 6732 # Cyberlink AG
@@ -2700,7 +2700,7 @@
 8580 # MTS PJSC
 8582 # GTT Communications Netherlands B.V.
 8585 # Crnogorski Telekom a.d.Podgorica
-8586 # TalkTalk Communications Limited
+8586 # Telecomms Remainco Limited
 8587 # Infracom Holding B.V.
 8591 # A1 Slovenija telekomunikacijske storitve,d.d.
 8594 # PJSC Rostelecom
@@ -2892,7 +2892,7 @@
 9094 # LYNTIA NETWORKS S.A.
 9098 # Seven Digital Network Services LLC
 9104 # Clio S.R.L
-9105 # TalkTalk Communications Limited
+9105 # Telecomms Remainco Limited
 9110 # "AMT GROUP TELECOM" Limited Liability Company
 9113 # VLANT LLC
 9116 # Partner Communications Ltd.
@@ -3437,6 +3437,7 @@
 10404 # Interactive Classified Network
 10413 # Global Net
 10415 # Vscape International, Inc
+10419 # Globius Systems, LLC
 10423 # STELLAR Broadband
 10424 # CenturyLink Communications, LLC
 10426 # autobahn Internet Solutions
@@ -4228,7 +4229,7 @@
 12700 # Komertsiyno Virobnitcha Firma "VEKTOR" LLC
 12702 # Verizon Nederland B.V.
 12705 # PJSC Rostelecom
-12708 # TalkTalk Communications Limited
+12708 # Telecomms Remainco Limited
 12709 # Melita Limited
 12712 # Elisa Oyj
 12713 # Ote SA (Hellenic Telecommunications Organisation)
@@ -4408,7 +4409,7 @@
 13275 # Megaport (Deutschland) GmbH
 13276 # Telia Cygate Oy
 13280 # Three Ireland (Hutchison) limited
-13285 # TalkTalk Communications Limited
+13285 # Telecomms Remainco Limited
 13289 # Krick Management GmbH trading as iWelt GmbH + Co. KG
 13292 # Willibald Hambammer trading as BK-DAT Electronics e.U.
 13296 # INNOR Ltd.
@@ -5229,7 +5230,7 @@
 16178 # Logosoft , information engineering and Internet providing
 16179 # JSC "ER-Telecom Holding"
 16181 # Merezha LLC
-16185 # MODUM KABEL-TV AS
+16185 # MODUM FIBER AS
 16186 # IP Group AS
 16190 # LIR LLC
 16191 # B.B.Bell SPA
@@ -6075,7 +6076,6 @@
 18699 # Jaguar Communications
 18702 # DEGE NETWORK TECHNOLOGIES LLC
 18704 # T-Systems North America, Inc.
-18710 # Ashton S Williams, Sole Proprietorship
 18712 # Everfast Fiber Networks LLC
 18714 # Rock Solid Networks of Alaska LLC
 18731 # Cityside Fiber
@@ -7957,7 +7957,7 @@
 25328 # HEP-TELEKOMUNIKACIJE d.o.o.
 25335 # NEXT GLOBAL SERVICES L.P.
 25337 # ALL IP DOO
-25346 # TalkTalk Communications Limited
+25346 # Telecomms Remainco Limited
 25349 # Academset Ltd
 25351 # GLOBALCONNECT AS
 25352 # H B H Trade Center v/Henrik Bo Hansen
@@ -8217,7 +8217,6 @@
 26310 # Easley Combined Utilities
 26311 # Ranch WiFi LLC
 26317 # Lisa Communications Ltd
-26318 # PC Mini Tech
 26322 # DIGITAL COMM LINK, INC.
 26327 # Highlands Cable Group
 26328 # Blast Communications Inc.
@@ -8800,6 +8799,7 @@
 28323 # AYKO TECNOLOGIA LTDA
 28328 # NUV BRASIL
 28329 # SAMM TECNOLOGIA E TELECOMUNICACOES S.A
+28330
 28333 # INET SERVICOS DE INTERNET LTDA
 28334 # PROCESS SOLUTIONS TECNOLOGIA DA INFORMAÇÃO LTDA
 28335 # MAXCOMM LTDA EPP
@@ -9572,6 +9572,7 @@
 30922 # MTS PJSC
 30923 # Mlodziezowa Spoldzielnia Mieszkaniowa
 30925 # DELTA Fiber Nederland B.V.
+30928 # ZAO Rubtsovsk
 30929 # GOLEM TECH s.r.o.
 30936 # RENET COM Ltd.
 30950 # Eviny Fiber AS
@@ -9736,7 +9737,7 @@
 31480 # SilverCom.RU Ltd.
 31483 # JSC "ER-Telecom Holding"
 31484 # JSC "ER-Telecom Holding"
-31487 # TalkTalk Communications Limited
+31487 # Telecomms Remainco Limited
 31490 # NetIX Communications JSC
 31494 # JSC "ER-Telecom Holding"
 31495 # HERABIT S.p.A.
@@ -10072,6 +10073,7 @@
 32865 # Montana Opticom, LLC
 32867 # Long Lines Broadband
 32869 # Silver Star Telecom, LLC
+32881 # Server North
 32883 # Logonix Corporation
 32889 # Southwestern Wireless, Inc.
 32890 # Beehive Telephone Company, Inc.
@@ -15085,7 +15087,6 @@
 48276 # IPSvyaz OOO
 48278 # UKRDATAKOM LTD
 48279 # Delta-Net LLC
-48280 # Tom Klein
 48284 # SWU TeleNet GmbH
 48286 # Mavi Net Elektronik iletisim Bil.Hizm.San.ve Tic.Ltd.Sti.
 48288 # EWII Bredbaand A/S
@@ -18866,7 +18867,6 @@
 58757 # Ace Wireless Network Phils. Inc.
 58760 # Finecom Internet services Pvt Ltd
 58762 # Candor infosolution Pvt Ltd
-58763 # Balaji Services
 58764 # Pipetel Communications Pvt Ltd
 58765 # B TEL INTERNET PRIVATE LIMITED
 58766 # VOIP COMMUNICATIONS PVT LTD
@@ -19398,7 +19398,7 @@
 60248 # Sefroyek Pardaz Engineering PJSC
 60252 # "OBIT" Ltd.
 60255 # Internetty Ltd
-60257 # TalkTalk Communications Limited
+60257 # Telecomms Remainco Limited
 60258 # ENGINET LLC
 60259 # Nova hf
 60260 # Media-Live Srl
@@ -22478,7 +22478,7 @@
 134993 # INNOVATIVE INDUSTRIAL DESIGN SERVICES
 134995 # I. ZONE PVT. LTD
 134996 # BSITC PHILS., INC.
-134998 # Green Packet Global Pte. Ltd.
+134998 # GALAXY ONE NETWORK PTE. LTD.
 135000 # Fiber Link BD
 135001 # Mazeda Networks Limited
 135003 # Multan Cable & Internet Services (Pvt) Ltd
@@ -26003,7 +26003,7 @@
 142018 # Kuhelia Dot Net
 142022 # CRYSTAL WATERS FIBRE PTY LTD
 142023 # NEXUS
-142024 # HGC GLOBAL COMMUNICAT IONS (CAMBODIA) COMPANY LIMIT ED
+142024 # HGC Global Communications Limited
 142026 # ISMO Pte. Ltd.
 142028 # Banasreee Dot Net
 142031 # Junaira Network
@@ -26051,6 +26051,7 @@
 142155 # Mkz Online
 142156 # Goti Online
 142157 # Net Zone
+142158 # Fast Net Rajbari
 142162 # King IT Net
 142164 # GoldDoge Computer Technologies & Networks Information Center
 142167 # PT Nasoya Indonesia Group
@@ -26827,7 +26828,6 @@
 149378 # PT Cakrawala Net Nusantara
 149379 # PT Kayangan Media Lombok
 149382 # PT Informasi Digital Terdepan
-149383 # PT Mutiara Cahaya Raya Net
 149385 # PT Agung Network Solution
 149386 # PT Komunikasi Cepat Indonesia
 149387 # PT Internet Pedia Indonesia
@@ -27204,7 +27204,6 @@
 149988 # I Logistic
 149991 # THREE SIXTY BROADBAND INTERNET SERVICE
 149994 # Rego Communications Ltd
-149995 # Saadid bd Trusted Net
 150000 # Data-Beam Business Solution
 150001 # Sixty Four Networks Limited.
 150002 # R.K. Technology
@@ -27543,6 +27542,7 @@
 150561 # AIRNET WIFI
 150562 # NRH TELECOM PRIVATE LIMITED
 150563 # TECH BHARATH
+150565 # BITS AND BYTE COMMUNICATIONS PVT LTD
 150566 # EXPONAIR TECHNOLOGIES PRIVATE LIMITED
 150568 # S V COMMUNICATIONS
 150569 # WORLDWIDE FIBER
@@ -27707,7 +27707,6 @@
 150928 # PT Inti Semesta Patriot
 150929 # PT. IMTEL SINERGI UTAMA
 150931 # PT Denta Sejahtera Group
-150932 # PT Bayu Group Nusantara
 150933 # PT Cmdj Network Solution
 150934 # PT Hard Work Media Data Trans
 150936 # PT RECONET SEMESTA INDONESIA
@@ -28081,13 +28080,13 @@
 151729 # SWIFTIFY PRIVATE LIMITED
 151731 # GENX BROADBAND SERVICES PVT LTD
 151732 # ONREMOTE TELECOM PRIVATE LIMITED
+151735 # Joy Computers Private Limited
 151736 # MANNDESHI GURU NET PRIVATE LIMITED
 151737 # Kaushal Chilwal Network Pvt Ltd
 151741 # VORTEX NETWORKS PRIVATE LIMITED
 151742 # SKY2HOME ENTERPRISES PRIVATE LIMITED
 151744 # YNET BROADBAND SERVICES PRIVATE LIMITED
 151745 # DAVA TELECOM PRIVATE LIMITED
-151746 # Uv Enterprises
 151747 # Parvez Cable Internet Broadband Private Limited
 151749 # Virtel Communications Private Limited
 151750 # K-anandraj Inet Solutions Private Limited
@@ -28277,7 +28276,6 @@
 152157 # EFFECTIVE TELE SERVICES PRIVATE LIMITED
 152160 # Geniousnet Bangladesh
 152163 # FUTURE DOT NET
-152165 # IoT Innovation Technologies Company Limited
 152168 # A1 Network
 152169 # Neptune Internet
 152172 # PSALMS CABLE, INC.
@@ -28494,7 +28492,6 @@
 152609 # Yu Feng Development Co., Ltd.
 152615 # Chummy Technology Ltd.
 152619 # Very Fast Network LTD
-152623 # Woquan Technology Co., Ltd.
 152625 # MewoKe Technology Ltd
 152626 # Cloudbase Network CORP.
 152630 # PT RAJABI NETWORK SARABAKAWA
@@ -28618,7 +28615,6 @@
 152833 # PT Tuxsindo Cyber Networks
 152835 # PT Tiga Media Solusi
 152836 # PT Ganesha Data Nusantara
-152837 # PT METTA UNIVERSAL NETWORK
 152838 # PT RAJA FIBER INDONESIA
 152839 # PT Seeplus Media Transformasi
 152840 # PT Bening Artha Lintas Data
@@ -28659,7 +28655,6 @@
 152940 # TTC TELECOM SERVICE TRADING INVESTMENT COMPANY LIMITED
 152959 # GKIN COMPANY LIMITED
 152969 # Kim Ky Nam Digital Technology Solutions Company Limited
-152979 # Vietservice Technology Company Limited
 152981 # VNC NIX COMPANY LIMITED
 152995 # The Phong Telecommunications Technology Service & Trading Company Limited
 153031 # Huy Hoang Phat Telecommunications Company Limited
@@ -29209,6 +29204,7 @@
 154139 # SNNET INTERNET SERVICES PRIVATE LIMITED
 154140 # FAST GO FAST FIBER PRIVATE LIMITED
 154141 # PT Satu Jaringan Nasional
+154143 # PT AZWAR DIGITAL NETWORKS
 154145 # PT Andika Media Data
 154146 # PT Global Asta Systelematika
 154148 # bNet Limited
@@ -29356,6 +29352,7 @@
 154423 # PT Java Selebes Network
 154424 # Jrev IT Solutions
 154425 # Hardwork Cable and Internet Services Pvt Ltd
+154427 # PT Digital Unique Indonesia
 154428 # PT Suhat Dirobean Bersaudara
 154429 # JAPTECH ELECTRONIC IT SOLUTIONS
 154430 # PT Abel Multi Network
@@ -29438,6 +29435,7 @@
 154563 # Xpacs's IT Solutions
 154564 # ISPL TELEINFRA PRIVATE LIMITED
 154566 # Prime Networks
+154567 # NET INFOTECH SYSTEM PRIVATE LIMITED
 154569 # Speed Net Services@Cyber Cafe
 154571 # ZENFIBER BROADBAND SERVICES PRIVATE LIMITED
 154572 # Light Moon Networks - Business Broadband
@@ -29567,6 +29565,7 @@
 154778 # PT JAVVARA TECHNOLOGY SOLUTIONS
 154780 # FFN
 154785 # XEONFIBER TECHNOLOGY PRIVATE LIMITED
+154786 # Takerhat iT
 154788 # PT Delta Guna Nusantara
 154789 # PT INDAH MEDIA TECH
 154790 # PT Optima Satu Solusi
@@ -29775,6 +29774,8 @@
 155127 # PT Meidia Fast Network
 155129 # PT Netlink Mega Persada
 155130 # Smile IT & Broadband Service
+155135 # PT SAUDARA SUMBER DATA MADURA
+155147 # PT Sahabat Digital Telekomunikasi Indonesia
 196608 # INTERNET AG Global Network
 196609 # PCS Professional Communication Systems GmbH
 196610 # DE-CIX Management GmbH
@@ -30003,7 +30004,6 @@
 197295 # TARNOBRZESKA SPOLDZIELNIA MIESZKANIOWA W TARNOBRZEGU
 197296 # United Networks SE
 197298 # Multifunctional Telecommunications Systems LTD
-197300 # JAROSLAW JANCZAK trading as FHUP "TURBO"
 197301 # Parknet F.M.B.A.
 197304 # Dilis Grup EOOD
 197305 # Bilad Al-Rafidain Company for Informatics and Communications Services Ltd
@@ -30613,7 +30613,7 @@
 199150 # Excedo Networks AB
 199151 # MAGIS-MEDIANET Jacek Krzciuk
 199162 # Wifinetcom srl
-199164 # TalkTalk Communications Limited
+199164 # Telecomms Remainco Limited
 199170 # DIDWW Ireland Limited
 199173 # TechnoLux Ltd.
 199181 # Orakom S.r.l.
@@ -30640,7 +30640,7 @@
 199270 # HASHIKMA NGN International Communications 015LTD
 199275 # SARL IPSET
 199276 # Tele.Co.Albania SHPK
-199283 # STRUCTURED COMMUNICATIONS LIMITED
+199283 # Southern Communications Ltd
 199284 # Thueringer Netkom GmbH
 199286 # Abtec Network Systems LTD
 199287 # First Telecom Ltd
@@ -30803,6 +30803,7 @@
 199749 # Orange Business Services SA
 199752 # Go-Trex Holding BV
 199762 # Adita Tarkono Putra
+199767 # Pinjia Zhao
 199770 # IQNET COMMUNICATIONS LLC
 199771 # Stadtwerke Weinheim GmbH
 199774 # CYBERNET Renata Kasperczyk
@@ -31013,7 +31014,6 @@
 200482 # nexserv GmbH
 200483 # "Eneva" Ltd
 200485 # Nass Al Iraq for trading, general contracting, technical solutions, internet services and communications services Limited Liability Company
-200489 # Arkya Networks SAS
 200491 # goetel GmbH
 200494 # ME BRIDGE TELECOM FZCO
 200495 # Free Telecom Communication Services LTD
@@ -31498,6 +31498,7 @@
 202047 # BREAK FREE TELECOM SL
 202050 # STIMO.NET SP. Z O.O.
 202052 # CTS Group Ltd
+202055 # Qemat Al-Wasat Company
 202058 # Ekaterinburg-2000 LLC
 202061 # Domowy Serwis Komputerowy Piotr Chrobot
 202067 # Advantex Network Solutions Ltd
@@ -31536,7 +31537,6 @@
 202152 # Mediacare Spa
 202158 # Tele Satelite De Mazarron SL
 202160 # MBS Vision Ltd.
-202163 # AL TAREK ENERGY SPC
 202164 # Netcube LLC
 202169 # AVATEL TELECOM, SA
 202170 # DSTELECOM, S.A.
@@ -31847,7 +31847,7 @@
 203043 # Tirastel GmbH
 203044 # Telepatiya Ltd
 203052 # Infracom Communications AB
-203056 # TalkTalk Communications Limited
+203056 # Telecomms Remainco Limited
 203058 # TIMS Systemes SAS
 203059 # Consorzio Energetico Val Venosta Soc. Coop.
 203061 # UAB code200
@@ -32582,6 +32582,7 @@
 205254 # Valeen for General trading, Internet Services and Information Technology / Ltd
 205257 # Wojewodzka Stacja Sanitarno-Epidemiologiczna w Rzeszowie
 205260 # Wolnet SRL
+205261 # STARROKETS LLC
 205262 # Free Technologies Excom S.L.
 205264 # RocketNet Ltd.
 205268 # Diomar sp. z o.o.
@@ -33208,6 +33209,7 @@
 207146 # Netikom SRL
 207147 # Nexera SAS
 207149 # Julien Sansonnens
+207152 # Gardio AB
 207153 # Stream-iT, s.r.o.
 207154 # PE Luseya Plyus
 207156 # LAITO Sp. Z O. O.
@@ -33440,6 +33442,7 @@
 207897 # Gostaresh Ertebat Azin Kia Company PJSC
 207898 # Meganet Tel LLC
 207903 # Greenet Netwerk BV
+207905 # Uania srl
 207906 # VERITA NETWORKS SOCIEDAD LIMITADA
 207909 # Nikolai Anatolievich Andreenkov
 207916 # Velocity1 Limited
@@ -34116,6 +34119,7 @@
 209860 # My Net Michal Bronczkowski
 209862 # Michal Skibicki trading as skibicki.net
 209863 # PROLVL Ltd.
+209872 # EASY SYSTEMS S.A.
 209881 # LLC "Vash internet partner"
 209895 # NBI SIA
 209899 # zananet Limited
@@ -34381,7 +34385,6 @@
 210675 # LOIRET FIBRE SAS
 210677 # ISP SUPPORT LLC
 210681 # ALTIPARMAK TELEKOMUNIKASYON TEK.BILISIM HIZM.SAN.TIC.LTD.STI
-210685 # Netlease JSC
 210687 # QWireless srls
 210692 # Soluciones y Asesoramiento en Telecomunicaciones S.L.
 210693 # Kamenicanet sh.p.k
@@ -34738,6 +34741,7 @@
 211873 # Stadtwerke Merseburg GmbH
 211874 # Axarfusion S.L.
 211877 # TurkIX Communications Ltd.
+211881 # Tahlil Dadeh Novin Fadak LLC
 211882 # AQUILENET
 211886 # STEL S.R.L.
 211887 # CABUKNET TELEKOM VE BILGI TEKNOLOJILERI LIMITED STI.
@@ -35163,6 +35167,7 @@
 213414 # MYNET S.R.L.
 213428 # CHIEH SHENG LIN
 213430 # HSIANG-LI CHAN
+213451 # CilixNet
 213452 # PIO LLC
 213455 # Alfold.NET Ltd.
 213460 # Lonex Group Limited
@@ -35210,6 +35215,7 @@
 213639 # Gumi Manufacturing Co., Limited
 213641 # Pascal Van der Poel
 213643 # ReBell Telecommunication Zrt.
+213653 # QUADRANTE SERVIZI S.R.L
 213658 # Expresnet Elektronik Haberlesme Bilisim Ve Ticaret Limited Sirketi
 213669 # Varadi Daniel
 213670 # TTNET LLC
@@ -35497,7 +35503,6 @@
 215025 # NET.COM SHPK
 215031 # Uni-Web LLC
 215032 # Elmurzaev Islambek
-215033 # SYNCHRON BILISIM ILETISIM INTERNET SANAYI VE TICARET LIMITED SIRKETI
 215035 # CONNECT-IX SAS
 215036 # NIKOLOPOULOS D. & Co G.P.
 215047 # DSV Communications Limited
@@ -35803,7 +35808,6 @@
 216429 # NET MAX BRO LTD
 216435 # Plim Mobile Telecom LLC
 216436 # Surface Net Limited
-216437 # Brillband Limited
 216439 # Lokalna.net sp. z o.o.
 216440 # 7Hoop Network Telecom LLC
 216442 # NGA Connect Limited
@@ -36034,6 +36038,7 @@
 219194 # Turkmendomain Economic Society
 219196 # Fibero Sp. z o.o.
 219204 # NET-ZAHID LLC
+219206 # BRANDON MAXWELL LOOI
 219207 # YIYUAN CHEN
 219216 # OOO TELECOMSTROYSERVICE
 219218 # Omani Qatari Telecommunication Company SAOC
@@ -36070,6 +36075,7 @@
 219418 # Jan Hill
 219422 # Asia Backbone Communications Limited
 219427 # VERTEXCORE. PTE. LTD.
+219430 # Photon ehf
 219439 # Hamada Net Information Technology Services LLC
 219443 # Ints Danebergs
 219448 # DEUTSCHE TELEKOM GLOBAL BUSINESS SOLUTIONS TELEKOMUNIKASYON LIMITED SIRKETI
@@ -36190,6 +36196,7 @@
 262322 # MMER Provedor de Internet Ltda - ME
 262323 # STAR CONECT TELECOM LTDA
 262324 # ALLREDE TELECOM LTDA
+262325 # G2BAHIA EMPREENDIMENTOS LTDA
 262329 # HIT Telecomunicações Ltda.
 262332 # AGI Informática Ltda ME
 262334 # NB INFORMATICA
@@ -40967,6 +40974,7 @@
 269065 # T. L DA SILVA - REDE MEGANET TELECOM LTDA
 269067 # RV - TELECOM LTDA ME
 269068 # Plus Networks
+269069 # ADRIANO LENZ COMERCIO DE PRODUTOS INFORMATICA ME
 269072 # Meganet Internet Banda Larga LTDA
 269073 # NipTelecom Telecomunicacoes LTDA
 269074 # PortallNet Telecom
@@ -44038,6 +44046,7 @@
 273171 # SERVICIOS Y ADMINISTRACIÓN DE DATOS Y VIDEO, SOCIEDAD ANONIMA DE CAPITAL VARIABLE
 273172 # INTERCARIBE TV S.A.S.
 273173 # TELECOM 3 C.A
+273174 # NOVACOM TIC S.A.S
 273176 # HOLA WE DIGITAL S.A.S.
 273177 # TELECOM3000 S.A.
 273179 # COMUNICACIÓN Y TELEFONIA RURAL S.A.
@@ -44564,7 +44573,6 @@
 273890 # SERVICIOS NAP VEN, C.A.
 273891 # COMPAÑIA DE SERVICIOS Y TELECOMUNICACIONES DEL PERU S.A.C
 273893 # COSAN TELECOM C.A.
-273894 # U2RED S.A.S
 273895 # INFINITE SPEED TELECOMUNICACIONES SAC
 273896 # ONE TELECOMUNICACIONES SAS
 273898 # JEFFERSON AFE S.A.S
@@ -45633,7 +45641,6 @@
 275734 # Vds Telecom LTDA
 275735 # Premier Internet Fibra LTDA
 275736 # Terranet Internet Telecomunicacao LTDA
-275737 # GO-NET TELECOM LTDA
 275738 # PACTO TELECOM LTDA
 275739 # Provline Telecom
 275740 # COM PROVEDOR DE INTERNET E EQUIPAMENTO LTDA
@@ -45956,7 +45963,6 @@
 328206 # Johannesburg Area Wireless User Group (JAWUG)
 328207 # OFFICE TECH
 328210 # TENACIT SOLUTIONS (PTY) LTD
-328213 # IT Consortium Limited
 328214 # Bioniq (Pty) Ltd
 328215 # Universal Communication SA
 328216 # Firestream (PTY) LTD
@@ -46258,7 +46264,6 @@
 328837 # VTS Connect Pty Ltd
 328839 # Silver Solutions 1234
 328840 # ST DIGITAL
-328843 # South Coast Fibre
 328844 # Afrimax Limited
 328846 # First Basics Technologies Limited
 328848 # Soepa Soap Vervaardigers CC
@@ -46694,7 +46699,6 @@
 329690 # Fibre to the Apartment (Pty)Ltd
 329693 # ATLANTIC TECH FIBER LTD
 329695 # ZON-DATA ANGOLA - COMERCIO E PRESTACAO DE SERVIÇOS, LDA
-329696 # PRIMESOFT SOLUTIONS (K) LIMITED
 329697 # Envictus Networks Comercio e Servicos Limitada
 329698 # Canopus Technologies (PTY) Ltd
 329699 # Fibrehood Private Limited
@@ -46958,6 +46962,7 @@
 394227 # Eastern Telephone & Technologies, Inc.
 394229 # Juxto, Inc.
 394232 # TelKel inc.
+394233 # Cloudwifi
 394247 # Voipia Networks Inc
 394256 # Tech Futures Interactive Inc.
 394260 # Verizon Business
@@ -47305,6 +47310,7 @@
 396052 # North Alabama Electric Cooperative
 396055 # FiberX
 396056 # EAGLE TELEPHONE SYSTEM INC
+396067 # Current Networks
 396082 # COSOTNET INC
 396097 # Sail Internet, Inc.
 396100 # Beyond Air Networks Limited
@@ -48090,7 +48096,6 @@
 399515 # PeerTag LLC
 399519 # WildStar Networks
 399521 # BNS
-399524 # SoundLine Communications
 399525 # Rimrock Wireless
 399526 # Opal Networks LLC
 399527 # WISPRENN
@@ -48135,6 +48140,7 @@
 399673 # Tri-CoGo
 399675 # GigaLinx Communications LLC.
 399676 # Kaniksu, LLC
+399688 # Hy-Tek Computer Sales and Services Ltd
 399690 # Devtel Communications Inc
 399693 # Northwest Communications
 399694 # 3ds Communications LLC
