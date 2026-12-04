@@ -756,6 +756,7 @@
 1847 # National Aeronautics and Space Administration
 1848 # National Aeronautics and Space Administration
 1881 # FMV
+1887 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 1904 # United States Department of Defense (DoD)
 1908 # United States Department of Defense (DoD)
 1910 # United States Department of Defense (DoD)
@@ -1239,7 +1240,6 @@
 4586 # Texas Natural Resources Information System
 4602 # Navy Network Information Center (NNIC)
 4607 # Air Force Systems Networking
-4611 # CNNIC member
 4729 # Japan Atomic Energy Agency
 4754 # 1016, Electronics Niketan, 6, CGO Complex
 4758 # National Informatics Centre
@@ -1869,6 +1869,7 @@
 8174 # Maui High Performance Computing Center
 8240 # Information System Authority
 8291 # The Federal Guard Service of the Russian Federation
+8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8414 # International Telecommunication Union
 8519 # European Space Agency (ESA)
 8639 # Bilgi Teknolojileri ve Haberlesme Kurumu
@@ -2079,6 +2080,7 @@
 13966 # Shared Services Canada
 13972 # Wadsworth Center, NYS Department of Health
 13978 # Washington Health Benefit Exchange
+13990 # County of Orange
 14030 # FINANCIADORA DE ESTUDOS E PROJETOS - FINEP
 14072 # Government of the District of Columbia
 14222 # Navy Federal Credit Union
@@ -6070,7 +6072,6 @@
 215040 # National Bank of the Republic of Kazakhstan
 215048 # International Atomic Energy Agency
 215053 # Diwan of H.H. the Crown Prince
-215063 # Kungalv Energi AB
 215064 # Xecuro GmbH
 215138 # Kristianstads Kommun
 215215 # Bergen kommune

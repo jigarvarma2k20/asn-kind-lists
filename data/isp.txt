@@ -2279,7 +2279,6 @@
 7659 # Newsky Internet Limited
 7668 # Hokuriku Telecommunication Network Co.
 7670 # Enecom,Inc.
-7671 # NTT SmartConnect Corporation
 7672 # Hokuden Information System Service Co.,Ltd.
 7674 # NTT DOCOMO BUSINESS, Inc
 7676 # TAM Co., Ltd.
@@ -2946,7 +2945,6 @@
 9229 # SPEEDCAST Limited
 9230 # Bangladesh Online Ltd.
 9231 # China Mobile Hong Kong Company Limited
-9232 # Ntte Global Network (Brand Name)
 9235 # PT. Dunia Virtual Online
 9237 # HKT Global Operation (HK) Limited
 9238 # TATA ISP
@@ -4449,7 +4447,6 @@
 13404 # GoFIBER
 13407 # Windstream Communications LLC
 13408 # WPTI TELECOM LLC
-13409 # PORTLAND INTERNETWORKS
 13411 # W3D Trading Inc
 13413 # Bertram Communications LLC
 13415 # FirstDigital Communications, LLC
@@ -4625,7 +4622,6 @@
 13980
 13987 # IBASIS INC.
 13988 # IBASIS INC.
-13990 # County of Orange
 13991 # Curacao Information Network - A division ofSetel N
 13994 # Owensboro Municipal Utilities
 13996 # Dish Network Corporation
@@ -4716,7 +4712,7 @@
 14363 # MTC Communications, Inc.
 14366 # Rogers Communications Canada Inc.
 14367 # TDS TELECOM
-14368 # Brazos Internet
+14368 # Brazos Telephone Cooperative, Inc.
 14369 # Nmax
 14370 # Inteliquent, inc.
 14371 # Paul Bunyan Communications
@@ -6182,7 +6178,7 @@
 19157 # Charter Communications LLC
 19158 # Zayo Bandwidth
 19159 # Communications, Land and Real Estate
-19161 # Apogee Telecom Inc.
+19161 # Boldyn Networks Higher Ed LLC
 19163 # CONEX
 19164 # Cogent Communications, LLC
 19165 # Webpass Inc.
@@ -6581,7 +6577,6 @@
 20640 # Titan Networks Internet & Telecommunications Service Providing GmbH
 20643 # PilsFree servis, s.r.o.
 20646 # Plusnet GmbH
-20647 # Connaxion Germany GmbH
 20650 # IP NEXIA N.V.
 20652 # Unitron Systems & Development LTD
 20657 # ATLANTIS BG Ltd.
@@ -6879,7 +6874,7 @@
 21637 # HOUIX
 21648 # SageNet
 21653 # First Communications LLC
-21654 # Apogee Telecom Inc.
+21654 # Boldyn Networks Higher Ed LLC
 21657 # Foothills Rural Telephone Cooperative Corporation, Inc.
 21659 # Alt Telecom
 21668 # ElbertonNet
@@ -6934,7 +6929,7 @@
 21832 # Kellin Communications
 21838 # CIRION TECHNOLOGIES ARGENTINA S.A.
 21840 # WiredISP Inc.
-21854 # Digital Passage, Inc.
+21854 # Brazos Telephone Cooperative, Inc.
 21858 # Ascent Data, LLC
 21864 # TDS TELECOM
 21867 # Cablevision Lightpath LLC
@@ -7194,7 +7189,7 @@
 22964 # ISP Telecom
 22969 # Zayo Bandwidth
 22974 # Charter Communications LLC
-22980 # Apogee Telecom Inc.
+22980 # Boldyn Networks Higher Ed LLC
 22984 # Lightspeed Communications
 22987 # BrightRidge
 22995 # Xplore Inc.
@@ -8803,7 +8798,6 @@
 28323 # AYKO TECNOLOGIA LTDA
 28328 # NUV BRASIL
 28329 # SAMM TECNOLOGIA E TELECOMUNICACOES S.A
-28330
 28333 # INET SERVICOS DE INTERNET LTDA
 28334 # PROCESS SOLUTIONS TECNOLOGIA DA INFORMAÇÃO LTDA
 28335 # MAXCOMM LTDA EPP
@@ -8950,7 +8944,6 @@
 28599 # Italnet Telecomunicações Ltda
 28605 # Defferrari Informatica Ltda.
 28606 # FSOnline Internet
-28609 # Instituto Nupef
 28610 # DEBIAN SIGNAL COMUNICAÇÃO MULTIMIDIA LTDA ME
 28613 # HUGHES TELECOMUNICACOES DO BRASIL LTDA.
 28615 # Televisao Cidade S/A
@@ -9203,6 +9196,7 @@
 29449 # ip telecom srl
 29453 # Crnogorski Telekom a.d.Podgorica
 29456 # PJSC Rostelecom
+29457 # Options Technology Ltd
 29462 # Dstny BE N.V.
 29465 # MTN NIGERIA Communication limited
 29467 # LUXNETWORK S.A.
@@ -9868,7 +9862,7 @@
 31926 # Gold Line Telemanagement,  Inc.
 31932 # Zayo Bandwidth
 31933 # Zayo Bandwidth
-31935 # Apogee Telecom Inc.
+31935 # Boldyn Networks Higher Ed LLC
 31939 # Gigstreem
 31940 # International Telnet Inc.
 31941 # Peace Communications LLC
@@ -10134,7 +10128,7 @@
 33099 # DTS Fiber
 33122 # TDS TELECOM
 33125 # Bug Tussel Wireless
-33128 # Apogee Telecom Inc.
+33128 # Boldyn Networks Higher Ed LLC
 33130 # Internet Access Solutions Ltd.
 33132 # Zayo Bandwidth
 33133 # CopperNet Systems, Inc.
@@ -10273,7 +10267,7 @@
 33701 # Uniti Fiber Holdings Inc.
 33704 # Zayo Bandwidth
 33707 # Nushagak Electric & Telephone Cooperative, Inc.
-33712 # Apogee Telecom Inc.
+33712 # Boldyn Networks Higher Ed LLC
 33713 # United-IX
 33717 # Chunghwa Telecom Global, INC
 33720 # LAUREL HIGHLAND TELEPHONE COMPANY
@@ -12393,7 +12387,7 @@
 40063 # OPEN BROADBAND
 40064 # Austin Hadley, Sole Proprietorship
 40076 # DOVETEL COMMUNICATIONS, LLC.
-40082 # Apogee Telecom Inc.
+40082 # Boldyn Networks Higher Ed LLC
 40084 # GLW Broadband Inc.
 40090 # RGC Wireless
 40091 # WVVA.net Inc.
@@ -12614,7 +12608,7 @@
 41042 # R.L Internet & networks LTD
 41046 # O2 Czech Republic, a.s.
 41050 # OPENCONNEXIO S.R.L.
-41051 # Openfactory GmbH
+41051 # Default Gateway GmbH
 41056 # APUS Piotr Sejfried
 41057 # BEST Telecom Sp. z o.o.
 41058 # NEUTRALUPLINK, LDA
@@ -12635,7 +12629,6 @@
 41107 # Backbone Connect Limited
 41110 # DSLmobil GmbH
 41114 # Orne THD SPL
-41119
 41120 # Suchasni informatsiyni merezhi, Ltd
 41123 # Gorodskie Telekommunikatsionnye Sistemy LLC
 41124 # BTcom Infocommunications Ltd.
@@ -13081,6 +13074,7 @@
 42353 # Simwood eSMS Limited
 42358 # PJSC Rostelecom
 42362 # PJSC Rostelecom
+42366 # TerraTransit AG
 42368 # JSC "ER-Telecom Holding"
 42372 # Netassist International EOOD
 42374 # INSTALNET SZABAT RYDZEWSKI SPOLKA JAWNA
@@ -14038,7 +14032,7 @@
 44870 # Advanced IX SAL
 44874 # Vorboss Limited
 44876 # Exodo LLC
-44877 # RETN KZ Ltd
+44877 # RETN KZ Limited
 44881 # CyberTech LLC
 44882 # Vsevnet Ltd.
 44883 # Nossebroortens energi ekonomisk forening
@@ -14471,14 +14465,14 @@
 46208 # Peninsula Fiber Network, LLC
 46210 # Saskatoon Internet Exchange Inc
 46215 # TerraNovaNet
-46217 # Apogee Telecom Inc.
+46217 # Boldyn Networks Higher Ed LLC
 46218 # Comporium, Inc
 46231 # Watch Communications
 46238 # WT Services, Inc.
 46251 # InfoHedge Technologies, LLC
 46254 # OMNI Data, LLC
 46262 # ResTech Services LLC
-46273 # Apogee Telecom Inc.
+46273 # Boldyn Networks Higher Ed LLC
 46276 # SmarterBroadband
 46280 # Broadband Communications North Inc.
 46281 # Wi-Five Broadband
@@ -15043,7 +15037,6 @@
 48168 # GlasCom Salzlandkreis GmbH
 48169 # Telesvit LLC
 48172 # Inter Telecom O.E.
-48173 # Orange Business Digital Norway AS
 48175 # Advanced Networking Technologies (A.N.T.) Company for Information Technology Ltd
 48176 # MTS PJSC
 48181 # Prolan Ltd.
@@ -15432,7 +15425,7 @@
 49188 # Three A Hub EOOD
 49189 # Joonas Ahonen trading as ILJOJA Networks
 49190 # Leon Sp. z o.o.
-49192 # Openfactory GmbH
+49192 # Default Gateway GmbH
 49193 # Unifon AS
 49196 # Big Blue Marble Sp. z o.o.
 49198 # MAKSNET d.o.o. Beograd
@@ -15562,6 +15555,7 @@
 49528 # MARCIN MALOLEPSZY @ALFANET
 49529 # Duplex tel LLC
 49530 # Kompleks-S OOO
+49531 # "NetCom-R" LLC
 49535 # E-Mind Srl
 49540 # Capaix Connectic SAS
 49543 # Miconet Sp. z o.o.
@@ -16380,6 +16374,7 @@
 51526 # IXLeeds Limited
 51528 # KOZOBROD ANDRIY ANATOLIYOVICH
 51530 # IP-Max SA
+51531 # DE-CIX Management GmbH
 51532 # Tevia Ltd.
 51538 # Lavrentyev Aleksandr Arkadievich
 51543 # Joint Stock Company TransTeleCom
@@ -17439,7 +17434,7 @@
 54580 # Verizon Business
 54594 # Illuminate Hillsboro
 54601 # Stratos Global Services, LLC
-54607 # Apogee Telecom Inc.
+54607 # Boldyn Networks Higher Ed LLC
 54612 # Tipmont Rural Electric Membership Corporation
 54613 # Converted Networks LLC
 54614 # CIK Telecom INC
@@ -17450,7 +17445,7 @@
 54632 # Everythink Innovations Limited
 54634 # Snap Internet LLC
 54637 # Simplii LLC
-54639 # Apogee Telecom Inc.
+54639 # Boldyn Networks Higher Ed LLC
 54644 # Tel-Lingua LLC
 54646 # Hardy Telecommunications
 54648 # California Broadband Services
@@ -18176,7 +18171,6 @@
 57026 # JSC "ER-Telecom Holding"
 57029 # Case Telecom B.V.
 57033 # TVCOM Ltd.
-57034 # Fiber Space Solutions SRL
 57038 # LLC "Amurtelekom"
 57041 # JSC "ER-Telecom Holding"
 57044 # JSC "ER-Telecom Holding"
@@ -18369,7 +18363,6 @@
 57523 # Chang Way Technologies Co. Limited
 57524 # WEBTEAM informatyka sp. z o.o.
 57526 # LLC "Uralskie Seti"
-57529 # JSC GTNT
 57531 # RegionInfoCom LLC
 57532 # Kabelska televizija Ravne d.o.o.
 57534 # PE Ahmedov Alil Aliomarovich
@@ -18684,7 +18677,7 @@
 58290 # LLC Trans Media
 58293 # ALFA ILETISIM HIZMETLERI PAZARLAMA TICARET A.S.
 58297 # Luch, LLC
-58299 # Openfactory GmbH
+58299 # Default Gateway GmbH
 58303 # Rasana Pishtaz Iranian Service Cooperative Co.
 58304 # NPF KTS Ltd.
 58305 # SYN LTD
@@ -19185,7 +19178,7 @@
 59611 # INTERKAM sp. z o.o.
 59612 # Dancer LLC
 59614 # Uralmicro Ltd
-59616 # Baikal Teleport Ltd
+59616 # Baikal Teleport LLC
 59619 # Blackpool Borough Council
 59621 # Flo Networks Limited
 59622 # tv factory AG
@@ -20507,7 +20500,7 @@
 63351 # Southern Caribbean Fiber
 63353 # Pelican Broadband
 63356 # Tinuum Networks Inc
-63357 # Apogee Telecom Inc.
+63357 # Boldyn Networks Higher Ed LLC
 63361 # FiWi Communications LLC
 63367 # Kellin Communications
 63372 # WEBSAN SOLUTIONS INC
@@ -31406,7 +31399,7 @@
 201748 # INFOTELECOM NETWORKS SL
 201749 # SUPER CELL NETWORK FOR INTERNET SERVICES LTD
 201751 # IYI NET ILETISIM HIZMETLERI LTD.STI.
-201754 # BLUEKOM - Tomasz Wasniewski
+201754 # Tomasz Wasniewski trading as BLUEKOM
 201761 # ISP Alliance a.s.
 201765 # NECTMANIA NETWORK LIMITED
 201767 # "Uzbektelekom" Joint Stock Company
@@ -32851,7 +32844,6 @@
 206067 # Hutchison 3G UK Limited
 206068 # SC ITNS.NET SRL
 206069 # Cornseed Limited
-206073 # 3MUSK B.V.
 206076 # Ingenieria y Suministros Profesionales, S.L.
 206077 # Lecrin Television S.L.
 206078 # UltraNetworks Limited
@@ -33911,7 +33903,6 @@
 209240 # ISA.NET Sh.p.k.
 209254 # PYXYA SAS
 209255 # TELFAX COMMUNICATIONS SARL
-209256 # Straznet AB
 209262 # GSLINE LLC
 209263 # Jenet LLC
 209264 # Ivx Group Ltd
@@ -34648,7 +34639,7 @@
 211506 # Slavcom Ltd.
 211508 # Educational Fund "Talent and success"
 211509 # Rudakov Ihor
-211510 # Roman Franz Dissauer trading as RDI Solutions e.U.
+211510 # RDI Solutions GmbH
 211511 # Jido Ltd
 211513 # Al Lawn Al Akhdar International Company for Communications and Information Technology Ltd.
 211516 # Maciej Gorski trading as "SpaceLine-Networks"
@@ -34698,7 +34689,7 @@
 211661 # WI-TECH SRL
 211663 # GALEON LLC
 211664 # Q-MEX Networks GmbH
-211672 # VNET Systems s. r. o.
+211672
 211674 # PrimeVOIP Bulgaria LTD
 211678 # Michaelston y Fedw Internet CIC
 211682 # NEXT TELEKOMUNIKASYON LIMITED SIRKETI
@@ -35516,6 +35507,7 @@
 215036 # NIKOLOPOULOS D. & Co G.P.
 215047 # DSV Communications Limited
 215058 # Internet Plumbers LTD
+215063 # Kungalv Energi AB
 215066 # Aquiss Limited
 215074 # RossTel Company LLC
 215076 # Volt Internet LLC
@@ -35758,7 +35750,6 @@
 216143 # Claus Plachetka trading as aipi e. K.
 216144 # PSTD SP. Z O.O.
 216153 # NBI INFRASTRUCTURE DESIGNATED ACTIVITY COMPANY
-216164 # Cinzia Tocci trading as Lumanex Srl
 216165 # HYPERNET LLC
 216166 # PUNTO NEUTRO DE GALICIA GALNIX, S.L.
 216167 # Gamma Telecom Holdings Ltd
@@ -35829,6 +35820,7 @@
 216464 # SIA Callgear
 216468 # Lemon IP group d.o.o.
 216472 # High Speed For Internet Services L.L.C
+217908 # Next Networks Inc.
 217916 # Hop Bilisim Teknolojileri Anonim Sirketi
 217918 # ProxPanel LLC
 217921 # Atlantis Telekomunikasyon Bilisim Hizmetleri San. ve Tic. Ltd. Sti.
@@ -36339,7 +36331,7 @@
 262551 # Farol Telecom
 262557 # VELLUM TELECOM LTDA
 262558 # PROMPT BRASIL SOLUCOES EM TI LTDA
-262560 # LONDRES & VELOSO INFORMATICA LTDA
+262560 # SELETA TELECOM
 262562 # Max WIFI Telecom Ltda.
 262565 # CYBER INTERNET LTDA
 262566 # Link Sete Servicos de Internet e Redes Ltda
@@ -37406,7 +37398,6 @@
 264227 # INOVE COMERCIO E SERVIÇOS DE TELECOMUNICACOES LTDA
 264228 # BRASIL TECPAR | AMIGO | AVATO
 264229 # GLOBAL FLASH TELECOM E TECNOLOGIA LTDA - ME
-264230 # INTERSUL TELECOM COMUNICAÇÕES EIRELI ME
 264231 # SAGA FIBRA COMUNICACAO LTDA
 264232 # RCA COMPANY DE TELECOMUNICAÇÕES DE PARANAVAÍ LTDA
 264233 # WF -TELECOM SERVIÇOS DE TELECOMUNICAÇOES EIRELE ME
@@ -38556,7 +38547,6 @@
 265888 # FIG TELECOMUNICAÇÕES EIRELI
 265890 # GR SOLUCOES TELECOM LTDA - ME
 265891 # LMS Telecom LTDA
-265892 # Telbe Telecom Valinhos LTDA
 265894 # PORTAL.COM SERVICOS DE TELECOMUNICACOES E INFORMAT
 265896 # Viva Telecomunicações
 265897 # FNET TECNOLOGIA EIRELI ME
@@ -39227,7 +39217,6 @@
 266792 # NOVO COMMUNICATIONS LIMITED
 266793 # LINEIP S.R.L.
 266794 # LA TOMA CABLE, S.A.
-266796 # SEMPER JULIO CESAR
 266798 # UNE COMUNICACIONES SRL
 266799 # HUMBOLDT CABLE VIDEO S.A.
 266800 # A. DOS S.R.L
@@ -39431,7 +39420,7 @@
 267059 # NETVIP MT
 267060 # Jspnet serviços de comunicações multimidia eireli
 267061 # Microtec Telecomunicação Ltda - ME
-267062 # W-NET TELLECOM EIRELI ME
+267062 # JHON WAYNE DA SILVA LEMES
 267064 # Valdine Pereira de Amorim
 267065 # MSA TELECOMUNICACAO LTDA - ME
 267066 # FLASHNET EMPREENDIMENTOS LTDA
@@ -39687,7 +39676,7 @@
 267388 # Voafibra Comunicacao
 267389 # 5GNET INTERNET
 267390 # POWERTEC TELECOMUNICACOES LTDA-ME
-267391 # ALL KEYS COMERCIO DE EQUIPAMENTOS DE INFORMATICA L
+267391
 267393 # ACCESS INTERNET
 267394 # AV3M Telecom e Multimidia LTDA
 267396 # Rv Connect telecomunicações Ltda - Me.
@@ -39720,6 +39709,7 @@
 267430 # CBR TELECOMUNICAÇÕES LTDA
 267432 # D. S. da Costa
 267433 # Knet Internet
+267434 # Xingu Assessoria em Redes Ltda ME
 267436 # UPLINK INTERNET BANDA LARGA
 267437 # Ultracom Telecomunicações Ltda
 267438 # TECNOLINS COMERCIO SERVICOS TELECOMUNICACOES LTDA
@@ -40094,7 +40084,6 @@
 267905 # PERES RAMOS WILLIAN (GIGABIT INTERNET)
 267906 # CVT TELECOMUNICACIONES LIMITADA
 267908 # Mundonet S.p.A
-267910 # BRUNO Y ASOCIADOS SERVICIOS TECNOLOGICOS S.A
 267912 # VIDEO DIGITAL SRL
 267913 # IFRANET S.A
 267914 # TVH S.A
@@ -41087,7 +41076,7 @@
 269194 # ST1 INTERNET
 269195 # J. CALUX & CIA LTDA
 269196 # P B Net Cursos Idiomas e Internet Ltda
-269197 # ROGÉRIO CARLOS SCHIMIDT - ME
+269197 # DATA SYSTEM - LTDA
 269198 # FRANCISCO ADSON DE MELO SOARES
 269199 # INFOTEC TELECON LTDA
 269200 # CONNECT TELECOMUNICACOES LTDA
@@ -41442,7 +41431,7 @@
 269623 # VIA CONNECT
 269624 # DDR FIBRA OTICA SERVICO E COMERCIO DE TELECOMUNICA
 269625 # Via Internet Telecomunicacoes LTDA
-269626 # Indaiafibra Networking Eireli
+269626 # INDAIAFIBRA NETWORKING LTDA
 269627 # Exa Internet
 269630 # José Carlos Santana Júnior-ME
 269631 # AFC INFORMATICA & INTERNET
@@ -43009,7 +42998,7 @@
 271624 # LD TELECOM EIRELI
 271626 # Lf Telecom Servicos de Multimidia Eireli
 271627 # ZAP TELECOM LTDA
-271628 # GIGANET FIBRA
+271628 # REDNET LTDA
 271630 # Zvc Turbo Net Comercio LTDA
 271631 # NOVA INTERNET E PROVEDOR LTDA
 271632 # MIRANTE NETWORK COMUNICACAO LTDA
@@ -43678,7 +43667,6 @@
 272670 # Vagnet Provedor de Internet
 272671 # ANGELS SERVICO DE COMUNICACAO MULTIMIDIA LTDA
 272672 # ALMEIDA SERVICOS DE MULTIMIDIA E COMUNICACOES LTDA
-272673 # CF TELECOMUNICACOES LTDA
 272674 # JvsNet - Volpe & Lima Ltda
 272675 # WebSmart Internet
 272676 # Brasil Provedor de Internet
@@ -43703,7 +43691,7 @@
 272710 # TELEFÔNICA BRASIL S.A
 272711 # Provedor Netlink de Campo Alegre de Lourdes LTDA
 272712 # CONNECT3 COMERCIO E SERVICOS LTDA
-272715 # MGFF SERVIÇOS DE ACESSO A INTERNET LTDA
+272715
 272716 # GOCAST SERVICOS DE COMUNICACAO LTDA.
 272718 # L.X DE OLIVEIRA PROVEDOR DE INTERNET
 272719 # ICONTECH FIBER SERVIÇOS DE INTERNET LTDA
@@ -44309,7 +44297,6 @@
 273495 # JS TELECOM LTDA
 273496 # GOLDNET INTERNET DE FIBRA LTDA
 273497 # IMPERIUM  T.  BARREIRA  GRANDE SER. TELECOM LTDA
-273498 # CNX TELECOMUNICACOES LTDA
 273499 # ORLANDO LEITE ROLIM
 273500 # YPN TECNOLOGIA LTDA
 273502 # LIVRE FIBRA INTERNET LTDA.
@@ -44465,14 +44452,12 @@
 273732 # TATA COMMUNICATIONS COMUNICACOES E MULTIMIDIA (BR)
 273735 # ITANET TELECOM
 273736 # NET FAGA TELECOMUNICACOES LTDA
-273737 # Olá Telecom Fibra Óptica Ltda
 273740 # ULTRA LINK  LTDA
 273744 # MOG LTDA
 273747 # TECH IN SOLUCOES LTDA
 273748 # L Henrique Ferreira Zoby
 273751 # Mnet Telecom
 273752 # Grey Telecomunicações LTDA
-273753 # NEWFIBRA COM. E SERV. DE COMUNICACAO MULT. LTDA
 273754 # VIASAT BRASIL SERVIÇOS DE COMUNICAÇÕES LTDA
 273755 # VIVA NET TELECOM LTDA
 273756 # INTRALINKK TELECOM LTDA
@@ -45547,6 +45532,9 @@
 275107 # BLIZZARNET S.A.C.
 275109 # HIGHTECH TELECOMUNICACIONES S.A.S.
 275117 # FIBRANNET S.A.
+275120 # VELINETWORK SRL
+275121 # FIBERFLASH S.A.C.
+275125 # SERVICIOS DE TELECOMUNICACIONES AMERICANCABLE S.A.
 275293 # FR INFORMATICA LTDA
 275294 # NOBRE SCM LTDA
 275295 # Ronaldo Cezar Faccio
@@ -45571,6 +45559,10 @@
 275322 # Flynet Telecomunicações Ltda
 275323 # JNET TELECOM LTDA
 275325 # JC - INFORMATICA E TELECOMUNICACOES LTDA
+275328 # xp telecom
+275331 # MONTKNET SERVICOS DE TELECOMUNICACOES LTDA
+275333 # OCTORLINK TELECOM LTDA
+275335 # fusao redes provedor de internet ltda
 275549 # JUAN CARLOS CARDENAS CEBALLOS
 275550 # CABLENET DE SAN LUIS POTOSI
 275552 # JOSE NEZAHUALCOYOTL CASTAÑEDA MORAN
@@ -45578,6 +45570,7 @@
 275554 # CESAR ABED GOMEZ ORTEGA
 275555 # WISPEED TELECOMUNICACIONES S DE RL DE CV
 275559 # Telecomunicaciones y Servicios Integrales del Valle de Teotihuacán
+275565 # DARSAG TELECOMUNICACIONES S.A. DE C.V.
 275616 # FB TELECOMUNICACOES LTDA
 275617 # Conecta RS Soluções em TI LTDA
 275618 # VIVIT TELECOMUNICAÇÕES LTDA
@@ -46510,7 +46503,6 @@
 329293 # SOGEB SA
 329297 # Alaan for Communications and Information Technology with Limited Liability
 329300 # HEROTEL BUSINESS (PTY) LTD
-329302
 329303 # Splizr Networks (Pty) Ltd
 329307 # ITC Global Communication Technologies Limited
 329308 # Verse Telecom Limited
@@ -46836,7 +46828,7 @@
 393397 # Lake Region Electric Cooperative, Inc
 393402 # Hartelco
 393410 # Davosys International BV
-393411 # Apogee Telecom Inc.
+393411 # Boldyn Networks Higher Ed LLC
 393417 # SDN Communications
 393422 # New Visions Communications Inc
 393427 # Wired Tech LLC
@@ -46855,7 +46847,7 @@
 393466 # Fibernet Monticello
 393467 # BOLT Fiber Optic Services
 393484 # ShoreWaves Internet
-393486 # Apogee Telecom Inc.
+393486 # Boldyn Networks Higher Ed LLC
 393489 # ADT Systems, Inc.
 393490 # Verizon Business
 393494 # T-Mobile USA, Inc.
@@ -46897,15 +46889,15 @@
 393737 # Cpuonsite
 393740 # Progressive Rural Telephone Cooperative, Inc
 393752 # DE-CIX North America Inc.
-393754 # Apogee Telecom Inc.
-393764 # Apogee Telecom Inc.
+393754 # Boldyn Networks Higher Ed LLC
+393764 # Boldyn Networks Higher Ed LLC
 393785 # VI Technical Services
 393789 # CenturyLink Communications, LLC
 393796 # Golden Belt Telephone
 393809 # Wisper ISP, LLC
 393814 # Vexus Fiber
 393821 # Lismore Cooperative Telephone Company
-393824 # Apogee Telecom Inc.
+393824 # Boldyn Networks Higher Ed LLC
 393833 # Outback Internet
 393837 # VERONA NETWORKS LLC
 393844 # Pine Telephone Company, INC.
@@ -46999,7 +46991,7 @@
 394356 # INTERNET COMMUNICATIONS INC.
 394365 # S & K TV Systems, Inc.
 394367 # System Lifeline Inc.
-394372 # Apogee Telecom Inc.
+394372 # Boldyn Networks Higher Ed LLC
 394375 # Groupe Jevco Inc.
 394376 # CamTech Broadband
 394378 # NMICA, LLC
@@ -47009,7 +47001,7 @@
 394393 # Wi-Fiber, Inc.
 394397 # DashTel Corporation
 394403 # VELOCITY, A MANAGED SERVICES COMPANY
-394413 # Apogee Telecom Inc.
+394413 # Boldyn Networks Higher Ed LLC
 394414 # E2W Solutions LLC
 394423 # Secom, Inc
 394429 # MWESTIX LLC
@@ -47134,7 +47126,7 @@
 395075 # Cooperative de cablodistribution de l'arriere-pays
 395078 # Massachusetts Health & Hospital Association, Inc.
 395081 # Megaport (USA) Inc.
-395083 # Apogee Telecom Inc.
+395083 # Boldyn Networks Higher Ed LLC
 395085 # Extra Mile Fiber, LLC
 395088 # Convergia, inc
 395089 # Hextet Systems
@@ -47197,12 +47189,12 @@
 395434 # 46 Labs LLC
 395437 # Highland Communications LLC
 395439 # Jackson Electric Cooperative
-395448 # Apogee Telecom Inc.
+395448 # Boldyn Networks Higher Ed LLC
 395450 # Boingo Wireless, Inc.
 395458 # TATA COMMUNICATIONS (AMERICA) INC
-395461 # Apogee Telecom Inc.
+395461 # Boldyn Networks Higher Ed LLC
 395462 # Miller Telephone Company
-395465 # Apogee Telecom Inc.
+395465 # Boldyn Networks Higher Ed LLC
 395466 # Global Net
 395471 # Data@ccess Communication, Inc.
 395475 # SnowCloud Services LLC
@@ -47231,7 +47223,7 @@
 395587 # Clearwater Services, Inc.
 395595 # Network Services Group, Inc.
 395596 # Infinirc LLC
-395597 # Apogee Telecom Inc.
+395597 # Boldyn Networks Higher Ed LLC
 395611 # Manitoba Internet Exchange Inc
 395645 # Communications Plus, Inc.
 395646 # Neutral Networks
@@ -47609,13 +47601,13 @@
 397696 # West Networks LLC
 397697 # Wright-Hennepin Cooperative Electric Association
 397698 # Clear Creek Broadband, LLC
-397703 # Apogee Telecom Inc.
+397703 # Boldyn Networks Higher Ed LLC
 397709 # JackRabbit Internet
 397710 # MiBroadband
-397712 # Apogee Telecom Inc.
-397721 # Apogee Telecom Inc.
+397712 # Boldyn Networks Higher Ed LLC
+397721 # Boldyn Networks Higher Ed LLC
 397723 # Last Mile Networks LLC
-397724 # Apogee Telecom Inc.
+397724 # Boldyn Networks Higher Ed LLC
 397727 # CANIX Solutions & Services
 397732 # Net Vision Communications, LLC
 397735 # Netwire inc
@@ -47799,9 +47791,9 @@
 398417 # Oklatel Communications Inc.
 398420 # Tishomingo Connect, LLC
 398422 # Nexus Air Fiber, LLC
-398423 # Apogee Telecom Inc.
+398423 # Boldyn Networks Higher Ed LLC
 398425 # MYBC Datacom LTD
-398426 # Apogee Telecom Inc.
+398426 # Boldyn Networks Higher Ed LLC
 398430 # Speedwavz LLP
 398432 # WANRack, LLC
 398434 # Internet 3.14
@@ -47896,7 +47888,7 @@
 398697 # Connect The Dots Fibre Communications Inc
 398698 # NETASSIST LLC
 398700 # Cactus International, Inc.
-398703 # Apogee Telecom Inc.
+398703 # Boldyn Networks Higher Ed LLC
 398704 # STACKS INC
 398708 # OFFICERING LLC
 398712 # ISPCONNECTED CORP
@@ -48058,8 +48050,8 @@
 399307 # Town of Sterling
 399311 # Frontier Networks Corp
 399312 # Frontier Networks Corp
-399324 # Apogee Telecom Inc.
-399325 # Apogee Telecom Inc.
+399324 # Boldyn Networks Higher Ed LLC
+399325 # Boldyn Networks Higher Ed LLC
 399326 # Southern Pine Electric Cooperative
 399327 # Connect
 399328 # Allcom Telecom, Inc.
@@ -48133,8 +48125,8 @@
 399592 # iGo Technology, Inc.
 399594 # Blue Spring Broadband
 399595 # TELSERV COMMUNICATION SERVICES LLC
-399596 # Apogee Telecom Inc.
-399597 # Apogee Telecom Inc.
+399596 # Boldyn Networks Higher Ed LLC
+399597 # Boldyn Networks Higher Ed LLC
 399598 # Local Network Solutions, Inc.
 399599 # G&B Networks Solutions
 399600 # Skymesh, Inc
@@ -48183,14 +48175,14 @@
 399788 # Quad State Internet LLC
 399790 # Choptank Fiber, LLC.
 399797 # NextLink INC.
-399799 # Apogee Telecom Inc.
+399799 # Boldyn Networks Higher Ed LLC
 399800 # NEW KNOXVILLE TELEPHONE COMPANY
 399803 # Hometown Tech, LLC
 399821 # LaGrange County Rural Electric Membership Corporation
 399823 # GOIP GLOBALNET SOLUTIONS LLC
 399826 # Webiffi LLC
 399827 # 2pifi, Inc
-399830 # Apogee Telecom Inc.
+399830 # Boldyn Networks Higher Ed LLC
 399831 # REAL LINK NETWORK LLC
 399832 # Liberty Broadband LLC
 399833 # Rocky Ridge Wireless
@@ -48207,7 +48199,7 @@
 399871 # HFL Networks LLC
 399874 # Ascend Communications
 399881 # WiFi Services Caribbean, Inc.
-399886 # Apogee Telecom Inc.
+399886 # Boldyn Networks Higher Ed LLC
 399888 # WireCat LLC
 399890 # AVX Networks
 399893 # Richmond Telephone Company LLC
@@ -48223,7 +48215,7 @@
 399917 # Seamless Fiber Innovations L.L.C.
 399918 # Utilities Board of the City of Sylacauga
 399920 # Dayton
-399922 # Apogee Telecom Inc.
+399922 # Boldyn Networks Higher Ed LLC
 399928 # PAULDING PUTNAM ELECTRIC TRUST, INC.
 399930 # Cloudstar
 399934 # Innercity Fibernet
@@ -48237,7 +48229,7 @@
 399960 # Lightspeed Services LLC
 399962 # Cherokee County Electric Cooperative Association
 399971 # BluBroadband ISP
-399983 # Apogee Telecom Inc.
+399983 # Boldyn Networks Higher Ed LLC
 399984 # CLARENCE TELEPHONE COMPANY, INC
 399992 # KJTDNET
 399994 # PBXIO LLC
@@ -48252,7 +48244,7 @@
 400034 # Circuit Holdings
 400045 # Dumont Telephone Company
 400046 # Zinus Inc
-400047 # Apogee Telecom Inc.
+400047 # Boldyn Networks Higher Ed LLC
 400053 # Synapse Data Systems, Inc.
 400062 # Call Networks, Inc
 400063 # Pennsylvania Telephone Company
@@ -48269,15 +48261,15 @@
 400097 # National Wi-Fi
 400099 # Alliance Data Services LLC
 400101 # Ringfree Communications, Inc
-400102 # Apogee Telecom Inc.
+400102 # Boldyn Networks Higher Ed LLC
 400106 # VoIP Networks
 400110 # Anuvu Operations LLC
-400114 # Apogee Telecom Inc.
+400114 # Boldyn Networks Higher Ed LLC
 400115 # Treehouse Broadband, LLC
-400117 # Apogee Telecom Inc.
+400117 # Boldyn Networks Higher Ed LLC
 400120 # Spacelink, Inc
 400122 # Liberty Link LLC
-400124 # Apogee Telecom Inc.
+400124 # Boldyn Networks Higher Ed LLC
 400132 # Reinbeck Telecommunications Utility
 400136 # Volt Broadband
 400139 # Indatel Services, LLC
@@ -48329,7 +48321,7 @@
 400290 # Natural State Wireless, LLC
 400303 # TruVista Communications
 400312 # KHITOMER NETWORKS, LLC
-400313 # Apogee Telecom Inc.
+400313 # Boldyn Networks Higher Ed LLC
 400317 # Orchest Technologies
 400320 # Valley Center Wireless
 400322 # NGTel
@@ -48340,11 +48332,11 @@
 400337 # NH Broadband, LLC
 400338 # Gigabeam Internet
 400344 # East Texas Broadband
-400346 # Apogee Telecom Inc.
-400347 # Apogee Telecom Inc.
-400348 # Apogee Telecom Inc.
-400349 # Apogee Telecom Inc.
-400350 # Apogee Telecom Inc.
+400346 # Boldyn Networks Higher Ed LLC
+400347 # Boldyn Networks Higher Ed LLC
+400348 # Boldyn Networks Higher Ed LLC
+400349 # Boldyn Networks Higher Ed LLC
+400350 # Boldyn Networks Higher Ed LLC
 400354 # ALPHANET CORP
 400356 # Tritech Fiber
 400371 # PUEBLO OF LAGUNA UTILITY AUTHORITY
@@ -48353,7 +48345,7 @@
 400382 # Country WiFi Inc.
 400383 # Denson Technologies
 400385 # Citizens Telephone Corporation
-400386 # Apogee Telecom Inc.
+400386 # Boldyn Networks Higher Ed LLC
 400387 # Flying Bull Internet, LLC
 400388 # Midcontinent Communications
 400391 # Pacific Wyyerd LLC
@@ -48373,15 +48365,15 @@
 400439 # Consolidated Telcom
 400442 # Vulpine Networks
 400443 # NOVANET
-400447 # Apogee Telecom Inc.
+400447 # Boldyn Networks Higher Ed LLC
 400456 # ITDreamwire
 400457 # Hope Water and Light
 400469 # CLAVERACK COMMUNICATIONS LLC
 400473 # Jenco Wireless, LLC
 400474 # GhostFiber
 400480 # Momentum Telecom, Inc.
-400483 # Apogee Telecom Inc.
-400485 # Apogee Telecom Inc.
+400483 # Boldyn Networks Higher Ed LLC
+400485 # Boldyn Networks Higher Ed LLC
 400488 # iZone Broadband LLC.
 400496 # American Fiber Network, Inc.
 400499 # Sky-Fi Wireless
@@ -48408,8 +48400,8 @@
 400592 # Grid Communications, Inc.
 400594 # 9471-6685 Quebec Inc.
 400595 # 281 Communications Corporation Inc.
-400613 # Apogee Telecom Inc.
-400614 # Apogee Telecom Inc.
+400613 # Boldyn Networks Higher Ed LLC
+400614 # Boldyn Networks Higher Ed LLC
 400622 # OpticWise, Inc.
 400633 # Peoples Rural Telephone Cooperative Corporation, Inc.
 400634 # CTAL
@@ -48418,8 +48410,8 @@
 400642 # NX Edge Network LLC
 400643 # Arroyo Seco Wireless, LLC
 400648 # Natural Wireless, LLC
-400649 # Apogee Telecom Inc.
-400651 # Apogee Telecom Inc.
+400649 # Boldyn Networks Higher Ed LLC
+400651 # Boldyn Networks Higher Ed LLC
 400656 # Metro Service Center
 400657 # DACOMM Inc.
 400661 # Western Iowa Wireless Inc
@@ -48437,7 +48429,7 @@
 400684 # Zoom Fiber
 400686 # WAHKIAKUM WEST TELEVISION, INC.
 400690 # KSB Industries, LLC
-400695 # Apogee Telecom Inc.
+400695 # Boldyn Networks Higher Ed LLC
 400699 # KitsapWiFi
 400701 # National Broadband Coop
 400704 # NewConnect, LLC
@@ -48491,7 +48483,7 @@
 400929 # Wood River Internet
 400932 # TECPRESSO INC.
 400933 # Citizens Telephone Company of Higginsville, Missouri
-400935 # Apogee Telecom Inc.
+400935 # Boldyn Networks Higher Ed LLC
 400936 # BlueFur
 400938 # Highlands Internet Services Ltd.
 400939 # Cooperativa de Telecomunicaciones de Puerto Rico (CTPR COOP)
@@ -48519,7 +48511,7 @@
 401024 # Communications Authority, INC
 401027 # JUST DISH IT, INC
 401033 # Tri-County Communications Cooperative, Inc.
-401037 # Apogee Telecom Inc.
+401037 # Boldyn Networks Higher Ed LLC
 401039 # Starlight Fiber Ltd
 401052 # Konvergence Technologies
 401063 # COLTONTEL
@@ -48763,7 +48755,7 @@
 402119 # Nova86
 402128 # PeakFiber Broadband LLC
 402135 # Citizens Mutual Telephone Cooperative
-402138 # Apogee Telecom Inc.
+402138 # Boldyn Networks Higher Ed LLC
 402144 # Networking West Virginia
 402149 # WAN2 LLC
 402159 # Valley FiberCom
@@ -48789,10 +48781,10 @@
 402236 # Patriot Broadband LLC
 402237 # Aluxis Inc
 402242 # Nevada County Fiber Inc.
-402248 # Apogee Telecom Inc.
-402249 # Apogee Telecom Inc.
-402250 # Apogee Telecom Inc.
-402251 # Apogee Telecom Inc.
+402248 # Boldyn Networks Higher Ed LLC
+402249 # Boldyn Networks Higher Ed LLC
+402250 # Boldyn Networks Higher Ed LLC
+402251 # Boldyn Networks Higher Ed LLC
 402253 # SKN Subnet & Telecom Ltd
 402265 # Mutanet LLC
 402268 # YUGS Networks Ltd.
