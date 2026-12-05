@@ -362,6 +362,7 @@
 1875 # Southern Methodist University
 1876 # Southern Methodist University
 1880 # STUPI LLC
+1887 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 1888 # Stichting Centrum voor Wiskunde en Informatica
 1893 # Deutsches Klimarechenzentrum GmbH Bundesstrasse 55 D-20146 Hamburg DE
 1895 # Friedrich-Alexander-Universitaet Erlangen-Nuernberg
@@ -1075,7 +1076,6 @@
 7377 # University of California, San Diego
 7386 # Illinois State University
 7396 # University of Oregon
-7408 # COMIMSA
 7419 # Monmouth University
 7472 # NUS Information Technology
 7475 # The University of Queensland
@@ -1136,6 +1136,7 @@
 8267 # Academic Computer Centre CYFRONET AGH
 8278 # Technical University of Crete
 8286 # Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Akademickie Centrum Informatyki
+8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8323 # Academic Computer Centre CYFRONET AGH
 8324 # South Ural State University
 8326 # Politechnika Bydgoska im. Jana i Jedrzeja Sniadeckich
@@ -3197,7 +3198,7 @@
 44850 # EPA Institut de Recherche pour le Developpement
 44868 # Ural Federal University
 44959 # Uniwersytet Kardynala Stefana Wyszynskiego
-44971 # University of Kent
+44971 # London and South East University Group
 44997 # University of Oslo
 45081 # University of Science and Technology of China
 45131 # REANNZ Head Office
@@ -4387,7 +4388,6 @@
 139169 # Research Institute Of Petroleum Exploration and Development
 139170 # Research Institute Of Petroleum Exploration and Development
 139171 # Research Institute Of Petroleum Exploration and Development
-139177 # New Oriental Education & Technology Group Ltd.
 139216 # Htroy Network Research Limited
 139247 # pppwaw
 139251 # Jahangirnagar University
@@ -6440,6 +6440,9 @@
 216398 # Hasso Plattner Institut fuer Digital Engineering gGmbH
 216414 # UPMC GLOBAL OPERATIONS CENTER LIMITED
 216467 # Universitaet Bern
+217898 # Haoyang Li
+217900 # Nebojsa Badnjar
+217907 # Yijia Cheng
 217946 # JIANG Zhouyuan
 217954 # Xin Hu
 217955 # Timothy Nelson
@@ -6629,6 +6632,7 @@
 268306 # Instituto Federal de São Paulo
 268334 # Fundação Universidade Alto Vale do Rio do Peixe
 268553 # Centro Uni. Adventista de Ensino do Nordeste
+268716 # Associação GigaCandanga
 268743 # SOCIEDADE CAMPINEIRA DE EDUCAÇÃO E INSTRUÇÃO
 268744 # APESC - Associação Pro-Ensino em Santa Cruz do Sul
 268839 # Associacao Pro Ensino Superior em Novo Hamburgo
@@ -7414,3 +7418,4 @@
 403163 # Carnegie Mellon University
 403259 # Fisk University
 403264 # University of California College of the Law, San Francisco
+403300 # William Woods University

@@ -1,4 +1,4 @@
-7 # The Defence Science and Technology Laboratory
+7 # Defence Science and Technology Laboratory
 13 # Headquarters, USAISC
 16 # Lawrence Berkeley National Laboratory
 22 # Navy Network Information Center (NNIC)
@@ -756,7 +756,6 @@
 1847 # National Aeronautics and Space Administration
 1848 # National Aeronautics and Space Administration
 1881 # FMV
-1887 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 1904 # United States Department of Defense (DoD)
 1908 # United States Department of Defense (DoD)
 1910 # United States Department of Defense (DoD)
@@ -1869,7 +1868,6 @@
 8174 # Maui High Performance Computing Center
 8240 # Information System Authority
 8291 # The Federal Guard Service of the Russian Federation
-8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8414 # International Telecommunication Union
 8519 # European Space Agency (ESA)
 8639 # Bilgi Teknolojileri ve Haberlesme Kurumu
@@ -2373,6 +2371,7 @@
 21617 # National Archives and Records Administration
 21631 # Colorado Housing and Finance Authority
 21633 # U.S. Department of the Interior
+21668 # ElbertonNet
 21669 # New Jersey State Library
 21692 # SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO
 21694 # Fresno County Office of Education
@@ -2772,7 +2771,6 @@
 27629 # National Oceanic and Atmospheric Administration
 27673 # Instituto Nacional de Estadistica Geografia e Info
 27674 # SERVICIO METEOROLOGICO NACIONAL
-27678 # NIC Chile
 27780 # Aeropuertos y Servicios Auxiliares
 27782 # Electricidad de Caracas
 27807 # Fundación Centro Nacional de Innovación Tecnológica (CENIT)
@@ -2960,6 +2958,7 @@
 32324 # CITY OF CERRITOS
 32358 # County of Ventura
 32364 # Ontario Health
+32365 # City of Sandy
 32422 # City of Moreno Valley
 32430 # Bergen County Prosecutors Office
 32457 # City of Houston
@@ -3255,6 +3254,7 @@
 39279 # Information Technology and Cyber Security Service
 39323 # GBU SO "TSIFROVOY REGION"
 39353 # Gobierno del Principado de Asturias
+39362 # Sveriges Utbildningsradio Aktiebolag
 39380 # Paul-Ehrlich-Institut
 39400 # London Borough of Hackney
 39453 # Ustav zdravotnickych informaci a statistiky Ceske republiky
@@ -3390,7 +3390,6 @@
 42378 # Rundfunk und Telekom Regulierungs-GmbH
 42409 # Autoriteti i Komunikimeve Elektronike dhe Postare - AKEP
 42449 # Commune de Mulhouse
-42515 # ACI informatica s.p.a.
 42520 # Gmina Lublin
 42538 # COMUNE DI BRESCIA
 42603 # JKP Parking servis Beograd
@@ -3922,6 +3921,7 @@
 55824 # NKN Core Network
 55846 # IMED, Ministry of Planning, Government of the People's Republic of Bangladesh
 55870 # Darwin City Council
+55885 # ISP
 55938 # Expressway Authority of Thailand
 55951 # Lembaga Hasil Dalam Negeri Malaysia
 56010 # Development Research Center Of The State Council
@@ -4774,7 +4774,7 @@
 140699 # Royal Thai Army
 140722 # Bureau of the Treasury
 140725 # Thai Customs Department
-140727 # National Centre for Information Technology
+140727 # Maldives Digital Service
 140747 # Department of Science and Technology of Dong Nai province
 140748 # Department of Science and Technology of Vinh Long province
 140750 # Viet Nam Telecommunications Authority
@@ -5502,6 +5502,7 @@
 200400 # Sofia Municipality
 200405 # IKT Linz GmbH
 200437 # Wojewodztwo Mazowieckie
+200480 # PASUBIO TECNOLOGIA SRL
 200496 # Budgetary institution in the field of information technologies of the Vologda region Center informacionnyh technologii
 200521 # Ministerio de Transformacion Digital y de la Funcion Publica
 200538 # Rudersdal Kommune
@@ -5509,7 +5510,6 @@
 200559 # Botkyrka Kommun
 200568 # LEPL Digital Governance Agency
 200570 # Kommunale Informationsdienste Magdeburg GmbH
-200594 # Soft Partner Szczypiorski Spolka Jawna
 200630 # Valtion tieto - Ja viestintatekniikkakeskus Valtori
 200648 # Centrum Personalizacji Dokumentow Ministerstwa Spraw Wewnetrznych i Administracji
 200657 # Landkreis Darmstadt-Dieburg
@@ -6884,7 +6884,6 @@
 397276 # Ninth Judicial Circuit Court of Florida
 397281 # Birmingham Jefferson Civic Center Authority
 397295 # City of Palo Alto
-397315 # Region 10 League for Economic Assistance and Planning, Inc.
 397344 # Canada Mortgage and Housing Corporation
 397351 # Town of Flower Mound
 397371 # Harris County Department of Education Public Facil
