@@ -77,7 +77,6 @@
 2042 # HK Global Cloud DataCenter
 2044 # Digital Fortress
 2118 # Reliable Communications s.r.o.
-2285 # Orange S.A.
 2376 # Bleu SAS
 2554 # IDC Frontier Inc.
 2726 # Webformix
@@ -248,7 +247,6 @@
 6937 # WWW Productions, Inc.
 6943 # Information Technology Systems, Inc.
 6953 # Internet Marketing Solutions
-6954 # New Age Consulting Service, Inc.
 6982 # A2 Hosting, Inc.
 7000 # Globel Net, Inc.
 7001 # Metacloud LLC
@@ -496,7 +494,6 @@
 9989 # Equinix Singapore Pte Ltd
 10006 # SECOM Trust Systems Co.,Ltd.
 10015 # Cyber Wave Japan Co., Ltd.
-10016 # Minaminihon Information Processing Center Co Ltd
 10022 # Internet access for Datacom Systems Auckland
 10032 # BDX DC Services (HK) Limited
 10038 # NHNCLOUD
@@ -677,6 +674,7 @@
 12266 # StoreRunner, Inc.
 12293 # Xvid Services OU
 12306 # Plus.line AG
+12307 # Sandro Bolliger trading as Bolliger Network Solutions
 12337 # noris network AG
 12344 # CZECH IT CLUSTER, druzstvo
 12347 # Virtualtec Solutions AG
@@ -761,6 +759,7 @@
 13378 # Qingye Cloud
 13389 # AZUKI, LLC
 13405 # Feather IT LLC
+13424 # Intercity
 13438 # Vivio Technologies
 13442 # Zenlayer Inc
 13477 # Neutral Networks
@@ -940,6 +939,7 @@
 15114 # Host Depot, Inc.
 15133 # Edgecast Inc.
 15135 # Oracle Corporation
+15143 # Tomorin Network, LLC
 15149 # Core Technology Services, Inc.
 15162 # Netminders Server Hosting
 15169 # Google LLC
@@ -959,7 +959,6 @@
 15325 # CRVDNS, Inc
 15329 # Deno
 15330 # Web.com Group, Inc.
-15372 # IBH connect GmbH
 15388 # OMCnet Internet Service GmbH
 15391 # Sysclay Sp. z o. o.
 15395 # Rackspace Ltd.
@@ -1030,7 +1029,6 @@
 16210 # WIIT S.p.A.
 16218 # Ingo Assion trading as "IACD Systemhaus GmbH"
 16222 # Fort Ltd
-16242 # Gluecklich GmbH
 16243 # Virtu Secure Webservices B.V.
 16245 # Sentia Denmark A/S
 16255 # IridiumProvider OU
@@ -1328,6 +1326,7 @@
 19296 # BroadbandONE, LLC
 19298 # Dedicated Logistics, Inc.
 19318 # Interserver, Inc
+19324 # Dosarrest Internet Security LTD
 19327 # BroadbandONE, LLC
 19328 # Duclos Engineering
 19330 # Tritan Internet LLC
@@ -1374,7 +1373,6 @@
 19654 # BroadbandONE, LLC
 19656 # Lehigh Secure Data LLC
 19674 # Navpoint Internet
-19679 # Dropbox, Inc.
 19682 # TeleFlex Networks, LLC
 19683 # Foren Data, Inc.
 19693 # Centrilogic, Inc.
@@ -1498,7 +1496,6 @@
 21086 # JOBCOM s.r.l.
 21100 # ROUTE 95 LLC
 21123 # Asseco Poland S.A.
-21124 # mailXpert GmbH
 21130 # IOMART CLOUD SERVICES LIMITED
 21134 # Data Management S.r.l.
 21141 # Openstack Ltd
@@ -1509,7 +1506,6 @@
 21245 # MEDIANOVA INTERNET HIZMETLERI VE TICARET ANONIM SIRKETI
 21257 # TOV IT-Park
 21260 # The Positive Internet Company Ltd
-21276 # Expert Solutions Georgia LLC
 21288 # "SPRINT" S.A.
 21336 # INFORENT GmbH
 21342 # Akamai International B.V.
@@ -1524,7 +1520,6 @@
 21437 # Aviti ltd.
 21461 # Haendle & Korte GmbH
 21472 # ServerHouse Ltd
-21473 # PFALZKOM GmbH
 21476 # all-connect Data Communications GmbH
 21499 # Host Europe GmbH
 21501 # Host Europe GmbH
@@ -1544,6 +1539,7 @@
 21665 # AmpLight Ventures LLC
 21667 # Nirvana Technology Solutions LLC
 21679 # Liquid Web, L.L.C
+21700 # Neptune Networks, LLC
 21709 # Implex.net, Inc.
 21769 # Colocation America Corporation
 21773 # HostPapa
@@ -1652,6 +1648,7 @@
 22982 # RenovoData
 23001 # Ultimate Internet Corp.
 23005 # SWITCH, LTD
+23026 # SETEC ASTRONOMY INC
 23033 # Wowrack.com
 23052 # PleskLogin Net
 23059 # Limelight Networks, Inc.
@@ -1718,7 +1715,6 @@
 23749 # HKCOLO ltd. Internet Service Provider
 23758 # KRS Hosting
 23794 # Broadmedia Corporation
-23817 # Fujitsu Limited.
 23824 # Future Spirits Co.,Ltd.
 23844 # Beijing Guanghuan Xinwang Digital
 23852 # NGNNET
@@ -1769,7 +1765,6 @@
 24235 # CHIEF Telecom Inc.
 24236 # Yahoo Bangalore Network Monitoring Center
 24238 # Dedicated Servers - Brisbane
-24250 # Miyagin Digital Solutions Co.,Ltd.
 24253 # J-Stream Inc.
 24282 # KAGOYA JAPAN Inc.
 24298 # Apollo Global Net AS, Application Service Provider, Manila
@@ -1989,7 +1984,6 @@
 26391 # RedGear, LLC
 26393 # Richmond-IX Corporation
 26405 # HORIZON DATA SOLUTIONS, LLC
-26411 # Saas.group LLC
 26414 # Unicycle, LLC
 26464 # Joyent, Inc.
 26467 # HyperTEK Corporation
@@ -2169,7 +2163,6 @@
 29140 # Hostserver GmbH
 29141 # Bradler & Krantz GmbH & Co. KG
 29145 # Centaur GmbH
-29146 # IT Consulting Group LTD
 29154 # Equinix (Finland) Oy
 29164 # Iomart Group Plc
 29169 # GANDI SAS
@@ -2939,7 +2932,6 @@
 36432 # Mirror Plus Technologies Inc.
 36436 # Infobunker, L.L.C.
 36438 # Whoa Networks Inc
-36443 # Aunalytics, Inc
 36444 # Liquid Web, L.L.C
 36446 # OCOSA Communication, LLC
 36454 # WHG Hosting Services Ltd
@@ -3398,7 +3390,6 @@
 41671 # SERVER.UA LLC
 41683 # Earth Telekomunikasyon Bilisim Internet ArGe Yaz. Hiz.Tic. Ltd. Sti
 41684 # "1 CLOUD LAB" LLC
-41696 # Ram Mobile Data (Netherlands) B.V.
 41721 # Cartagon Cloud SL
 41722 # Miran Ltd.
 41745 # Ilia Baikov
@@ -3616,6 +3607,7 @@
 43606 # Freedom Data Centers LLP
 43607 # Florian Bach
 43617 # Anna Fruehling
+43626 # GEONET SOFT SRL
 43639 # Akamai International B.V.
 43641 # SOLLUTIUM EU Sp z.o.o.
 43647 # "SERVERCORE CIS" FE LLC
@@ -3677,7 +3669,6 @@
 44256 # PS Internet Company LLP
 44259 # Ultahost, Inc.
 44273 # Host Europe GmbH
-44275 # Opin Kerfi hf
 44279 # Polcom Sp. z o.o.
 44295 # Lab Luxembourg S.A.
 44305 # Six Degrees Technology Group Limited
@@ -3822,7 +3813,6 @@
 45444 # Sempernet subsidiary of Coherent Cloud
 45454 # Web24 Virtual & Dedicated hosting service provider, Melb, Australia
 45459 # Solarix Networks Limited
-45474 # Nexusguard Pte. Ltd.
 45481 # Digital Sense Data Centre Hosting Brisbane
 45494 # NREN ASN for Misc. Root Servers and Community
 45496 # Intersoft Web Services Limited Internet Service Provider Hong Kong
@@ -4068,6 +4058,7 @@
 47839 # Zet Maximum limited
 47841 # Claranet SAS
 47846 # SEDO GmbH
+47861 # Peter E. J. Durieux
 47869 # ColoHouse LLC
 47878 # ZeXoTeK IT-Services GmbH
 47886 # Equinix (Netherlands) B.V.
@@ -4285,7 +4276,6 @@
 49392 # LLC Baxet
 49395 # RTCloud, LLC
 49400 # PageMaster Ltd
-49404 # TEZITON LLC
 49424 # New Line Solutions LLC
 49425 # Digital Realty (UK) Limited
 49427 # NETRC LLC
@@ -4406,6 +4396,7 @@
 50300 # CustodianDC Limited
 50304 # Blix Solutions AS
 50311 # Gloman SA
+50321 # FOP "Reznichenko Sergey Mykolayovich"
 50329 # PBX Hosting Ltd
 50332 # SQUILD GmbH
 50338 # GamerHost s.r.o.
@@ -4885,6 +4876,7 @@
 55081 # 24 SHELLS
 55082 # WINK Streaming LLC
 55103 # Thin-nology, LLC
+55106 # Datacate Inc.
 55116 # dominet LLC
 55130 # Provision Data Systems Inc.
 55149 # THUNDER NETWORK LTD.
@@ -4989,6 +4981,7 @@
 56158 # Digital world data online company
 56160 # VIETNIX Solution and Technology Joint Stock Company
 56161 # Exabytes Network (Singapore) Pte. Ltd.
+56179 # Symphox Information Co., LTd.
 56219 # NetSpot Pty. Ltd.
 56225 # Servers Australia Pty Ltd
 56232 # PT Royal Audrey Megah
@@ -5014,6 +5007,7 @@
 56447 # TNCA LLC
 56448 # marbis GmbH
 56453 # D2CLOUD NETWORK SERVICES (PTY) LTD
+56456 # C2NET s.r.o.
 56457 # FASTPATH IKE
 56469 # BIP21 SAS
 56485 # TheHost LLC
@@ -5810,7 +5804,6 @@
 62425 # Mailbox Internet Hizmetleri Ltd. Sti.
 62437 # Unix-Solutions BV
 62442 # Dade Samane Fanava Company (PJS)
-62444 # Virtal LLC
 62449 # Sybell Informatika Kft
 62454 # intercolo GmbH
 62466 # Giga Fortress Solutions Ltd.
@@ -5924,6 +5917,7 @@
 63252 # H5 Data Centers
 63258 # Web Hosting, Inc.
 63271 # Online Datavault, LLC
+63286 # Hop179 OU
 63292 # DC74 LLC
 63295 # Oracle Corporation
 63297 # Pacific Servers Inc.
@@ -7216,7 +7210,6 @@
 140709 # Conexeve Inc Pvt. Ltd.
 140716 # UNICOM JiangSu WuXi IDC network
 140717 # UNICOM JiangSu Suzhou IDC network
-140719 # 201309973N
 140720 # UNICOM JiangSu NanTong IDC network
 140723 # EDGE CLOUD (CAMBODIA) CO., LTD
 140736 # Edge Data Centres Pty Ltd
@@ -7630,7 +7623,6 @@
 150315 # Virtury Cloud Private Limited
 150326 # DESKTOPIP PTE. LTD.
 150337 # PENG CLOUD TECHNOLOGY LIMITED
-150367 # Future Corp.
 150368 # SERVER-G Group
 150370 # Beijing WuYuYunLian Network Technology Co., Ltd.
 150374 # Jiang Men Shi Tian Da Cloud Co. Ltd
@@ -7817,6 +7809,7 @@
 151352 # Light Moon Networks Limited
 151358 # Finovy Pte. Ltd.
 151368 # GOTMYHOST
+151383 # EZSVS Japan Co., Ltd.
 151386 # NHN Cloud Japan Corporation
 151390 # RUTILEA, Inc.
 151394 # Beijing Chuangcache Technology Co., Ltd.
@@ -8029,7 +8022,6 @@
 152958 # IPXO Technology Company Limited
 152960 # CloudTTT Hosting Services LLC
 152962 # CLOUDERA TECHNOLOGY COMPANY LIMITED
-152963 # Phuong Nam Company Limited
 152964 # Sehan Hosting Company Limited
 152965 # Green VPS Company Limitedx
 152970 # Hoa Lac Cloud Company Limited
@@ -8287,7 +8279,6 @@
 154339 # Zyn Data Technology Solutions Co., Ltd.
 154346 # OceanBlue Cloud Technology Limited
 154347 # PT Anagata Akusara Semesta
-154350 # ATZ CORP JOINT STOCK COMPANY
 154357 # OPTUSCLOUD COMMUNICATIONS PRIVATE LIMITED
 154358 # Bitdeer Malaysia SDN. BHD.
 154364 # DCConnect Vietnam Company Limited
@@ -8329,6 +8320,7 @@
 154612 # Bengalcloud International
 154614 # Infynex Innovations
 154615 # UBITECH ASIA LIMITED
+154616 # PT INFOMATICS OASE
 154626 # PT Big Data Indonesia
 154632 # Spidernet Cloud Solutions
 154633 # Sparrowhost Technologies Private Limited
@@ -8857,7 +8849,6 @@
 199912 # Layer7 Networks GmbH
 199917 # ENTREPRISE DECIMA SARL
 199924 # Vera Byte Telekomunikasyon A.S.
-199925 # Phan Nhat Nghi
 199927 # ITB-Kwadraat BV
 199928 # SAP SE
 199929 # Emircan Apak
@@ -8876,6 +8867,7 @@
 200010 # Olfe Veri Merkezi Anonim Sirketi
 200011 # Nexula GmbH
 200019 # ALEXHOST S.R.L.
+200023 # Qonnected B.V.
 200038 # CLOUDZY A I INFORMATION TECHNOLOGY L.L.C
 200044 # Stack Group, LLC
 200051 # RIZKI ABDUL AZIS
@@ -9102,7 +9094,6 @@
 201243 # EdgeAlphix LLC
 201245 # PZYTA Network Limited
 201251 # Hostzero GmbH
-201256 # MurphyHolding OU
 201262 # CloudFerro S.A
 201264 # SERVERPLUS LLC
 201273 # cubequadrat OU
@@ -9406,6 +9397,7 @@
 203011 # OSG CLOUD LIMITED
 203017 # Hamburger Wasserwerke GmbH
 203020 # HostRoyale Technologies Pvt Ltd
+203029 # Alec Putzmann
 203039 # Cavea Plus LLC
 203042 # Skelduz ApS
 203047 # ONDAFIBRA S.L.
@@ -10101,6 +10093,7 @@
 207483 # Netvia Bilisim Yazilim Danismanlik Ticaret Limited Sirketi
 207489 # RDK IT Solutions B.V.
 207497 # Cesrey Bilisim Teknolojileri Anonim Sirketi
+207498 # EXPERT MARK FZ-LLC
 207499 # ARCWARE GmbH
 207513 # LLC "HOSTOFF CSL"
 207535 # SONEXTIS GmbH
@@ -10465,6 +10458,7 @@
 209800 # Philippe Simon Pflug trading as Niesmann-Pflug ZEMA GbR
 209805 # SBCLOUD LLC
 209809 # ROCO HOST LTD
+209823 # Enki Multimedia EURL
 209824 # Georg Kroeber
 209826 # Carlos Alberto Horowicz
 209827 # Del Andujar
@@ -10536,6 +10530,7 @@
 210318 # CAPITAL OUTSOURCING SAL
 210320 # Cedric Hoogendoorn
 210329 # Kamatera Inc
+210334 # Synertech Network Inc.
 210345 # Broadband Hosting B.V.
 210346 # Phoenix Technologies AG
 210350 # Civicos Networking S.L.U.
@@ -11439,6 +11434,7 @@
 215029 # OXIGEN Data Center S.L.
 215030 # Budankailu Namrata Patra trading as AspireHosting
 215033 # SYNCHRON BILISIM ILETISIM INTERNET SANAYI VE TICARET LIMITED SIRKETI
+215035 # CONNECT-IX SAS
 215037 # DATARU OBLAKO LLC
 215039 # Nodesty LLC
 215046 # LIMITBRAVITY - LDA
@@ -11475,7 +11471,6 @@
 215196 # Middle East Advanced IT Systems Establishment
 215197 # Zero Services GmbH
 215199 # Internet CLOUD Services SL
-215206 # KHOMUTOV ARTEM SERGEEVICH
 215214 # METACRYPT (OPC) PRIVATE LIMITED
 215221 # OUR SPACE APPLIANCES d.o.o.
 215224 # NovoServe B.V.
@@ -11592,6 +11587,7 @@
 215717 # default gateway UG (haftungsbeschraenkt)
 215724 # Edgevana, Inc.
 215725 # 3301 Services Ltd.
+215727 # NS Worldwide SA
 215728 # Kamatera Inc
 215730 # H2NEXUS CLOUD SERVICES - FZCO
 215733 # Blacknight Internet Solutions Limited
@@ -11761,7 +11757,6 @@
 216473 # Bashinskii Vadim Ruslanovich
 216474 # Moritz Mantel trading as Nerdscave
 216475 # NKtelecom INC
-217916 # Hop Bilisim Teknolojileri Anonim Sirketi
 217941 # OVH SAS
 217949 # Dedi Networks LTD
 217984 # Vidurath Jayaweera trading as HostGrap Technologies
@@ -11806,6 +11801,7 @@
 218135 # TAKEHOST SOLUTIONS SRL
 218136 # Geodema Cloud Limited
 218138 # Aster Labs L.L.C-FZ
+218142 # Lunaire Technologies Ltd.
 218145 # RunVee OU
 218151 # NetzLiving GmbH
 218152 # Geodema Group Limited
@@ -11835,6 +11831,7 @@
 218251 # VPSUS NETWORKS LTD
 218253 # Ivo de Witte trading as Airnode Hosting
 218258 # ZipBit S.r.l.
+218259 # Ella Alexandrovna Shakhnazarova
 218271 # Khlebosolov Daniil Alekseevich
 218273 # Templass
 218283 # LLC KETRIX PARK
@@ -11897,7 +11894,6 @@
 218496 # Hosty FZE
 218503 # INTAC Services GmbH
 218511 # Netwerkvereniging Coloclue
-218517 # Dmitrijs Bolasnikovs
 218523 # LLC CLOUD FACILITIES
 218530 # Massive Maker sp. z o.o.
 218533 # Tmgames Oyun Yazilim Teknoloji ve Pazarlama Limited Sirketi
@@ -12042,6 +12038,7 @@
 219049 # NEBOSYSTEMS EOOD
 219050 # Teraflow LLC
 219051 # X Next Digital LLC
+219059 # Jens Weber
 219060 # Mizbani Mehr Hamin PJSC
 219064 # Akenai Products LTD
 219066 # KX712 SAS
@@ -12148,7 +12145,6 @@
 219417 # Speedi-Heberg
 219421 # Jonatan Miarecki
 219426 # LLC DDI Technology
-219427 # VERTEXCORE. PTE. LTD.
 219429 # TA Consulting & Services GmbH
 219431 # Artur Dibrova
 219440 # FunFirst s.r.o.
@@ -12478,7 +12474,6 @@
 273956 # Ebunti Colombia SAS
 273973 # APOAPSIS SPA
 273993 # EDGEUNO S.A.S
-273997 # V2NETWORKS SPA
 274006 # DATA TRUST, SOCIEDAD ANONIMA DE CAPITAL VARIABLE
 274045 # CARIBBEAN LATIN AMERICA TECHNOLOGY LIMITED
 274085 # CORPORATE SOLUTIONS S DE RL DE CV
@@ -12633,7 +12628,6 @@
 329497 # Avitech Solutions LTD
 329504 # Vilcom Networks Limited
 329532 # HEVIS CO SYSTEMS (PTY) LTD
-329569 # CFTS.CO (U) LIMITED
 329580 # The Cloud Network Limited
 329592 # Sitehub Agency Ltd
 329599 # Megin Cloud (PTY) Ltd
@@ -13330,6 +13324,7 @@
 400197 # ConocoPhillips Company
 400211 # Port 80
 400221 # HIVE Atlantic Datacentres Ltd.
+400226 # StormyCloud Inc
 400235 # WebCloudX LLC
 400245 # AlphaCentri Corporation
 400256 # dhosting.com, Inc.
@@ -13372,6 +13367,7 @@
 400548 # DartPoints Operating Company, LLC
 400549 # DartPoints Operating Company, LLC
 400553 # SuperCore LLC
+400554 # Stricity LLC
 400556 # Elcro Digital Services, LLC
 400560 # Patmos Hosting, Inc.
 400568 # Coaxis International, Inc
@@ -13543,11 +13539,13 @@
 401383 # Orionsis Ltd
 401395 # Amazon Technologies, Inc.
 401399 # BNS Services LLC
+401401 # Unredacted Inc
 401404 # ViperHost LLC
 401405 # CRUSOE ENERGY SYSTEMS LLC
 401408 # Salad Technologies, Inc.
 401423 # Ecloud LLC
 401424 # Brello Cloud
+401434 # Hytron Network Services (US) LLC
 401437 # NextGuard Solutions, Inc.
 401443 # WAP.AC LLC
 401450 # Pluxcon Network USA LLC
@@ -13636,6 +13634,7 @@
 401879 # RackNode
 401888 # Breqwatr Inc
 401889 # Infinitron Internet LLC
+401896 # MISIU LLC
 401899 # Baer Consulting, Incorporated
 401903 # Crimson Pacific Networks, LLC
 401904 # Orchard Lake Systems Inc
@@ -13653,6 +13652,7 @@
 401964 # OUTSCALE INC
 401979 # ShellCraft
 401981 # RossHosting LLC
+401984 # Tomorin Network, LLC
 401990 # StormNode Systems LLC
 402000 # Atwab Inc.
 402001 # Certida LLC
@@ -13996,3 +13996,4 @@
 403240 # HOSTNEY, LLC
 403251 # Metrahit
 403270 # Farm GPU Inc.
+403309 # ZanHosting Corporation

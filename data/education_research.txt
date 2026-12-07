@@ -777,7 +777,6 @@
 3268 # University of Cyprus
 3275 # CINECA CONSORZIO INTERUNIVERSITARIO
 3314 # HUN-REN Wigner Research Centre for Physics
-3316 # Join-stock company "Internet Exchange"MSK-IX"
 3317 # Universiteit van Amsterdam
 3319 # User Association of Ukrainian Research and Academic Network URAN
 3323 # National Technical University of Athens
@@ -1280,7 +1279,6 @@
 9867 # VISION College of Jeonju
 9868 # Catholic University of DAEGU
 9870 # DONG-EUI UNIVERSITY
-9871 # Gyeong Sang Buk-Do Office of Education
 9877 # Ngee Ann Polytechnic Computer Center
 9885 # NKN INTERNET GATEWAY NETWORK
 9903 # Rajamangala Institute of Technology
@@ -2042,6 +2040,7 @@
 21182 # Opole University
 21274 # State Scientific Enterprise 'United Institute of Informatics Problems of National Academy of Sciences of Belarus' (UIIP NASB)
 21320 # GEANT Vereniging
+21324 # OSRODEK STUDIoW WSCHODNICH IM. MARKA KARPIA W WARSZAWIE
 21506 # Fundação Universidade de Brasília
 21517 # Kennesaw State University
 21520 # Instituto Tecnologico Autonomo de Mexico(ITAM)
@@ -2903,7 +2902,7 @@
 36416 # Clackamas Education Service District
 36427 # Vassar College
 36441 # University of Georgia
-36450 # University of Texas System Administration
+36450 # The University of Texas System
 36506 # Woodward Academy
 36538 # San Jacinto College District
 36589 # BARNES & NOBLE COLLEGE BOOKSELLERS
@@ -3284,6 +3283,7 @@
 46266 # Marian University
 46283 # Harding University, Inc.
 46290 # MtSAC
+46307 # Centauri Solutions, LLC
 46310 # The Scripps Research Institute
 46321 # Forney Independent School District
 46329 # TOURO UNIVERSITY NEVADA
@@ -3800,7 +3800,6 @@
 59648 # Sha'arei-Mishpat-college
 59714 # Federal State Budgetary Educational Institution of Higher Education "Kurgan State University"
 59794 # Amirkabir University of Technology
-59832 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 59863 # Norsk Regnesentral STI
 59912 # University of Zanjan
 59962 # Shiraz University
@@ -6322,7 +6321,6 @@
 211008 # Arturs Lihners
 211013 # Reseau scientifique valaisan (VSnet)
 211072 # MFI INVESTMENTS LIMITED
-211155 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 211218 # KYIV NATIONAL UNIVERSITY OF CONSTRUCTION AND ARCHITECTURE
 211249 # Yildiz Teknik Universitesi
 211258 # Federal state autonomous institution of higher education "Moscow State Institute of International Relations (University)"
@@ -6457,7 +6455,6 @@
 218181 # Technische Universitaet Wien
 218182 # Technische Universitaet Wien
 218183 # Technische Universitaet Wien
-218259 # Ella Alexandrovna Shakhnazarova
 218264 # Universitaet Kassel
 218294 # Meridian Backbone
 218338 # Dominic Grimm
