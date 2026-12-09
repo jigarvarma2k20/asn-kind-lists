@@ -806,7 +806,6 @@
 2144 # South Australian Government Department of Employment
 2274 # Congressional Budget Office
 2275 # United States Department of Defense (DoD)
-2278 # Orange S.A.
 2378 # DOI - BIA
 2383 # Office of Technology Assessment
 2384 # Architect of the Capitol
@@ -2168,7 +2167,6 @@
 16502 # City of Phoenix
 16538 # Pacific Disaster Center
 16569 # City of Calgary
-16623 # Alberta Health Services
 16627 # Board of Commissioners of the County of Allen
 16697 # City of Columbia, MO
 16701 # AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA)
@@ -3103,7 +3101,6 @@
 36482 # County of Placer
 36514 # Florida Legislature
 36532 # Export Import Bank of the U.S
-36534 # Alberta Health Services
 36542 # Gwinnett County Government
 36548 # City of Jacksonville, Florida
 36553 # Baltimore City Police Department
@@ -3500,7 +3497,7 @@
 45434 # Cambelltown Council
 45442 # Department of Parliamentary Services,
 45450 # Makati City Government AS (ETPI Client)
-45467 # Department of Energy and Public Works
+45467 # Department of Housing and Public Works
 45480 # PO Box 805
 45503 # Legal Execution Department
 45506 # Department of Foreign Affairs and Trade
@@ -4184,6 +4181,7 @@
 62548 # City of Norwich Department of Public Utilities
 62559 # CITY OF PEORIA
 62616 # California Health Benefit Exchange
+62648 # City of Mont Belvieu
 62658 # City of Wyandotte
 62680 # City & Borough of Juneau
 62694 # Superior Court of California, County of Santa Barbara
@@ -5510,6 +5508,7 @@
 200559 # Botkyrka Kommun
 200568 # LEPL Digital Governance Agency
 200570 # Kommunale Informationsdienste Magdeburg GmbH
+200594 # Soft Partner Szczypiorski Spolka Jawna
 200630 # Valtion tieto - Ja viestintatekniikkakeskus Valtori
 200648 # Centrum Personalizacji Dokumentow Ministerstwa Spraw Wewnetrznych i Administracji
 200657 # Landkreis Darmstadt-Dieburg
