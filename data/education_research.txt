@@ -79,7 +79,7 @@
 237 # Merit Network Inc.
 238 # Merit Network Inc.
 239 # University of Toronto
-261 # RENATER-LR
+261 # RENATER
 264 # SRI International
 268 # Uniformed Services University of the Health Sciences
 271 # BCNET
@@ -88,7 +88,7 @@
 291 # ESnet
 292 # ESnet
 293 # ESnet
-294 # RENATER-LR
+294 # RENATER
 299 # University of California, Irvine
 302 # Baylor College of Medicine
 304 # SRI International
@@ -107,11 +107,13 @@
 567 # Los Nettos
 574 # Pittsburgh Supercomputing Center
 589 # University of North Texas
+590 # EASInet Operations Center Riemenschneiderstrasse 11 D-5300 Bonn 2 DE
+593 # Easinet Air Base Cern, Geneva CH
 599 # SRI International
 600 # OARnet
 611 # NB-PEI Educational Computer Network
 614 # California State University, Office of the Chancellor
-669 # RENATER-LR
+669 # RENATER
 675 # Minnesota State Colleges and Universities
 677 # Arizona State University
 679 # Technische Universitat Wien
@@ -136,18 +138,18 @@
 759 # Merit Network Inc.
 760 # Vienna University
 766 # Entidad Publica Empresarial Red.es
-774 # RENATER-LR
-775 # RENATER-LR
-776 # RENATER-LR
-777 # CEA-Saclay
-778 # RENATER-LR
-779 # RENATER-LR
-780 # RENATER-LR
-781 # RENATER-LR
-782 # RENATER-LR
-783 # RENATER-LR
+774 # RENATER
+775 # RENATER
+776 # RENATER
+777 # RENATER
+778 # RENATER
+779 # RENATER
+780 # RENATER
+781 # RENATER
+782 # RENATER
+783 # RENATER
 786 # Jisc Services Limited
-789 # RENATER-LR
+789 # RENATER
 802 # York University
 819 # LARG*net London and Region Global Computer Network
 823 # University of Western Ontario
@@ -269,7 +271,7 @@
 1230 # Tertiary Education and Research Network of South Africa
 1231 # Tertiary Education and Research Network of South Africa
 1232 # Tertiary Education and Research Network of South Africa
-1235 # RENATER-LR
+1235 # RENATER
 1237 # KISTI
 1249 # University of Massachusetts - AMHERST
 1250 # NUS Information Technology
@@ -285,14 +287,14 @@
 1292 # Instituto Tecnológico y de Estudios Superiores de Monterrey
 1296 # University of Chili
 1297 # CERN - European Organization for Nuclear Research
-1300 # RENATER-LR
-1302 # RENATER-LR
-1303 # RENATER-LR
-1305 # RENATER-LR
-1306 # RENATER-LR
-1307 # RENATER-LR
-1308 # RENATER-LR
-1309 # RENATER-LR
+1300 # RENATER
+1302 # RENATER
+1303 # RENATER
+1305 # RENATER
+1306 # RENATER
+1307 # RENATER
+1308 # RENATER
+1309 # RENATER
 1312 # Virginia Polytechnic Institute and State Univ.
 1318 # Imperial Cancer Research Fund Lincoln's Inn Fields London WC2A 3PX GB
 1351 # University of Vermont
@@ -318,26 +320,26 @@
 1703 # University of Minnesota
 1704 # Korea Advanced Institute of Science and Technology
 1706 # The University of Arizona
-1707 # RENATER-LR
-1708 # RENATER-LR
-1709 # RENATER-LR
-1710 # RENATER-LR
-1711 # RENATER-LR
-1712 # RENATER-LR
-1713 # RENATER-LR
-1714 # RENATER-LR
-1715 # RENATER-LR
-1716 # RENATER-LR
-1717 # RENATER-LR
-1718 # RENATER-LR
-1719 # RENATER-LR
-1720 # RENATER-LR
-1721 # RENATER-LR
-1722 # RENATER-LR
-1723 # RENATER-LR
-1724 # RENATER-LR
-1725 # RENATER-LR
-1726 # RENATER-LR
+1707 # RENATER
+1708 # RENATER
+1709 # RENATER
+1710 # RENATER
+1711 # RENATER
+1712 # RENATER
+1713 # RENATER
+1714 # RENATER
+1715 # RENATER
+1716 # RENATER
+1717 # RENATER
+1718 # RENATER
+1719 # RENATER
+1720 # RENATER
+1721 # RENATER
+1722 # RENATER
+1723 # RENATER
+1724 # RENATER
+1725 # RENATER
+1726 # RENATER
 1734 # Contra Costa County Regional Occupation Program / Richmond
 1736 # Marquette University
 1739 # Tampere University Foundation
@@ -372,26 +374,26 @@
 1926 # Tampere University Foundation
 1929 # University of Massachusetts - AMHERST
 1930 # Fundacao para a Ciencia e a Tecnologia, I.P.
-1935 # RENATER-LR
-1936 # RENATER-LR
-1937 # RENATER-LR
-1938 # RENATER-LR
-1939 # RENATER-LR
-1940 # RENATER-LR
-1941 # RENATER-LR
-1942 # RENATER-LR
-1943 # RENATER-LR
-1944 # RENATER-LR
-1945 # RENATER-LR
-1946 # RENATER-LR
-1947 # RENATER-LR
-1948 # RENATER-LR
-1949 # RENATER-LR
-1950 # RENATER-LR
-1951 # RENATER-LR
-1952 # RENATER-LR
-1953 # RENATER-LR
-1954 # RENATER-LR
+1935 # RENATER
+1936 # RENATER
+1937 # RENATER
+1938 # RENATER
+1939 # RENATER
+1940 # RENATER
+1941 # RENATER
+1942 # RENATER
+1943 # RENATER
+1944 # RENATER
+1945 # RENATER
+1946 # RENATER
+1947 # RENATER
+1948 # RENATER
+1949 # RENATER
+1950 # RENATER
+1951 # RENATER
+1952 # RENATER
+1953 # RENATER
+1954 # RENATER
 1955 # KIFU (Governmental Info Tech Development Agency)
 1967 # Middle East Technical University
 1968 # UMASSNET
@@ -409,56 +411,56 @@
 2040 # Istituto Nazionale di Fisica Nucleare INFN
 2041 # St. Norbert College
 2055 # Louisiana State University
-2057 # RENATER-LR
-2058 # RENATER-LR
-2059 # RENATER-LR
-2060 # RENATER-LR
-2061 # RENATER-LR
-2062 # RENATER-LR
-2063 # RENATER-LR
-2064 # RENATER-LR
-2065 # RENATER-LR
-2066 # RENATER-LR
-2067 # RENATER-LR
-2068 # RENATER-LR
-2069 # RENATER-LR
-2070 # RENATER-LR
-2071 # RENATER-LR
-2072 # RENATER-LR
-2073 # RENATER-LR
-2074 # RENATER-LR
-2075 # RENATER-LR
-2076 # RENATER-LR
-2077 # RENATER-LR
-2078 # RENATER-LR
-2079 # RENATER-LR
-2080 # RENATER-LR
-2081 # RENATER-LR
-2082 # RENATER-LR
-2083 # RENATER-LR
-2084 # RENATER-LR
-2085 # RENATER-LR
-2086 # RENATER-LR
-2087 # RENATER-LR
-2088 # RENATER-LR
-2089 # RENATER-LR
-2090 # RENATER-LR
-2091 # RENATER-LR
-2092 # RENATER-LR
-2093 # RENATER-LR
-2094 # RENATER-LR
-2095 # RENATER-LR
-2096 # RENATER-LR
-2097 # RENATER-LR
-2098 # RENATER-LR
-2099 # RENATER-LR
-2100 # RENATER-LR
-2101 # RENATER-LR
-2102 # RENATER-LR
-2103 # RENATER-LR
-2104 # RENATER-LR
-2105 # RENATER-LR
-2106 # RENATER-LR
+2057 # RENATER
+2058 # RENATER
+2059 # RENATER
+2060 # RENATER
+2061 # RENATER
+2062 # RENATER
+2063 # RENATER
+2064 # RENATER
+2065 # RENATER
+2066 # RENATER
+2067 # RENATER
+2068 # RENATER
+2069 # RENATER
+2070 # RENATER
+2071 # RENATER
+2072 # RENATER
+2073 # RENATER
+2074 # RENATER
+2075 # RENATER
+2076 # RENATER
+2077 # RENATER
+2078 # RENATER
+2079 # RENATER
+2080 # RENATER
+2081 # RENATER
+2082 # RENATER
+2083 # RENATER
+2084 # RENATER
+2085 # RENATER
+2086 # RENATER
+2087 # RENATER
+2088 # RENATER
+2089 # RENATER
+2090 # RENATER
+2091 # RENATER
+2092 # RENATER
+2093 # RENATER
+2094 # RENATER
+2095 # RENATER
+2096 # RENATER
+2097 # RENATER
+2098 # RENATER
+2099 # RENATER
+2100 # RENATER
+2101 # RENATER
+2102 # RENATER
+2103 # RENATER
+2104 # RENATER
+2105 # RENATER
+2106 # RENATER
 2107 # ARNES
 2108 # Croatian Academic and Research Network
 2114 # ESCUELAS DE ESTUDIOS SUPERIORES ESIC SACERDOTES DEL CORAZON DE JESUS PADRES REPARADORES
@@ -469,203 +471,203 @@
 2151 # CENIC
 2152 # CENIC
 2153 # CENIC
-2174 # RENATER-LR
-2175 # RENATER-LR
-2176 # RENATER-LR
-2177 # RENATER-LR
-2178 # RENATER-LR
-2179 # RENATER-LR
-2180 # RENATER-LR
-2181 # RENATER-LR
-2182 # RENATER-LR
-2183 # RENATER-LR
-2184 # RENATER-LR
-2185 # RENATER-LR
-2186 # RENATER-LR
-2187 # RENATER-LR
-2188 # RENATER-LR
-2189 # RENATER-LR
-2190 # RENATER-LR
-2191 # RENATER-LR
-2192 # RENATER-LR
-2193 # RENATER-LR
-2194 # RENATER-LR
-2195 # RENATER-LR
-2196 # RENATER-LR
-2197 # RENATER-LR
-2198 # RENATER-LR
-2199 # RENATER-LR
-2200 # RENATER-LR
-2201 # RENATER-LR
-2202 # RENATER-LR
-2203 # RENATER-LR
-2204 # RENATER-LR
-2205 # RENATER-LR
-2206 # RENATER-LR
-2207 # RENATER-LR
-2208 # RENATER-LR
-2209 # RENATER-LR
-2210 # RENATER-LR
-2211 # RENATER-LR
-2212 # RENATER-LR
-2213 # RENATER-LR
-2214 # RENATER-LR
-2215 # RENATER-LR
-2216 # RENATER-LR
-2217 # RENATER-LR
-2218 # RENATER-LR
-2219 # RENATER-LR
-2220 # RENATER-LR
-2221 # RENATER-LR
-2222 # RENATER-LR
-2223 # RENATER-LR
-2224 # RENATER-LR
-2225 # RENATER-LR
-2226 # RENATER-LR
-2227 # RENATER-LR
-2228 # RENATER-LR
-2229 # RENATER-LR
-2230 # RENATER-LR
-2231 # RENATER-LR
-2232 # RENATER-LR
-2233 # RENATER-LR
-2234 # RENATER-LR
-2235 # RENATER-LR
-2236 # RENATER-LR
-2237 # RENATER-LR
-2238 # RENATER-LR
-2239 # RENATER-LR
-2240 # RENATER-LR
-2241 # RENATER-LR
-2242 # RENATER-LR
-2243 # RENATER-LR
-2244 # RENATER-LR
-2245 # RENATER-LR
-2246 # RENATER-LR
-2247 # RENATER-LR
-2248 # RENATER-LR
-2249 # RENATER-LR
-2250 # RENATER-LR
-2251 # RENATER-LR
-2252 # RENATER-LR
-2253 # RENATER-LR
-2254 # RENATER-LR
-2255 # RENATER-LR
-2256 # RENATER-LR
-2257 # RENATER-LR
-2258 # RENATER-LR
-2259 # RENATER-LR
-2260 # RENATER-LR
-2261 # RENATER-LR
-2262 # RENATER-LR
-2263 # RENATER-LR
-2264 # RENATER-LR
-2265 # RENATER-LR
-2266 # RENATER-LR
-2267 # RENATER-LR
-2268 # RENATER-LR
-2269 # RENATER-LR
-2270 # RENATER-LR
-2271 # RENATER-LR
-2272 # RENATER-LR
-2273 # RENATER-LR
+2174 # RENATER
+2175 # RENATER
+2176 # RENATER
+2177 # RENATER
+2178 # RENATER
+2179 # RENATER
+2180 # RENATER
+2181 # RENATER
+2182 # RENATER
+2183 # RENATER
+2184 # RENATER
+2185 # RENATER
+2186 # RENATER
+2187 # RENATER
+2188 # RENATER
+2189 # RENATER
+2190 # RENATER
+2191 # RENATER
+2192 # RENATER
+2193 # RENATER
+2194 # RENATER
+2195 # RENATER
+2196 # RENATER
+2197 # RENATER
+2198 # RENATER
+2199 # RENATER
+2200 # RENATER
+2201 # RENATER
+2202 # RENATER
+2203 # RENATER
+2204 # RENATER
+2205 # RENATER
+2206 # RENATER
+2207 # RENATER
+2208 # RENATER
+2209 # RENATER
+2210 # RENATER
+2211 # RENATER
+2212 # RENATER
+2213 # RENATER
+2214 # RENATER
+2215 # RENATER
+2216 # RENATER
+2217 # RENATER
+2218 # RENATER
+2219 # RENATER
+2220 # RENATER
+2221 # RENATER
+2222 # RENATER
+2223 # RENATER
+2224 # RENATER
+2225 # RENATER
+2226 # RENATER
+2227 # RENATER
+2228 # RENATER
+2229 # RENATER
+2230 # RENATER
+2231 # RENATER
+2232 # RENATER
+2233 # RENATER
+2234 # RENATER
+2235 # RENATER
+2236 # RENATER
+2237 # RENATER
+2238 # RENATER
+2239 # RENATER
+2240 # RENATER
+2241 # RENATER
+2242 # RENATER
+2243 # RENATER
+2244 # RENATER
+2245 # RENATER
+2246 # RENATER
+2247 # RENATER
+2248 # RENATER
+2249 # RENATER
+2250 # RENATER
+2251 # RENATER
+2252 # RENATER
+2253 # RENATER
+2254 # RENATER
+2255 # RENATER
+2256 # RENATER
+2257 # RENATER
+2258 # RENATER
+2259 # RENATER
+2260 # RENATER
+2261 # RENATER
+2262 # RENATER
+2263 # RENATER
+2264 # RENATER
+2265 # RENATER
+2266 # RENATER
+2267 # RENATER
+2268 # RENATER
+2269 # RENATER
+2270 # RENATER
+2271 # RENATER
+2272 # RENATER
+2273 # RENATER
 2381 # WiscNet
 2382 # WiscNet
 2385 # KRIBB(Korea Research Institute of Bioscience Biotechnology)
-2387 # RENATER-LR
-2388 # RENATER-LR
-2389 # RENATER-LR
-2390 # RENATER-LR
-2391 # RENATER-LR
-2392 # RENATER-LR
-2393 # RENATER-LR
-2394 # RENATER-LR
-2395 # RENATER-LR
-2396 # RENATER-LR
-2397 # RENATER-LR
-2398 # RENATER-LR
-2399 # RENATER-LR
-2400 # RENATER-LR
-2401 # RENATER-LR
-2402 # RENATER-LR
-2403 # RENATER-LR
-2404 # RENATER-LR
-2405 # RENATER-LR
-2406 # RENATER-LR
-2407 # RENATER-LR
-2408 # RENATER-LR
-2409 # RENATER-LR
-2410 # RENATER-LR
-2411 # RENATER-LR
-2412 # RENATER-LR
-2413 # RENATER-LR
-2414 # RENATER-LR
-2415 # RENATER-LR
-2416 # RENATER-LR
-2417 # RENATER-LR
-2418 # RENATER-LR
-2419 # RENATER-LR
-2420 # RENATER-LR
-2421 # RENATER-LR
-2422 # RENATER-LR
-2423 # RENATER-LR
-2424 # RENATER-LR
-2425 # RENATER-LR
-2426 # RENATER-LR
-2427 # RENATER-LR
-2428 # RENATER-LR
-2429 # RENATER-LR
-2430 # RENATER-LR
-2431 # RENATER-LR
-2432 # RENATER-LR
-2433 # RENATER-LR
-2434 # RENATER-LR
-2435 # RENATER-LR
-2436 # RENATER-LR
-2437 # RENATER-LR
-2438 # RENATER-LR
-2439 # RENATER-LR
-2440 # RENATER-LR
-2441 # RENATER-LR
-2442 # RENATER-LR
-2443 # RENATER-LR
-2444 # RENATER-LR
-2445 # RENATER-LR
-2446 # RENATER-LR
-2447 # RENATER-LR
-2448 # RENATER-LR
-2449 # RENATER-LR
-2450 # RENATER-LR
-2451 # RENATER-LR
-2452 # RENATER-LR
-2453 # RENATER-LR
-2454 # RENATER-LR
-2455 # RENATER-LR
-2456 # RENATER-LR
-2457 # RENATER-LR
-2458 # RENATER-LR
-2459 # RENATER-LR
-2460 # RENATER-LR
-2461 # RENATER-LR
-2462 # RENATER-LR
-2463 # RENATER-LR
-2464 # RENATER-LR
-2465 # RENATER-LR
-2466 # RENATER-LR
-2467 # RENATER-LR
-2468 # RENATER-LR
-2469 # RENATER-LR
-2470 # RENATER-LR
-2471 # RENATER-LR
-2472 # RENATER-LR
-2473 # RENATER-LR
-2474 # RENATER-LR
-2475 # RENATER-LR
-2476 # RENATER-LR
-2477 # RENATER-LR
-2478 # RENATER-LR
-2479 # RENATER-LR
-2480 # RENATER-LR
+2387 # RENATER
+2388 # RENATER
+2389 # RENATER
+2390 # RENATER
+2391 # RENATER
+2392 # RENATER
+2393 # RENATER
+2394 # RENATER
+2395 # RENATER
+2396 # RENATER
+2397 # RENATER
+2398 # RENATER
+2399 # RENATER
+2400 # RENATER
+2401 # RENATER
+2402 # RENATER
+2403 # RENATER
+2404 # RENATER
+2405 # RENATER
+2406 # RENATER
+2407 # RENATER
+2408 # RENATER
+2409 # RENATER
+2410 # RENATER
+2411 # RENATER
+2412 # RENATER
+2413 # RENATER
+2414 # RENATER
+2415 # RENATER
+2416 # RENATER
+2417 # RENATER
+2418 # RENATER
+2419 # RENATER
+2420 # RENATER
+2421 # RENATER
+2422 # RENATER
+2423 # RENATER
+2424 # RENATER
+2425 # RENATER
+2426 # RENATER
+2427 # RENATER
+2428 # RENATER
+2429 # RENATER
+2430 # RENATER
+2431 # RENATER
+2432 # RENATER
+2433 # RENATER
+2434 # RENATER
+2435 # RENATER
+2436 # RENATER
+2437 # RENATER
+2438 # RENATER
+2439 # RENATER
+2440 # RENATER
+2441 # RENATER
+2442 # RENATER
+2443 # RENATER
+2444 # RENATER
+2445 # RENATER
+2446 # RENATER
+2447 # RENATER
+2448 # RENATER
+2449 # RENATER
+2450 # RENATER
+2451 # RENATER
+2452 # RENATER
+2453 # RENATER
+2454 # RENATER
+2455 # RENATER
+2456 # RENATER
+2457 # RENATER
+2458 # RENATER
+2459 # RENATER
+2460 # RENATER
+2461 # RENATER
+2462 # RENATER
+2463 # RENATER
+2464 # RENATER
+2465 # RENATER
+2466 # RENATER
+2467 # RENATER
+2468 # RENATER
+2469 # RENATER
+2470 # RENATER
+2471 # RENATER
+2472 # RENATER
+2473 # RENATER
+2474 # RENATER
+2475 # RENATER
+2476 # RENATER
+2477 # RENATER
+2478 # RENATER
+2479 # RENATER
+2480 # RENATER
 2487 # Institute for Theoretical & Experimental Physicis B.Cheremushkinskaja 25 Moscow, 117259 RU
 2488 # International Institute for Applied Systems Analysis
 2494 # MUWNET Autonomous System
@@ -1609,7 +1611,6 @@
 14468 # Rider University
 14478 # Recurse Center
 14486 # Occidental College
-14490 # Nexavo Ltd.
 14512 # Bentley University
 14513 # Des Moines Area Community College
 14518 # Sanford Burnham Prebys Medical Discovery Institute
@@ -2059,7 +2060,6 @@
 21810 # Tempe School District #3
 21815 # Weatherford College
 21846 # Region One Education Service Center
-21868 # A10H LLC
 21895 # New York Law School
 21924 # Kern High School District
 21939 # Phillips Community College of the University of Arkansas
@@ -2758,7 +2758,6 @@
 32818 # Cleveland State University
 32820 # Nipissing University
 32828 # Wyoming Community College Commission
-32864 # Converse in Code Inc.
 32876 # Lycoming College
 32891 # Middlebury College
 32907 # University of St. Thomas
@@ -2816,7 +2815,6 @@
 33600 # Tennessee Technological University
 33602 # Tele-Universite
 33608 # Hood College
-33622 # NEXET, LLC
 33629 # Northern Kentucky University
 33632 # Morehead State University
 33636 # Wofford College
@@ -2846,7 +2844,6 @@
 34883 # FH JOANNEUM Gesellschaft mbH
 34934 # ANS ACADEMY LIMITED
 34945 # Qatar Foundation for Education, Science and Community Development
-35008 # Kerfuffle, LLC
 35038 # INESC TEC - Instituto De Engenharia De Sistemas E Computadores, Tecnologia E Ciencia
 35043 # Allameh Tabataba'i University
 35052 # ACONET
@@ -3175,7 +3172,6 @@
 42873 # Max-Planck-Gesellschaft zur Forderung der Wissenschaften e.V.
 42907 # Research Institute Of Petroleum Industry
 43030 # Tajik Academician Research and Educational Network Association
-43099 # Curie Point AB
 43115 # Consorci Institut de Fisica Altes Energies
 43206 # Ternopil Ivan Pul'uj National Technical University
 43384 # State University of Intelligent Technologies and Telecommunications
@@ -3283,7 +3279,6 @@
 46266 # Marian University
 46283 # Harding University, Inc.
 46290 # MtSAC
-46307 # Centauri Solutions, LLC
 46310 # The Scripps Research Institute
 46321 # Forney Independent School District
 46329 # TOURO UNIVERSITY NEVADA
@@ -4294,6 +4289,7 @@
 137569 # The Corporation of the Trustees of the Roman Catholic Archdi
 137617 # Indian Institute Of Management Ahmedabad
 137706 # National University
+137749 # NANJING FUTURE NETWORK INDUSTRY INNOVATION Co,.LTD
 137769 # Shenzhen Cyberspace Laboratory
 137770 # Shenzhen Cyberspace Laboratory
 137837 # Children's Medical Research Institute
@@ -4373,7 +4369,6 @@
 138920 # Royal University of Bhutan
 138923 # Sonargaon University (SU) Trust
 138945 # BALLARAT AND QUEEN'S ANGLICAN GRAMMAR SCHOOL
-138946 # Kunagisa Laboratory Teishin (Telecommunication) department
 138956 # Miriam College
 139024 # Iqra University
 139137 # Chinese Academy of Telecommunication Research
@@ -6156,12 +6151,9 @@
 202012 # GEANT Vereniging
 202079 # MERI JSC
 202121 # Politechnika Warszawska Filia w Plocku
-202151 # IRIX Systems
 202224 # Giannis Kontos
-202562 # Aperture Networks
 202571 # Kharazmi University
 202575 # University of Hull
-202585 # bgp.rodeo
 202653 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 202720 # Faculty of Electronic Engineering
 202734 # Junqi Tian
@@ -6216,7 +6208,6 @@
 205046 # FZI Forschungszentrum Informatik
 205140 # RASH - Rrjeti Akademik Shqiptar
 205319 # Insead Association declaree:
-205415 # Hossein Ashraf Semnani
 205451 # UNITED NATIONS SYSTEM STAFF COLLEGE (UNSSC)
 205551 # Blep.cz, z. s.
 205656 # User Association of Ukrainian Research and Academic Network URAN
@@ -6241,44 +6232,34 @@
 206569 # Paul-Henri Zimmerlin
 206802 # UNIWERSYTET MUZYCZNY FRYDERYKA CHOPINA
 206887 # Istanbul Medeniyet Universitesi
-207080 # Jack Fillan
 207129 # Universitatea de Stiinte Agronomice si Medicina Veterinara Bucuresti
 207186 # Kauno Technologijos Universitetas
-207258 # Conor Liam Burns
 207300 # Stephane Blondeau
-207314 # CHIU NGAI MAN
 207373 # Federal State Budgetary Educational Institution of Higher Education "Altai State Pedagogical University"
 207390 # Koulutuskuntayhtyma OSAO
 207427 # IBILLY MEDIA GROUP LTD
 207431 # AUB Limited
 207507 # Non-profit joint-stock company "Karaganda technical University"
-207529 # NYANLOLI LTD
 207592 # Gesellschaft fuer wissenschaftliche Datenverarbeitung mbH, Goettingen
 207611 # Rheinische Friedrich-Wilhelms-Universitaet Bonn
 207635 # Matteo Zannini
 207714 # Fundacion Tecnalia Research and Innovation
-207792 # Darius Jockel
 207846 # Lauren Renee Kelly
 207910 # Damien Lacoste
 207969 # Fundacao para a Ciencia e a Tecnologia, I.P.
 207978 # FITS KNTS SO RAN
 208059 # Hermann Lienstromberg
 208162 # Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.
-208266 # Hanqi Yang
 208275 # ETNA SARL
 208325 # European University at Saint Petersburg
-208460 # Alexander Beck
-208487 # HASAN CAGRI AKSU
 208657 # Federal State Budgetary Educational Institution of Higher Education "Astrakhan State University"
 208671 # Universitatea de Stat de Medicina si Farmacie Nicolae Testemitanu din Republica Moldova
-208679 # YIKAI-ZHAO
-208790 # Stepan Duda
 208903 # Federal State Budgetary Institution Budker Institute of Nuclear Physics of Siberian Branch Russian Academy of Sciences
 209098 # University of Sarajevo
 209136 # Institut Mines Telecom (IMT) Atlantique - Bretagne - Pays de la Loire
 209226 # Centre hospitalier universitaire de Tivoli - Institut medical des Mutualites socialistes
 209294 # Fan Zhang
-209297 # NICHI YOROZUYA LTD
+209297
 209300 # Wende Tan
 209314 # Akademia Sztuk Pieknych w Warszawie
 209335 # Technical University of Munich
@@ -6291,7 +6272,6 @@
 209631 # CONSORZIO TOPIX - TORINO E PIEMONTE EXCHANGE POINT
 209650 # Wu Zhiyuan
 209698 # Federal State Budgetary Educational Institution of Higher Education "Volga State University of Technology"
-209745 # Hannes Eberhardt
 209849 # Isfahan University of Technology
 209885 # ALTAI INSTITUTE OF DIGITAL TECHNOLOGIES AND EDUCATION QUALITY ASSESSMENT NAMED AFTER OLEG ROSTISLAVOVICH LVOV
 210023 # Christian Wieczorek
@@ -6301,15 +6281,12 @@
 210248 # NORTHERN BORDER UNIVERSITY
 210276 # FEDERAL STATE BUDGET EDUCATIONAL ESTABLISHMENT OF HIGHER EDUCATION "MOSCOW STATE LAW UNIVERSITY NAMED AFTER O.E KUTAFIN (MSLA)"
 210358 # IMEC (Interuniversitair Micro-Electronica Centrum) VZW
-210384 # MAOLIN HUANG
 210482 # Max-Delbrueck-Centrum fuer Molekulare Medizin in der Helmholtz-Gemeinschaft
-210562 # WURZELLOS LLC
 210565 # Faculty of Computer Science and Engineering - Ss. Cyril and Methodius University in Skopje
 210583 # Khatam Academic Institute
 210594 # TURK HAVA KURUMU UNIVERSITESI
 210690 # Istanbul Arel Universitesi
 210698 # Financial University under the Government of the Russian Federation
-210715 # Nik Rozman
 210748 # Edu Invest SH.P.K.
 210774 # Inha University in Tashkent
 210781 # Brain PEACE Science Foundation, Inc.
@@ -6341,7 +6318,6 @@
 211779 # Cyprus Research and Academic Network (CYNET)
 211817 # Wirtschafts- und Sozialwissenschaftliches Rechenzentrum
 211850 # Groupe ESIEA Association declaree
-211870 # Nikolaus Walther
 211941 # UnternehmerTUM GmbH
 212023 # University of Plovdiv "Paisiy Hilendarski"
 212034 # Zezhu Yu
@@ -6399,7 +6375,6 @@
 214003 # Iranian Research Organization for Science & Technology
 214023 # Institut Mines-telecom trading as Telecom Paris site de Palaiseau
 214070 # SCES COMMUNS IMT BUSINESS SCHOOL TELECOM SUD PARIS
-214145 # Seyed Pouria Mousavizadeh Tehrani
 214201 # Federal State Budgetary Educational Institution of Higher Education "Mirea - Russian Technological University"
 214341 # Stefan Mincu
 214516 # Fundacion Universitaria San Pablo-CEU
@@ -6420,13 +6395,11 @@
 215431 # Universitaetsklinikum Bonn
 215629 # Viipurin Reaalikoulu Oy
 215713 # United Education Company, CJSC
-215715 # Valerii Solodovichenko
 215750 # DAQIAN HUANG
 215797 # Technische Universitaet Dresden
 215908 # School of Electrical Engineering, University of Belgrade
 215928 # Centre Hospitalier Universitaire de Toulouse
 215977 # TUBITAK MAM
-216049 # Kullawat Chaowanawatee
 216105 # Foerderung von Wissenschaft und Technik an Schulen
 216137 # Institutia Publica Universitatea Tehnica a Moldovei - IP UTM
 216191 # Riad Vargas
@@ -6456,7 +6429,6 @@
 218182 # Technische Universitaet Wien
 218183 # Technische Universitaet Wien
 218264 # Universitaet Kassel
-218294 # Meridian Backbone
 218338 # Dominic Grimm
 218349 # Benjamin Turquet de Beauregard
 218353 # Politechnika Lubelska
@@ -6467,17 +6439,12 @@
 218593 # Xavier Horwood trading as Teamriverbubbles
 218610 # Abdullah Al Salem University
 218614 # Hoehere Technische Bundeslehr und Versuchsanstalt Villach
-218634 # Thomas Debie
 218744 # Aydan Abrahams
 218750 # Egor Belanov
-218804 # Mahmood Althawadi
-218820 # WEI JEN CHANG
-218871 # Kazuto Nishio
 218928 # Carl Fischer
 218985 # YU WANG
 218996 # University of Prishtina
 219011 # Giosue' Casagrande
-219013 # Santiago Fernandez Fernandez
 219078 # CHENG JIZHONG
 219166 # Markus Heptner
 219210 # ZiMo Wang
@@ -6819,7 +6786,6 @@
 393332 # McAllen Independent School District
 393334 # Camden City School District
 393337 # The University of Hartford
-393373 # MoranTeleco LLC
 393383 # Spring Independent School District
 393392 # Pacific Northwest University of Health Sciences
 393393 # Amarillo ISD
@@ -7314,7 +7280,6 @@
 401062 # Hagerstown Community College
 401092 # El Segundo Unified School District
 401097 # Dickinson College
-401112 # Nexavo Ltd.
 401124 # State University of New York College of Technology at Delhi
 401164 # Elizabeth Board of Education
 401193 # SALINA UNIFIED SCHOOL DISTRICT
@@ -7328,7 +7293,6 @@
 401285 # MICHIGAN VIRTUAL
 401290 # Louisiana State University at Alexandria
 401307 # Michigan Statewide Educational Network
-401315 # Integrity Logic Corporation
 401342 # Stanford University
 401411 # Haywood Community College
 401445 # USA HealthCare Management, LLC
