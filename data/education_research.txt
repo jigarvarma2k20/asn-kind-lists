@@ -290,6 +290,7 @@
 1300 # RENATER
 1302 # RENATER
 1303 # RENATER
+1304 # RENATER
 1305 # RENATER
 1306 # RENATER
 1307 # RENATER
@@ -1129,7 +1130,6 @@
 8111 # Dalhousie University
 8122 # Duquesne University
 8135 # Troy University
-8148 # Sourcewell
 8150 # Mobile Public School System
 8248 # Computer Technology Institute and Press "Diophantus"
 8253 # Democritus University of Thrace
@@ -1263,6 +1263,7 @@
 9695 # KISTI
 9706 # BUSAN EDUCATION RESEARCH & INFORMATION INSTITUTE
 9708 # Pukyong National University
+9711 # Kyonggi provin educational information research institute
 9713 # Victorian Tertiary Admissions Centre
 9743 # Nippon EDUIX
 9753 # Dong-A Universirty
@@ -1610,6 +1611,7 @@
 14468 # Rider University
 14478 # Recurse Center
 14486 # Occidental College
+14503 # Stowers Resource Management Inc
 14512 # Bentley University
 14513 # Des Moines Area Community College
 14518 # Sanford Burnham Prebys Medical Discovery Institute
@@ -2032,6 +2034,7 @@
 20641 # CERN - European Organization for Nuclear Research
 20719 # Birzeit University
 20745 # CNIT Italian National Consortium for Telecommunications
+20772 # OOO Kurier
 20813 # Hellenic Open University
 20965 # GEANT Vereniging
 21064 # University of Warmia and Mazury in Olsztyn, Poland
@@ -2066,6 +2069,7 @@
 21976 # NJEDge.Net, Inc.
 21984 # Fairfax County Public Schools
 21995 # Canadian Light Source Inc.
+22000 # ALLIANCE FOR ACADEMIC INTERNAL MEDICINE
 22050 # School District of Lancaster
 22063 # J. Paul Getty Trust
 22068 # Tyler Junior College
@@ -2098,7 +2102,6 @@
 22471 # Mote Marine Laboratory
 22479 # SUNY Westchester Community College
 22487 # Valencia College
-22559 # Genomics Institute of the Novartis Research Foundation
 22594 # University of Northern Iowa
 22607 # Des Moines University
 22615 # Monroe County Community School Corporation
@@ -2384,6 +2387,7 @@
 26385 # The University of Vermont Medical Center Inc
 26397 # The Regents of the University of California - University of California, San Diego.
 26406 # University of Illinois
+26416 # OCAS Application Services Inc.
 26430 # Mohawk College of Applied Arts and Technology
 26438 # Monroe Community College
 26462 # The State University of New York College at Geneseo
@@ -3056,7 +3060,6 @@
 38906 # Otago Polytechnic.
 39031 # Khalifa University
 39131 # State Educational Institution of higher professional Education "Dagestan State University"
-39192 # JackNet
 39200 # Institute for Research in Fundamental Sciences
 39214 # Kyrgys Russian Slavic University named after First President of Russia B.N. Yeltsin
 39244 # Sanoma Schoologica B.V.
@@ -3064,7 +3067,6 @@
 39385 # UNIVERSITATEA DIN ORADEA
 39503 # Peter the Great St. Petersburg Polytechnic University
 39590 # NORDUnet
-39792 # Nicolas CHEVRIER
 39815 # "Lucian Blaga" University of Sibiu
 39857 # Aalto University Student Union
 39873 # Rzeszow University of Technology
@@ -3097,7 +3099,6 @@
 40204 # Jacksonville State University
 40220 # Virginia Polytechnic Institute and State Univ.
 40223 # Lower Merion School District
-40240 # Fayette County Board of Education
 40245 # Wake Forest University
 40246 # New Mexico State University
 40252 # Cleveland Municipal School District
@@ -3241,7 +3242,6 @@
 45953 # CEnet
 45962 # James Cook University
 45971 # Financial Security Institute
-45984 # Dongnam Institute of Radiologycal Sciences
 46012 # Induk University
 46019 # Universitas Brawijaya
 46021 # Abi Ummi Corporation
@@ -3729,7 +3729,6 @@
 57563 # isfahan university of medical sciences & health services
 57686 # Company "Dobrobut" Association for Students, PhD Students and Doctors National Technical University
 57745 # Tarbiat Modares University
-57757 # Jonas Meier
 57856 # MOU Lyceum N 1
 57859 # CERN - European Organization for Nuclear Research
 57867 # Federal State Budgetary Educational Institution of Higher Education "G.V. Plekhanov Russian University of Economics"
@@ -3786,7 +3785,6 @@
 59259 # International Centre For Diarrhoeal Disease Research
 59263 # Universiti Malaysia Terengganu
 59275 # Universitas Muhammadiyah Surakarta
-59449 # Mitja Herbaj
 59506 # Shiraz University of Medical Science and Health Care Services
 59553 # Jahrom Univesity Of Medical Sciences
 59561 # FGBOU VPO "Tolyattinskiy gosudarstvennyiy universitet"
@@ -3794,6 +3792,7 @@
 59648 # Sha'arei-Mishpat-college
 59714 # Federal State Budgetary Educational Institution of Higher Education "Kurgan State University"
 59794 # Amirkabir University of Technology
+59832 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 59863 # Norsk Regnesentral STI
 59912 # University of Zanjan
 59962 # Shiraz University
@@ -4337,6 +4336,7 @@
 138393 # CERNET2 regional IX at Guangxi University
 138400 # Chu Hai College of Higher Education
 138410 # ITS, University of Waikato
+138435 # YuetAu Network
 138438 # CERNET2 regional IX at Guangxi Normal University
 138440 # CERNET2 regional IX at Hainan Normal University
 138441 # CERNET2 regional IX at Xinjiang University
@@ -4368,6 +4368,7 @@
 138920 # Royal University of Bhutan
 138923 # Sonargaon University (SU) Trust
 138945 # BALLARAT AND QUEEN'S ANGLICAN GRAMMAR SCHOOL
+138946 # Kunagisa Laboratory Teishin (Telecommunication) department
 138956 # Miriam College
 139024 # Iqra University
 139137 # Chinese Academy of Telecommunication Research
@@ -6114,6 +6115,7 @@
 199677 # CRIANN Association declaree
 199729 # Ministry of Education
 199776 # Noah Steiniger trading as Noahprojects
+199793 # Bank Eskhata OJSC
 199895 # Arab American University
 199906 # Non-State Educational Institution "Moscow Center for Continuous Mathematical Education"
 199936 # Uniwersytet Przyrodniczy w Lublinie
@@ -6169,7 +6171,6 @@
 203276 # James Cook
 203405 # Lin Kai-Lun
 203415 # Jorgen Sovik
-203422 # Biblioteka Narodowa
 203457 # Fundacio Institut de Ciencies Fotoniques (ICFO)
 203479 # Al-Aqsa University
 203509 # ANO VO Universitet Innopolis
@@ -6292,11 +6293,11 @@
 210781 # Brain PEACE Science Foundation, Inc.
 210859 # King Abdul Aziz City for Science and Technology
 210941 # Markus Schmelter
-210951 # Josef Miegl
 210969 # Malek Tellissi
 211008 # Arturs Lihners
 211013 # Reseau scientifique valaisan (VSnet)
 211072 # MFI INVESTMENTS LIMITED
+211155 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 211218 # KYIV NATIONAL UNIVERSITY OF CONSTRUCTION AND ARCHITECTURE
 211249 # Yildiz Teknik Universitesi
 211258 # Federal state autonomous institution of higher education "Moscow State Institute of International Relations (University)"
@@ -6326,6 +6327,7 @@
 212167 # Pamukkale University
 212226 # Jana Steuber
 212227 # Ahvaz Jundishapur University of Medical Sciences
+212261 # Stowarzyszenie e-Poludnie
 212343 # Simon Kuznets Kharkiv National University of Economics
 212354 # Albert Soendergaard Pedersen
 212370 # Adrian Pekunov
@@ -6370,19 +6372,20 @@
 213761 # Federal State Budgetary Educational Institution of Higher Education Lomonosov Moscow State University
 213793 # Open University of Cyprus
 213849 # UPMC GLOBAL OPERATIONS CENTER LIMITED
-213876 # Qiyuan Chen
 213886 # Jose Pedro Barreiros e Silva de Albuquerque
 214003 # Iranian Research Organization for Science & Technology
 214023 # Institut Mines-telecom trading as Telecom Paris site de Palaiseau
 214070 # SCES COMMUNS IMT BUSINESS SCHOOL TELECOM SUD PARIS
+214117 # Stuart Williams
 214201 # Federal State Budgetary Educational Institution of Higher Education "Mirea - Russian Technological University"
 214341 # Stefan Mincu
 214516 # Fundacion Universitaria San Pablo-CEU
 214626 # Bergische Universitaet Wuppertal
 214680 # Bu-Ali Sina University
+214720 # MoeDove LLC
 214788 # INSTITUTIA PUBLICA UNIVERSITATEA DE STAT DIN MOLDOVA
-214809 # Stocade
 214844 # Chemnitzer StudentenNetz KdoeR
+214906 # Cedric Hammes
 214933 # Bingxin Liu
 215011 # Matthieu Gouel
 215045 # UPMC GLOBAL OPERATIONS CENTER LIMITED
@@ -6412,14 +6415,8 @@
 216467 # Universitaet Bern
 217827 # Jining Huang
 217898 # Haoyang Li
-217900 # Nebojsa Badnjar
-217907 # Yijia Cheng
-217946 # JIANG Zhouyuan
-217954 # Xin Hu
-217955 # Timothy Nelson
 217956 # Federal State Budgetary Institution of Culture "Polytechnic Museum"
-217969 # Ben Tolley
-218024 # EEA AS
+217995 # HM EI Zrt.
 218176 # Technische Universitaet Wien
 218177 # Technische Universitaet Wien
 218178 # Technische Universitaet Wien
@@ -6429,8 +6426,6 @@
 218182 # Technische Universitaet Wien
 218183 # Technische Universitaet Wien
 218264 # Universitaet Kassel
-218338 # Dominic Grimm
-218349 # Benjamin Turquet de Beauregard
 218353 # Politechnika Lubelska
 218397 # Gebze Technical University
 218405 # Albin Labranche
@@ -6440,19 +6435,14 @@
 218610 # Abdullah Al Salem University
 218614 # Hoehere Technische Bundeslehr und Versuchsanstalt Villach
 218744 # Aydan Abrahams
-218750 # Egor Belanov
-218928 # Carl Fischer
-218985 # YU WANG
 218996 # University of Prishtina
 219011 # Giosue' Casagrande
 219078 # CHENG JIZHONG
-219166 # Markus Heptner
 219210 # ZiMo Wang
-219265 # Tjerk Jan Vonk
 219360 # Brain-Shot Academy AG
-219458 # Volodymyr Puzanov
 219489 # Zhengda Li
 219505 # Michael Gernoth
+219522 # Pupnet LTD
 262148 # Universidad APEC
 262156 # Universidad Nacional de Rosario
 262158 # FUNDACION UNIVERSITARIA DEL ÁREA ANDINA
@@ -6573,6 +6563,7 @@
 266174 # INSTITUTO FEDERAL DE E. C. E TECNOLOGIA DO RN
 266511 # INSTITUTO FEDERAL DE EDUC, CIENCIA E TEC DO PIAUI
 266512 # FUNDACAO UNIVERSIDADE ESTADUAL DO PIAUI - FUESPI
+266589 # Sociedade de Educação Tiradentes S.A.
 266659 # UNIVERSIDAD NACIONAL DE RÍO NEGRO
 266717 # Academia Nacional de Ciencias
 266718 # Academia Nacional de Ciencias
@@ -6743,6 +6734,7 @@
 328845 # The Governing Body of College of Business Education
 328896 # UNIVERSITY OF ENVIRONMENT AND SUSTAINABLE DEVELOPMENT
 328903 # Réseau Ivoirien de Télécommunication pour l'Enseignement et la Recherche (RITER)
+328928 # CEDESURK ASBL
 328937 # Université de Maroua
 328980 # International School of Tanganyika
 329041 # Association Nationale D'Education Et De Recherche Du Burkina Faso - F@soREN
@@ -7239,6 +7231,7 @@
 400236 # East Allen County Schools
 400285 # Gilbert Public Schools
 400286 # Sumner-Bonney Lake-SD
+400293 # Pikes Peak Library District
 400305 # MSD of Mt. Vernon
 400365 # School City of Hammond
 400397 # Herkimer County Community College
@@ -7274,7 +7267,6 @@
 400964 # College of the Holy Cross
 400990 # Shepherd University
 400994 # Oneida Special School District
-401017 # AAICE
 401031 # Faulkner University
 401046 # Rockport-Fulton Independent School District
 401062 # Hagerstown Community College
@@ -7381,6 +7373,6 @@
 403163 # Carnegie Mellon University
 403259 # Fisk University
 403264 # University of California College of the Law, San Francisco
-403291 # MaxHQ Networks
 403300 # William Woods University
+403306 # La Jolla Institute for Immunology
 403322 # Camden County College
