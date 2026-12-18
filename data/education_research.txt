@@ -97,6 +97,7 @@
 513 # CERN - European Organization for Nuclear Research
 520 # Coins Community Online Intelligence System
 542 # Alberta Research Council
+545 # Corporation for National Research Initiatives
 549 # ORION
 553 # Universitaet Stuttgart
 554 # California Internet Federation
@@ -833,6 +834,7 @@
 3510 # Real World Computing Partnership
 3512 # Emory University
 3548 # Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional
+3550 # Philippine Network Foundation, Inc (PHNet)
 3551 # Universidad Tecnologica de Panama
 3582 # University of Oregon
 3586 # University of the West Indies
@@ -938,6 +940,7 @@
 4697 # Nippon Telegraph and Telephone Corporation
 4717 # WIDE Project
 4718 # Cyber Kansai Project
+4729 # Japan Atomic Energy Agency
 4730 # Osaka University
 4738 # AARNET Test
 4756 # Korea National Police University
@@ -1137,7 +1140,6 @@
 8267 # Academic Computer Centre CYFRONET AGH
 8278 # Technical University of Crete
 8286 # Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Akademickie Centrum Informatyki
-8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8323 # Academic Computer Centre CYFRONET AGH
 8324 # South Ural State University
 8326 # Politechnika Bydgoska im. Jana i Jedrzeja Sniadeckich
@@ -1318,7 +1320,6 @@
 10153 # Yuan Ze University Communications Research Center Network
 10156 # Seoul National University of Education
 10159 # Korea Aerospace University
-10176 # Daejon Metropolitan Office of Education
 10180 # Duksung Womens University
 10188 # Songdo Chadwick international School
 10190 # Joongbu University
@@ -1356,7 +1357,6 @@
 10558 # Biola University, Inc.
 10560 # Instituto Tecnológico y de Estudios Superiores de Monterrey
 10561 # Brandeis University
-10569 # Red CENIAInternet
 10578 # Harvard University
 10631 # Georgia State University
 10680 # Indiana University
@@ -1411,6 +1411,7 @@
 11318 # Georgetown University
 11340 # Red Universitaria Nacional
 11348 # Missouri University of Science and Technology
+11353 # Education Service Center Region XI
 11375 # Minneapolis College of Art and Design
 11386 # HEALTH AND HOSPITAL CORPORATION OF MARION COUNTY
 11395 # Thiel College
@@ -1432,7 +1433,6 @@
 11516 # Eastern Suffolk BOCES
 11534 # The School District of Philadelphia
 11537 # Internet2
-11540 # Research Triangle Institute
 11546 # The Board of Regents of the University of Nebraska
 11548 # Heritage University
 11558 # TUSCARORA INTERMEDIATE UNIT
@@ -1509,6 +1509,7 @@
 12938 # Shemyakin-Ovchinnikov Institute of Bioorganic Chemistry of the Russian Academy of Sciences
 12999 # Federal State Autonomous Educational Institution of Higher Education "Far Eastern Federal University"
 13032 # Kyiv National Taras Shevchenko University
+13040 # FIZ Karlsruhe - Leibniz-Institut fuer Informationsinfrastruktur GmbH
 13041 # Consorci de Serveis Universitaris de Catalunya
 13065 # Uniwersytet Zielonogorski
 13077 # Federal State Autonomous Educational Institution of Higher Education "North-Caucasian Federal University"
@@ -1543,6 +1544,7 @@
 13548 # College of Charleston
 13552 # Cegep de Sainte-Foy
 13563 # Vermont Law School Inc.
+13579 # INFOTEC CENTRO DE INVESTIGACION E INNOVACION EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACION
 13603 # Western Iowa Tech Community College
 13608 # Wolf Creek Public Schools
 13613 # LDS Business College
@@ -1641,7 +1643,6 @@
 14863 # Corban University
 14924 # Merit Network Inc.
 14940 # LIGO Livingston Observatory
-14954 # The Fred Hutchinson Cancer Research Center
 14983 # Law School Admission Council
 15017 # Malverne Union Free School District
 15116 # Pittsburg State University
@@ -1690,7 +1691,6 @@
 15980 # Uppsala University
 16065 # Bryhni.com AS
 16120 # Universitatea de Medicina si Farmacie "Victor Babes" Timisoara
-16214 # C.E.R.I.S.T.
 16220 # Civil Engineering University of Bucharest
 16251 # Hogskolan i Gavle
 16263 # Uniwersytet Radomski im. Kazimierza Pulaskiego
@@ -1758,6 +1758,7 @@
 17042 # Conseil scolaire de district catholique Franco-Nord
 17055 # University of Utah
 17118 # Virginia Institute of Marine Science
+17120 # New Brunswick Department of Education and Early Childhood Development
 17124 # SouthArk
 17135 # Ohio University
 17152 # Bates College
@@ -1847,6 +1848,7 @@
 18095 # Reitaku University
 18123 # INAOKI EDUCATIONAL INSTITUTION
 18124 # Okayama University of Science
+18125 # Tsukuba Business-Academia Cooperation Support Center, Agriculture, Forestry and Fisheries Research Council Secretariat, Ministry of Agriculture, Forestry and Fisheries
 18128 # RIKEN
 18148 # Fukuoka University
 18158 # CHUNGBUK NATIONAL UNIVERSITY
@@ -2053,6 +2055,7 @@
 21603 # Universidad La Salle, AC
 21612 # FUNDACAO INSTITUTO OSWALDO CRUZ
 21643 # Midwestern University
+21704 # New York City Board of Education
 21727 # Hamline University
 21767 # Washington College
 21781 # The Dalton School
@@ -3088,7 +3091,6 @@
 40102 # Montgomery College
 40109 # Forsyth County Board of Education
 40119 # Northern Alberta Institute of Technology
-40127 # Longwood Medical and Academic Area (LMA)
 40143 # University of Technology, Jamaica
 40149 # University of Bridgeport
 40151 # Old Dominion University
@@ -3389,7 +3391,6 @@
 49134 # 10VPN Research Network LTD
 49228 # Hormozgan University Of Medical Sciences
 49231 # Chernogolovskaya Telefonnaya Kompaniya Ltd.
-49268 # Hermes Telecom BVBA
 49339 # GOU VPO Yugra State University
 49365 # Universitatea Politehnica din Timisoara
 49437 # Institutul National de Cercetare Dezvoltare pentru Fizica Pamantului - INCDFP RA
@@ -6075,6 +6076,7 @@
 198017 # Azienda Ospedaliero-Universitaria Citta della salute e della scienza di Torino
 198032 # Cambridge Assessment
 198079 # Giorgio Maria Brullo
+198096 # Junta de Andalucia
 198135 # YONG LI
 198219 # Charlie Camilleri
 198222 # West Herts College
@@ -6259,6 +6261,7 @@
 209098 # University of Sarajevo
 209136 # Institut Mines Telecom (IMT) Atlantique - Bretagne - Pays de la Loire
 209226 # Centre hospitalier universitaire de Tivoli - Institut medical des Mutualites socialistes
+209237 # NPL Management LTD
 209294 # Fan Zhang
 209297
 209300 # Wende Tan
@@ -6418,6 +6421,7 @@
 217898 # Haoyang Li
 217956 # Federal State Budgetary Institution of Culture "Polytechnic Museum"
 217995 # HM EI Zrt.
+218013 # Chaos Networks
 218176 # Technische Universitaet Wien
 218177 # Technische Universitaet Wien
 218178 # Technische Universitaet Wien
@@ -6462,6 +6466,7 @@
 262442 # Fundação Universidade de Itaúna
 262511 # Universidade Federal do Pará
 262533 # Universidade do Estado do Pará
+262534 # Laboratório Nacional de Computação Científica
 262552 # BH - TEC
 262583 # Fundação Universidade de Passo Fundo
 262614 # Insper Instituto de Ensino e Pesquisa
@@ -6476,7 +6481,6 @@
 262959 # Centro Universitário do Rio G. do Norte - UNIRN
 263045 # Inst. Educacional Piracicabano da Igreja Metodista
 263076 # Universidade Estadual de Maringá - UEM
-263083 # FUNDACAO PARQUE TECNOLOGICO ITAIPU - BRASIL
 263134 # UNIVERSIDAD AUTONOMA DE QUERETARO
 263148 # Universidad Autonoma de Campeche
 263149 # Centro de Enseñanza Tecnica Industrial
@@ -6796,6 +6800,7 @@
 393530 # TEXAS LUTHERAN UNIVERSITY
 393531 # The Hockaday School
 393564 # Washington State University
+393581 # Wayne County Regional Educational Service Agency
 393592 # Bonneville Joint School District no. 93
 393609 # Massachusetts College of Pharmacy and Health Sciences
 393610 # Nicholls State University

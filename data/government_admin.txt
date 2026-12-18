@@ -1239,7 +1239,6 @@
 4602 # Navy Network Information Center (NNIC)
 4607 # Air Force Systems Networking
 4611 # CNNIC member
-4729 # Japan Atomic Energy Agency
 4754 # 1016, Electronics Niketan, 6, CGO Complex
 4758 # National Informatics Centre
 4820 # Department of Communities and Justice
@@ -1878,6 +1877,7 @@
 8692 # Bundesrechenzentrum GmbH
 8834 # Gmina Miasto Rzeszow
 8867 # Government ICT Authority - Israel
+8895 # King Abdul Aziz City for Science and Technology
 8901 # GKU "Mosgortelecom"
 8904 # Bank of Russia
 8934 # National Information Technology Center
@@ -1891,6 +1891,7 @@
 9201 # Swedish Armed Forces
 9258 # CITEC
 9270 # National Infomation Society Agency
+9306 # CIETNET
 9320 # Supreme Court of Korea
 9338 # National Library of New Zealand
 9348 # Victorian Cultural Network
@@ -1947,6 +1948,7 @@
 10165 # KOREA CUSTOMS SERVICE
 10166 # Korea Water Resources Corporation
 10170 # The Bank of Korea
+10176 # Daejon Metropolitan Office of Education
 10183 # Korea Culture Information Service Agency
 10187 # Korea Information Society Developement Institute
 10213 # Workcover Corporation
@@ -1957,6 +1959,7 @@
 10371 # National Aeronautics and Space Administration
 10384 # Tennessee Valley Authority
 10412 # CIA. DE TECNOL. DA INFOR. E COMUNICAÇÃO DO PARANÁ
+10420 # Banco de Mexico
 10442 # U.S. Department of Education
 10483 # Alaska Permanent Fund
 10497 # IBRD
@@ -1988,7 +1991,6 @@
 11205 # City of Philadelphia
 11212 # COUNTY OF SONOMA
 11309 # International Monetary Fund
-11353 # Education Service Center Region XI
 11394 # City of Richardson
 11405 # Environmental Protection Agency
 11436 # Benton County Emergency Management
@@ -2050,7 +2052,6 @@
 13027 # Ukrainian National News Agency UKRINFORM
 13029 # Budget Institution of Chuvash Republic "Center of Information Technologies" of the Ministry of Digital Development, Information policy and Mass Communication of Chuvash Republic
 13042 # Oesterreichische Nationalbank
-13091 # Posta Srbije Drustvo S Ogranicenom Odgovornoscu, Beograd
 13128 # IT-Dienstleistungszentrum Berlin
 13134 # Instituto de Informatica, IP - Ministerio da Solidariedade e Seguranca Social
 13216 # States of Guernsey
@@ -2065,7 +2066,6 @@
 13491 # Florida State Board of Administration
 13504 # State of Louisiana Office of Technology Services
 13506 # United States Department of the Treasury
-13579 # INFOTEC CENTRO DE INVESTIGACION E INNOVACION EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACION
 13605 # Maryland Emergency Management Agency
 13606 # City of Leander, Texas
 13611 # U.S. Center For Disease Control and Prevention
@@ -2165,6 +2165,7 @@
 16099 # Hauptverband der oesterreichischen Sozialversicherungstraeger
 16147 # Politie Nederland
 16153 # Servei Catala de la Salut
+16214 # C.E.R.I.S.T.
 16314 # Magistrat der Stadt Wien, Magistratsabteilung 01
 16326 # SmalS vzw
 16411 # National Laboratory of the Rockies
@@ -2176,14 +2177,12 @@
 16697 # City of Columbia, MO
 16701 # AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA)
 16741 # City Of Lakeland
-16802 # Independent Electricity System Operator
 16956 # Cattaraugus County
 16986 # City of Santa Monica
 16996 # Tarrant County
 17029 # California Highway Patrol
 17101 # PORT OF LOS ANGELES
 17107 # Georgia Department of Transportation
-17120 # New Brunswick Department of Education and Early Childhood Development
 17147 # Ministerio del Interior y de Seguridad Publica - Gobierno de Chile
 17172 # FIFTH JUDICIAL DISTRICT OF PENNYSYLVANIA
 17190 # Washington Metropolitan Area Transit Authority
@@ -2235,10 +2234,10 @@
 18051 # Pustekkom
 18055 # Department of Human Services
 18082 # Japan Agency for Local Authority Information Systems
-18125 # Tsukuba Business-Academia Cooperation Support Center, Agriculture, Forestry and Fisheries Research Council Secretariat, Ministry of Agriculture, Forestry and Fisheries
 18127 # Ibaraki Prefectural Government
 18154 # Australian Trade Commission
 18162 # VICTORIAN RAIL TRACK
+18191 # OPTUS CUSTOMER NETWORK
 18218 # HK Science & Technology Parks Corporation
 18220 # Australian Defence Organisation
 18255 # Brisbane City Council
@@ -2309,7 +2308,6 @@
 19779 # St. George Fire Department
 19798 # City of Elkhart
 19799 # Highland Communication Services
-19800 # Grant County Public Utility District
 19827 # City of Carson City
 19877 # Town of Fuquay-Varina
 19902 # Department of Administrative Services
@@ -2380,7 +2378,6 @@
 21692 # SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO
 21694 # Fresno County Office of Education
 21696 # City of Murphy
-21704 # New York City Board of Education
 21708 # San Diego County Office of Education
 21710 # St. Lucie County - Automated Services
 21752 # Albany County Pine Hills Land Authority
@@ -2508,7 +2505,6 @@
 24318 # Ministry of Education
 24393 # The Secretariat of House of the Representive
 24394 # DEPARTMENT OF THE PREMIER AND CABINET
-24430 # Chinapost
 24449 # Electrical and Mechanical Services Department
 24502 # Parliament of Western Australia
 24513 # Department of Justice
@@ -2904,6 +2900,7 @@
 30857 # Communications, Space & Technology Commission (Saudi Arabia)
 30871 # Municipalnoe kazennoe uchrezhdenie goroda Novosibirska "Hozyaistvennoe upravlenie"
 30885 # Banca Nationala a Romaniei
+30898 # DataCentrum
 30919 # Expertise France SAS
 30939 # INGENIERIA DE SISTEMAS PARA LA DEFENSA DE ESPANA SA
 31023 # United Nations Development Program
@@ -2927,10 +2924,10 @@
 31568 # Alvsbyns Kommun
 31581 # NISZ National Infocommunications Service Provider Private Limited
 31614 # European Central Bank
+31638 # Lepida S.c.p.A.
 31674 # T.C. Maliye Bakanligi Gelirler Genel Mudurlugu
 31683 # Zarzad Morskiego Portu Gdynia S.A
 31705 # EUMETSAT
-31753 # Inmarsat Government
 31756 # City of Colorado Springs
 31794 # Caribbean Development Bank
 31802 # City of San Rafael
@@ -3101,6 +3098,7 @@
 36482 # County of Placer
 36514 # Florida Legislature
 36532 # Export Import Bank of the U.S
+36534 # Alberta Health Services
 36542 # Gwinnett County Government
 36548 # City of Jacksonville, Florida
 36553 # Baltimore City Police Department
@@ -3169,6 +3167,7 @@
 37937 # China eGovNet Information Center
 37942 # SACHNET
 37976 # Telecommunications Authority of Fiji
+37978 # Networking Tasmania
 38002 # Security and Exchange Commission (SEC).
 38027 # Information Center, Ministry of Sci and Tech
 38044 # GITN-NETWORK
@@ -3386,6 +3385,7 @@
 42449 # Commune de Mulhouse
 42520 # Gmina Lublin
 42538 # COMUNE DI BRESCIA
+42586 # IRIB (Islamic Republic of Iran Broadcasting)
 42603 # JKP Parking servis Beograd
 42685 # Bundeskanzleramt
 42822 # Regional public autonomous institution "Multifunctional Center of Perm region"
@@ -3771,7 +3771,7 @@
 52184 # Main Center of Information and Computing Ministry of culture of Russian Federation
 52197 # Oblastnoe gosudarstvennoe uchrejdenie Centr Gosudarstvennyh Informacionnyh resursov Orlovskoy oblasti
 52240 # Ministerio de Trabajo, Empleo y Seguridad Social.
-52250 # Ag para el Desarrollo de la Sociedad de la Inf en Bolivia - ADSIB
+52250 # AGENCIA DE GOBIERNO ELECTRÓNICO Y TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN - AGETIC
 52293 # Gobierno de Santa Fe
 52318 # Agencia de Sistemas de Informacion, Gobierno de la Ciudad Autónoma de Buenos Aires
 52336 # Autoridad Nacional para la Innovación Gubernamental
@@ -5174,7 +5174,6 @@
 150280 # Kantor Otoritas Bandar Udara
 150283 # Dinas Komunikasi Informatika, Statistik dan Persandian Kabupaten Gowa
 150300 # The Permanent Secretary, Ministry of Transport of Thailand
-150301 # WATER CORPORATION
 150304 # Bangladesh Television
 150321 # Secretariat of the Pacific Regional Environment Programme
 150323 # Dak Lak Province Smart City Monitoring and Operation Center
@@ -5404,11 +5403,9 @@
 197978 # State Enterprise Ukrservice Mintransu
 197984 # State Unitary Enterprise Scientific Engineering and Marketing Researches Center UNICON.UZ
 198008 # Regeringskansliet
-198024 # Istekki Oy
 198033 # Ministry of finance of Ukraine
 198045 # Provincia di Pesaro e Urbino
 198062 # PUBLICLY USEFUL FOUNDATION "CENTER FOR INNOVATION AND INFORMATION TECHNOLOGIES"
-198096 # Junta de Andalucia
 198108 # Ukrainian Hydrometeorological Center
 198169 # Informatics and Telecommunications Public Company (ITPC)
 198176 # Podkarpacki Urzad Wojewodzki w Rzeszowie
@@ -5861,7 +5858,6 @@
 209171 # Turkiye Cumhuriyeti Icisleri Bakanligi
 209172 # Presidenza del Consiglio dei Ministri - Dipartimento delle informazioni per la sicurezza
 209176 # EKENG CJSC
-209237 # NPL Management LTD
 209291 # Uddannelses- og Forskningsstyrelsens It
 209332 # High Council of Justice of Georgia LEPL DEPARTMENT OF COMMON COURTS
 209342 # NIC (National Information Center)- SDAIA ( Saudi Data and Artificial Intelligence Authority )
@@ -6154,7 +6150,6 @@
 262486 # PRODAM Processamento de Dados Amazonas S.A
 262512 # Companhia de Informática de Jundiaí - CIJUN
 262520 # Prefeitura Municipal de Alfenas
-262534 # Laboratório Nacional de Computação Científica
 262580 # Polícia Militar do Estado de São Paulo
 262654 # Governo do Estado do Rio Grande do Norte
 262655 # Tribunal Regional do Trabalho 5a Região
@@ -6163,6 +6158,7 @@
 262796 # Prefeitura Municipal de Marmeleiro
 262882 # Prefeitura Municipal de Bauru
 262897 # TRIBUNAL DE JUSTICA DO ESTADO MATO GROSSO DO SUL
+262914 # Comision Federal de Electricidad
 262920 # Comision Nacional para el Conocimiento y Uso de la
 262922 # Gobierno del Estado de Mexico
 262936 # Instituto Nacional de Ecología y Cambio Climático
@@ -6534,6 +6530,7 @@
 274914 # DEPARTAMENTO DEL ARAUCA
 274926 # DEPARTAMENTO DE LA GUAJIRA
 275096 # MUNICIPIO DE ARAUQUITA
+275143 # MUTUAL PARA EL PERSONAL MUNICIPAL DE CARCARAÑA Y ADHERENTES
 275686 # FUNDACAO MUNICIPAL DE TI E COMUNICACAO DE CANOAS
 275776 # CVM - COMISSAO DE VALORES MOBILIARIOS
 275792 # SEFAZ - SECRETARIA DE ESTADO DE FAZENDA
@@ -6681,7 +6678,6 @@
 393555 # City of Baltimore, Mayor's Office of Information Technology
 393557 # Park City Municipal Corporation
 393578 # Mesa Water District
-393581 # Wayne County Regional Educational Service Agency
 393594 # United States Naval Observatory
 393601 # State of Missouri Office of Administration
 393605 # Brazos Valley Council of Governments
@@ -6707,7 +6703,6 @@
 393820 # 22nd District Agricultural Association
 393822 # Port of San Diego
 393830 # Maine Municipal Association
-393856 # City of Westfield (Gas & Electric Light Department)
 393876 # Phoenix-Mesa Gateway Airport Authority
 393918 # Barnstable County
 393936 # Metropolitan Tulsa Electronic Network
