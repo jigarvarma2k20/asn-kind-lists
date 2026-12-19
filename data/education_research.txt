@@ -41,6 +41,7 @@
 103 # Northwestern University
 104 # University of Colorado at Boulder
 111 # Boston University
+127 # Jet Propulsion Laboratory
 131 # University of California, Santa Barbara
 137 # Consortium GARR
 152 # SRI International
@@ -717,6 +718,8 @@
 2715 # Fundação Carlos Chagas Filho de Amparo a Pesquisa
 2716 # Universidade Federal do Rio Grande do Sul
 2718 # Arkansas Public School Computer Network
+2721 # CULR, LLC
+2722 # CULR, LLC
 2725 # Berkeley Educational Services of New Jersey, Inc.
 2739 # Facultad de Ingenieria
 2755 # Saint Joseph's Hospital & Medical Center
@@ -887,6 +890,7 @@
 3851 # Nevada System of Higher Education
 3898 # University of Calif. S.F. - Hospital Info Sys
 3899 # California State University, Chico
+3912 # CHECS
 3913 # University of Miami
 3933 # Oregon Public Education Network
 3935 # Eastern Washington University
@@ -1234,6 +1238,7 @@
 9433 # Massey University
 9452 # Korea University
 9453 # SoongSil University
+9455 # KERIS
 9459 # Konkuk University
 9464 # Prince of Songkla University (Sritrang'NET)
 9475 # Walailak University
@@ -1493,7 +1498,6 @@
 12501 # UMDAC, Umea University
 12618 # Politechnika Bydgoska im. Jana i Jedrzeja Sniadeckich
 12643 # Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.
-12654 # RIPE NCC RIS Project
 12660 # Sharif University Of Technology
 12673 # University of Pannonia
 12675 # Alexandru Ioan Cuza University
@@ -1691,6 +1695,7 @@
 15980 # Uppsala University
 16065 # Bryhni.com AS
 16120 # Universitatea de Medicina si Farmacie "Victor Babes" Timisoara
+16214 # C.E.R.I.S.T.
 16220 # Civil Engineering University of Bucharest
 16251 # Hogskolan i Gavle
 16263 # Uniwersytet Radomski im. Kazimierza Pulaskiego
@@ -2064,6 +2069,7 @@
 21810 # Tempe School District #3
 21815 # Weatherford College
 21846 # Region One Education Service Center
+21873 # Northeast Service Cooperative (ASN-NEWMN)
 21895 # New York Law School
 21924 # Kern High School District
 21939 # Phillips Community College of the University of Arkansas
@@ -2873,6 +2879,7 @@
 35929 # Bend-La Pine Schools
 35992 # Dean College
 35998 # Peel District School Board
+36037 # Education Service Center Region 20
 36041 # Savannah College of Art and Design
 36042 # Algoma University
 36094 # Worcester State University
@@ -2922,6 +2929,7 @@
 36719 # Mount Mercy University
 36748 # St. Edwards University
 36786 # Universite Laval
+36794 # META Solutions
 36831
 36843 # Florida State University
 36850 # University of North Carolina at Chapel Hill
@@ -2974,7 +2982,6 @@
 37895 # Ryukoku University
 37909 # Ikueikan University
 37910 # Chubu University
-37914 # Advanced Software Technology and Management Research Institute of KYOTO
 37917 # University of Tsukuba
 37926 # Nanzan University
 37932 # Rajamangala University of Technology Isan
@@ -3013,7 +3020,6 @@
 38331 # Institut Teknologi Sepuluh Nopember
 38390 # Goyang Office of Education
 38394 # Gyeonggido Seongnam Office of Education
-38398 # Gyeonggi Uijeongbu office of Education
 38399 # Gyeonggi-do Yeoju Office of Education
 38400 # Gyeonggi-do Pyongtaek Office Education
 38402 # Gyeonggi Provincial Suwon Office of Education
@@ -3025,7 +3031,6 @@
 38412 # Gyeonggi-Do Icheon office of Education
 38414 # Gyeonggi  siheung office of education
 38416 # Gyeonggi Yeoncheon Office of Education
-38417 # Gyeonggi Province Gapyeong office of Education
 38422 # Seowon University
 38473 # New Zealand Institute for Bioeconomy Science Limited
 38479 # Landcare Research
@@ -3663,6 +3668,7 @@
 55625 # Chungwoon University
 55626 # Kyungin Womens college
 55627 # Dongduk Womens University
+55628 # Incheon Free Economic Zone
 55654 # IAIN Surakarta
 55672 # Universitas Sanata Dharma
 55674 # Universitas Negeri Yogyakarta
@@ -3802,6 +3808,7 @@
 60158 # FUNDACJA UNIWERSYTETU IM. ADAMA MICKIEWICZA W POZNANIU
 60161 # Prince Sattam Bin Abdulaziz University
 60187 # London Grid for Learning Trust
+60258 # ENGINET LLC
 60307 # Fachbereich Finanzen der Hochschule des Bundes fur offentliche Verwaltung
 60326 # 0xDEADBEEF LTD
 60333 # The University of Manchester
@@ -3839,7 +3846,6 @@
 61749 # FUNDACAO DE ENSINO E PESQ SUL DE MINAS
 61814 # Empresa Brasileira de Ens.Peq.Extensão S/A-EMBRAE
 61841 # FUNDAÇÃO EDUCACIONAL SEVERINO SOMBRA
-61852 # Fundacão para Inovações Tecnológicas - FITec
 62048 # Avini cultural and Art Institute
 62078 # Tobias Fiebig
 62133 # RANHiGS
@@ -4005,6 +4011,7 @@
 132158 # Australian Synchrotron
 132210 # Ashwins Medical College and Hospitals Pvt. Ltd.
 132216 # Comilla University
+132231 # Network For Learning Limited
 132235 # Greater Christchurch Schools Network
 132250 # Princess of Naradhiwas University
 132320 # South Australian Health and Medical Research Institute Ltd
@@ -6309,6 +6316,7 @@
 211347 # CPO of Samara region
 211470 # Kolegji Nderkombetar per Biznes dhe Teknologji - UBT SH.P.K
 211491 # Shahid Chamran University of Ahvaz
+211508 # Educational Fund "Talent and success"
 211532 # Moscow Technical University of Telecommunications and Informatics
 211638 # David Freyne
 211670 # Fasa University
@@ -6418,7 +6426,7 @@
 216467 # Universitaet Bern
 217801 # Supachok Phonchaiyasit
 217827 # Jining Huang
-217898 # Haoyang Li
+217898 # EDEN Network, Nonprofit Corporation
 217956 # Federal State Budgetary Institution of Culture "Polytechnic Museum"
 217995 # HM EI Zrt.
 218013 # Chaos Networks

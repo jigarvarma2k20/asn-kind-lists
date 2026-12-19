@@ -42,7 +42,6 @@
 161 # Texas Instruments Incorporated
 163 # IBM
 166 # Institute for Defense Analyses
-173 # Nippon Telegraph and Telephone Corporation
 188 # SAIC
 193 # Lockheed Martin Corporation
 196 # The Boeing Company
@@ -487,7 +486,6 @@
 2723 # ENDURANCE REINSURANCE CORPORATION OF AMERICA
 2729 # One Call
 2733 # Addrex, Inc
-2735 # Eastern Irrigation District
 2737 # ING Financial Services, LLC
 2738 # Shields Health Care Group
 2751 # AT&T Paradyne
@@ -947,7 +945,7 @@
 4603 # Quanta Computer Inc.
 4606 # Harbour Communications
 4608 # APNIC
-4613 # Mercantile Office Systems
+4611 # CNNIC member
 4622 # Indonesia Network Information Center
 4625 # Hong Kong
 4631 # United Techinologies Corp.
@@ -1137,11 +1135,11 @@
 5641 # UNIVERSAL HEALTH SERVICES
 5643 # The Silk Road Group, Ltd.
 5647 # Eastman Kodak Company
+5655 # Decade Communications, Inc.
 5658 # The Coca-Cola Company
 5660 # Johnson Control
 5662 # Turner Broadcasting System, Inc.
 5665 # Delmarva Power & Light Company
-5671 # AT&T Enterprises, LLC
 5684 # Gannett Company, Inc.
 5685 # SirsiDynix
 5691 # The MITRE Corporation
@@ -1191,7 +1189,6 @@
 6075 # Lockheed Martin Corporation
 6077 # Blue Cross Blue Shield of Nebraska
 6081
-6082 # IPiFony Systems, Inc.
 6087 # Internet Profiles Corporation
 6089 # Dimension Data
 6091 # Inmar, Inc.
@@ -1211,6 +1208,7 @@
 6129 # mPlatform LLC
 6131 # Hospitality Information Networks, Inc.
 6139 # Washington Coordinating Center
+6140 # Two P
 6141 # Grinnell Mutual Reinsurance Company
 6142 # Oracle Corporation
 6143 # American Regent, Inc
@@ -1403,6 +1401,7 @@
 6890 # Internet Resources Management SRL
 6900 # EntServ Deutschland GmbH
 6907 # eBay Marketplaces GmbH
+6913 # Hayes Computer Systems
 6916 # Exco RMJ Securities Corp
 6917 # Multex Systems, Inc.
 6920 # Trade Media
@@ -1528,6 +1527,7 @@
 7242 # Nortel Technology Ltd,
 7243 # HITACHI DATA SYSTEMS
 7246 # Bristol-Myers Squibb Company
+7247 # Mojo Networks
 7251 # ThreatTrack Security
 7255 # Safco Corporation
 7256 # Viacom Inc.
@@ -1869,7 +1869,6 @@
 8380 # TOWARZYSTWO UBEZPIECZEN NA ZYCIE EUROPA SPOLKA AKCYJNA
 8387 # Deutsche Telekom Global Business Solutions GmbH
 8388 # ALTER EGO MEDIA S.A.
-8396 # Technical Chamber of Greece
 8401 # Promontoria Ltd
 8405 # PE Sontheimer Bernd
 8430 # Irina Gaida
@@ -1885,7 +1884,6 @@
 8489 # Martin Mersberger EDV Beratung
 8491 # Scientific-Production Enterprise Business Sviaz Holding LLC
 8494 # Sigma Software LLC
-8499 # Space Hellas S.A.
 8507 # JSC Laboratory of New Information Technologies LANIT
 8518 # RFE/RL, INC.
 8520 # SITS Deutschland GmbH
@@ -1928,13 +1926,13 @@
 8791 # Kerv Experience Limited
 8792 # Axel Springer SE
 8794 # Frankfurter Allgemeine Zeitung GmbH
-8798 # Powszechna Agencja Informacyjna S.A.
 8802 # Thomson Reuters (Professional) UK Ltd
 8803 # Migros-Genossenschafts-Bund
 8826 # Siemens AG
 8831 # QNB BANK A.S.
 8846 # Federal State Unitary Enterprise "Television Technical Center "Ostankino"
 8848 # JSC Center of Financial Technologies
+8856 # UkrNet Ltd.
 8869 # ATOS BILISIM DANISMANLIK VE MUSTERI HIZMETLERI SANAYI VE TICARET A.S.
 8872 # Cherkizovo Group PJSC
 8873 # Alexander Wagberg trading as Wberg Networks
@@ -1976,7 +1974,9 @@
 9092 # Open Systems AG
 9096 # IBKR Financial Services AG
 9099 # Finanz Informatik GmbH & Co. KG
+9108 # Abraxas Informatik AG
 9118 # Novo Banco, S.A.
+9120 # Keepit A/S
 9128 # Alpha Bank SA
 9130 # LLC Managing Company Hydraulic Machines and Systems
 9144 # Europebet LLC
@@ -1985,7 +1985,7 @@
 9156 # BBC
 9159 # Credit Agricole SA
 9166 # Cegeka Groep NV
-9168 # STUDIA DIGITAL SAS
+9168 # STUDIA SAS
 9171 # Awaze A/S
 9175 # Circ IT GmbH & Co. KG
 9176 # TOP EDGE ENGINEERING S.R.L.
@@ -2144,7 +2144,6 @@
 9690 # SMARTRO
 9692 # Hanwha Investment   Securities Co., Ltd.
 9693 # KFTC
-9696 # Oscar Enterprise
 9699 # Standard Chartered
 9702 # Shinhan Bank
 9703 # Shinhan Bank
@@ -2180,7 +2179,6 @@
 9799 # NPGX Pty Ltd
 9805 # SIEMENS LTD. CHINA
 9806 # Beijing International Technology Cooperation Center Co.,Ltd
-9809 # SHENZHEN NOVA TECHNOLOGIES DEVELOPMENT.,LTD.
 9823 # Pearson Group
 9827 # Agilent Technologies Asia-Pacific Zone
 9834 # Trade Me Limited
@@ -2235,6 +2233,7 @@
 9980 # LOTTE INNOVATE Co.,Ltd
 9984 # Codify Pty Ltd
 9985 # News Interactive (NI) australian AS number
+9990 # Nippon Information and Communication Corporation
 9992
 9993 # ITOCHU Techno-Solutions Corporation
 9994
@@ -2394,6 +2393,7 @@
 10440 # Merkle Inc.
 10441 # Jacobs Engineering Group Inc.
 10444 # ZB, National Association
+10445 # Huntleigh Telcom
 10450 # ADVANTECH
 10452 # FritzWare S.R.L.
 10455 # Nokia of America Corporation
@@ -2591,6 +2591,7 @@
 10916 # First Volunteer Bank
 10917 # Thomson Corporation
 10919 # Troy Corporation
+10922 # Better Stack, Inc.
 10928 # CrossCountry Mortgage
 10934 # JPMorgan Chase & Co.
 10936 # Marnell Corrao Assoc.
@@ -2643,6 +2644,7 @@
 11037 # Mohawk Medbuy Corporation
 11040 # FMR LLC
 11044
+11045 # Sterling Communications, Inc.
 11047 # Hartford Hospital
 11048 # DigitalStakeout
 11052 # Intermountain Health Care, Inc.
@@ -2714,7 +2716,6 @@
 11223
 11224 # Schaeffer's Investment Research
 11227 # Morningstar, Inc.
-11228 # ARINC INCORPORATED
 11229 # Sunvale Inc.
 11234 # Drew Eckl & Farnham, LLP
 11239 # Skycomp Solutions Inc.
@@ -2916,6 +2917,7 @@
 11676 # Conduent Business Services, LLC
 11679 # Stihl Inc.
 11680 # HP Inc.
+11681 # Integrity Networks
 11685 # Huntington National Bank
 11690 # Cognizant
 11692 # Carewise Health, Inc.
@@ -2949,6 +2951,7 @@
 11766 # Meriplex Communications, Ltd.
 11768 # Grypho5, LLC
 11769 # RJ Schinner Co
+11770 # Net 56, Inc.
 11771 # Synacor, Inc.
 11772 # Client Instant Access, LLC
 11781 # TradeGlobal, LLC
@@ -3039,6 +3042,7 @@
 11962 # Empire Today LLC
 11963 # Clarion Events
 11964 # Air Wisconsin Airlines Corporation
+11966 # GLOBAL DATA SYSTEMS INC.
 11968 # LEXISNEXIS RISK SOLUTIONS INC.
 11969
 11971 # Pfizer Inc.
@@ -3202,8 +3206,10 @@
 12422 # Evonik Industries AG
 12428 # UniCredit S.p.A.
 12433 # Telappliant Limited
+12437 # DTS Systeme Muenster GmbH
 12442 # PRO TV S.A.
 12456 # KL Group LLC
+12460 # mandala IT GmbH
 12465 # Intesa Sanpaolo S.p.A.
 12472 # Ello Research SAS
 12483 # Den Danske Bank A/S
@@ -3227,12 +3233,15 @@
 12579 # Xenologics Networks & Communications GmbH
 12580 # Euvic Solutions S.A.
 12591 # Smartcom Bulgaria AD
+12594 # Comnica Kft.
 12598 # Burda Digital Systems GmbH
 12619 # Yediot Information Technologies Ltd.
 12625 # Deutsche Boerse AG
+12630 # Otaverkko Oy
 12639 # MARKASON LTD
 12649 # Banque Pictet & Cie SA
 12650 # Il Sole 24 Ore SpA
+12654 # RIPE NCC RIS Project
 12655 # Sellwerk Verwaltungs GmbH
 12664 # BNP PARIBAS S.A.
 12665 # MSH Medien System Haus GmbH & Co. KG
@@ -3267,7 +3276,6 @@
 12811 # Auchan Retail International SA
 12815 # Musala Soft EAD
 12823 # UMKA d.o.o
-12826 # CYLLENE ITS SAS
 12827 # Wirtualna Polska Media S.A.
 12834 # Danfoss A/S
 12840 # ATP YAZILIM VE TEKNOLOJI A.S.
@@ -3289,6 +3297,7 @@
 12923 # Wizard Computersysteme GmbH
 12928 # Banque Cantonale Vaudoise
 12930 # card complete Service Bank AG
+12931 # IDKOM Networks GmbH
 12935 # QD Sverige AB
 12942 # Network Research Belgium S.A.
 12945 # Gamepoint B.V.
@@ -3301,8 +3310,8 @@
 12988 # The Phoenix Insurance Company Ltd
 12990 # Ringier Axel Springer Polska Sp. z o.o.
 12992 # Proszynski Media sp. z o.o.
-13005 # Atlas Business Group of Companies Ltd
 13008 # Entain Services Austria GmbH
+13010 # MTS Internet GmbH
 13013 # Hewlett Packard France S.A.S.
 13014 # Hewlett Packard France S.A.S.
 13018 # Banca Monte Dei Paschi Di Siena S.P.A.
@@ -3310,6 +3319,8 @@
 13034 # SOLOCAL
 13038 # Euronext Athens Holding S.A.
 13043 # Bayer AG
+13053 # LLC PRIOCOM
+13054 # badenIT GmbH
 13057 # A.P. MOLLER - MAERSK A/S
 13060 # Basic Net SpA
 13063 # SKF Sverige AB
@@ -3327,12 +3338,12 @@
 13148 # All for One Group SE
 13153 # SingularLogic S.A.
 13154 # Reishauer AG
+13157 # GOPAS Solutions GmbH
 13160 # EMMELIBRI S.R.L.
 13165 # Siberian Internet Company LLC
 13167 # Merck KGaA
 13169 # ABN AMRO Bank N.V.
 13172 # Electroenergien Sistemen Operator EAD
-13173 # Foreshore Limited
 13180 # CEDACRI S.P.A.
 13183 # Intesa Sanpaolo S.p.A.
 13187 # LANXESS Deutschland GmbH
@@ -3360,7 +3371,6 @@
 13312 # Lower Umpqua Hospital District
 13313 # Barnes & Noble Inc.
 13314 # Toyota Motor Engineering and Manufacturing North America, Inc.
-13316 # SES Sistemas Electrónicos S.A.
 13322 # FMR LLC
 13323 # FMR LLC
 13328 # Gap, Inc. Direct
@@ -3646,12 +3656,12 @@
 13982 # National Industries for the Blind
 13983 # ALE Solutions Inc
 13985 # NASCO
-13986 # Forked Deer Electric Cooperative, Inc.
 13989 # Sony Interactive Entertainment America LLC
 13992 # SailPoint Technologies, Inc.
 13993 # Motive
 13995 # Personnel Decisions Research Institutes, Inc.
 13997 # Rapid Displays, Inc
+14001 # Vision Net Ltd
 14002 # RAILINC CORP.
 14003 # Vanguard Health Management, Inc.
 14006 # RAFFERTY CAPITAL MARKETS
@@ -3707,6 +3717,7 @@
 14100 # GARBER MANAGEMENT GROUP, INC.
 14101 # OwnerRelations
 14105 # Secure IP
+14106 # Taylor Electric Cooperative Inc
 14108 # Logivision Technologies
 14109 # Sigma Aldrich Corporation
 14110 # Genesys Telecommunications Laboratories,Inc.
@@ -3767,7 +3778,6 @@
 14229 # Light & Wonder, Inc.
 14231 # Banco de Venezuela
 14233 # Ancestry.com., Inc.
-14234 # ZONAMERICA
 14239 # Rich Products Corporation
 14240 # Microsemi Storage Solutions Ltd
 14243 # CGS
@@ -4222,6 +4232,7 @@
 15190 # CTS LanguageLink
 15197 # Concord Technologies
 15200
+15201 # Universo Online S.A.
 15202 # Geller & Company LLC
 15207 # Fairway Independent Mortgage Corporation
 15209 # CommVault Systems
@@ -4260,6 +4271,7 @@
 15272 # Miami International Holdings, Inc
 15275 # TOLUNA USA Inc.
 15277 # Hill International, Inc.
+15278 # Savvy Networks USA
 15279 # PHH Mortgage Corporation
 15281 # National Gypsum Company
 15282 # Data443 Risk Mitigation, Inc.
@@ -4333,6 +4345,7 @@
 15508 # Novosoft razvitie Ltd.
 15513 # Berner Kantonalbank AG
 15515 # UniCredit S.p.A.
+15518 # Circular Informationssysteme GmbH
 15526 # INTERWISE Ltd
 15529 # Banco BPM S.P.A
 15532 # Raiffeisen Schweiz Genossenschaft
@@ -4424,7 +4437,6 @@
 15916 # ABN AMRO Bank N.V.
 15917 # CSC Computer Sciences Ltd
 15923 # Logos S.P.A.
-15937 # ADIF
 15939 # Deloitte Services Wirtschaftsprufungs GmbH
 15946 # Banka Intesa Sanpaolo d.d.
 15951 # Dow Jones & Company, Inc.
@@ -4492,6 +4504,7 @@
 16177 # equensWorldline SE
 16182 # Erste Bank Polska S.A.
 16184 # LUKA KOPER, pristaniski in logisticni sistem, delniska druzba
+16188 # punkt.de GmbH
 16189 # KLEE SA
 16193 # BORICA AD
 16194 # Inetum Belgium NV
@@ -4507,6 +4520,7 @@
 16266 # Canon Europa N.V.
 16267 # CH Regionalmedien AG
 16274 # ING Bank Slaski S.A.
+16277 # contac Datentechnik GmbH
 16279 # AS "Citadele banka"
 16280 # BorsodChem Zrt
 16282 # Allied Irish Banks PLC
@@ -4909,7 +4923,6 @@
 17146 # MGB Systems, Inc.
 17148 # First Rand Bank Limited
 17150 # America First Credit Union
-17151 # Vonage Holdings, Inc.
 17155 # Lydall, Inc.
 17156 # Zix Corporation
 17157 # iHeartCommunications, Inc.
@@ -4988,6 +5001,7 @@
 17302 # Harte-Hanks Inc.
 17308 # Whatcom Educational Credit Union
 17313 # THE CBE GROUP, INC
+17314 # Red Hat LLC
 17316 # Interac Corp.
 17317 # Thing5, LLC
 17318 # DomainTools, LLC
@@ -5116,6 +5130,7 @@
 17685 # SQUARE ENIX CO., LTD.
 17688
 17690
+17693 # YAMATO SYSTEM DEVELOPMENT CO., LTD.
 17694 # Deutsche Bank Group, Japan BGP connection
 17695 # MLJS
 17700
@@ -5123,6 +5138,7 @@
 17703
 17704
 17708 # Stellar Systems Pty Ltd
+17710 # President Information Corp.
 17718 # Taiwan Network Information center
 17722 # Butterworths Australia
 17725 # Pertamina Hulu Energi ONWJ
@@ -5208,7 +5224,6 @@
 18006 # Blue Star Print Group
 18008
 18010 # NATIONAL FOODS LTD.
-18018 # Gamebuilders Inc.
 18021 # Unisys NZ, IT Outsourcer,
 18030 # PERTH AIRPORT PTY LTD
 18032 # SHINHAN DS
@@ -5234,13 +5249,13 @@
 18110 # SBM Sydney Pty Ltd
 18113 # Pfizer Pte Ltd Singapore dual homed
 18115 # JG Group of Companies
+18117 # NTT Australia Solutions Pty Ltd
 18130
 18132
 18133
 18137
 18139 # Hitachi Solutions, Ltd.
 18140 # LY Corporation
-18142 # KISTEM Co., Ltd.
 18145
 18147
 18149 # Japan Registry Service Co., Ltd.
@@ -5426,7 +5441,6 @@
 18587 # Apex Utilities Inc.
 18588 # Postmedia Network Inc
 18589 # Och Ziff Captial Managment
-18590 # Chi Networks
 18593 # The Goldman Sachs Group, Inc.
 18594 # Worldpay, LLC
 18597 # RIVERBED TECHNOLOGY, INC.
@@ -5480,6 +5494,7 @@
 18700 # The Integration Works, LLC
 18701 # ConocoPhillips Company
 18703 # IBM
+18704 # T-Systems North America, Inc.
 18705 # BlackBerry Limited
 18706 # REALNETWORKS LLC
 18707 # Intelemedia Communications, Inc
@@ -5744,7 +5759,6 @@
 19216 # Revlon Consumer Products Corp.
 19219 # Wisconsin Physicians Service Insurance Corp.
 19221 # NORTHSTAR Travel Media, LLC.
-19224 # Quantum Services Group, LLC.
 19225 # IMVU, Inc
 19227 # Terra World, Inc.
 19230 # NANOG
@@ -5921,7 +5935,7 @@
 19587 # H/2 Credit Manager GP LLC
 19590 # FICOH
 19592 # 3Cinteractive
-19593 # Smith Drug Company
+19593
 19594 # Salem Hospital
 19599 # COPYRIGHT CLEARANCE CENTER
 19600 # Nationwide Children's Hospital
@@ -5974,6 +5988,7 @@
 19678 # Intus Smart Network Solutions Inc.
 19679 # Dropbox, Inc.
 19680 # UNLIMITED IS LIMITED, LLC
+19685 # CSI Telecom Group, Inc
 19687 # Planet Payment Processing Services
 19688 # Banco Santander (Mexico) S.A., Institucion de Banca Multiple, Grupo Financiero Santander
 19690 # Hyatt Corporation
@@ -6037,7 +6052,6 @@
 19794 # The Cementworks LLC
 19795 # Acoustic, L.P.
 19796 # Shubert Organization, Inc.
-19797 # DEXAGON Inc.
 19801 # Sanofi
 19802 # The Lane Press, Inc.
 19811 # ELEMICA, Inc.
@@ -6430,7 +6444,6 @@
 20909 # UNIVIO Sp. z o.o.
 20915 # CYBERHIVE LTD
 20918 # CENIT PI Informatik GmbH
-20919 # DataFort LLC
 20924 # LUTECH S.P.A.
 20930 # Softwin SRL
 20935 # Oesterreichische Beamtenversicherung
@@ -6471,6 +6484,7 @@
 21079 # Oesterreichische Kontrollbank Aktiengesellschaft
 21094 # Eurosport SAS
 21099 # Game Retail Ltd
+21101 # Sistemi Hardware&Software S.P.A.
 21108 # Atos Belgium BV
 21110 # Entain Corporate Services Limited
 21113 # Hilti AG
@@ -6547,7 +6561,6 @@
 21439 # Morgan Stanley & Co. International PLC
 21441 # LJUBLJANSKA BORZA d.d. Ljubljana
 21451 # Banca Sella Holding S.p.A.
-21454 # Easynet S.p.A.
 21456 # Kvadrat AS
 21458 # KfW Kreditanstalt fur Wiederaufbau
 21459 # OneAdvanced It Services Limited
@@ -6571,6 +6584,7 @@
 21519 # Sinclair Broadcast Group, Inc.
 21521 # HOV Services, Inc.
 21524 # Parsons Brinckerhoff Inc.
+21528 # AlasConnect Inc.
 21530 # Fiserv Solutions, LLC
 21531 # Quantum Leap Research LLC
 21533 # Corus Entertainment Inc
@@ -6708,7 +6722,6 @@
 21802 # Stadion Money Management, Inc.
 21805 # Ryan Hamel
 21806 # National Fuel Gas Distribution Corporation
-21808 # Infobip Voice, Inc.
 21809 # LNR Property Corp
 21811 # Build-A-Bear Workshop, Inc.
 21812 # Meta Ice Corporation
@@ -6828,6 +6841,7 @@
 22022 # Hub Group, Inc.
 22023 # AppLovin Corporation
 22024 # Splunk, Inc.
+22027 # CBTS Technology Solutions LLC
 22028 # Texas Life Insurance Company
 22029 # First Corporate Sedans, Inc
 22031 # Harsch Investment Properties
@@ -7002,14 +7016,12 @@
 22334 # Ferguson Enterprises, LLC
 22336 # Pella Corporation
 22338 # Ally Financial Inc.
-22341 # RTM - Rede de Telecomunicações para o Mercado Ltda
 22344 # ABC Supply Co.
 22345 # Solix, Inc.
 22347 # Dorsey & Whitney LLP
 22348 # Cognition AI, Inc.
 22349 # DCS Corporation
 22350 # ECMD INC.
-22352 # Applied Technology Group Inc.
 22360 # Red Hat LLC
 22362 # Global Tel*link Corporation
 22366 # Flanders
@@ -7136,7 +7148,6 @@
 22593 # Blue Cross and Blue Shield of North Carolina
 22595 # Technology Service Corp
 22596 # UNIVERSAL HEALTH SERVICES
-22598 # ALENCO COMMUNICATIONS, INC
 22602 # Experient Inc.
 22604 # Disney Streaming Services
 22605 # Vipilink LLC
@@ -7647,6 +7658,7 @@
 23621
 23626
 23636
+23641 # NS Computer Service Corporation
 23642 # OBIS
 23643
 23648 # Tai Fook Securities Group HK
@@ -7712,6 +7724,7 @@
 23833 # Marusan Securities Co., LTD.
 23834
 23835
+23838 # Solarix Networks Limited
 23839 # LiaoHe-HuaYu
 23847
 23848 # Shenzhen Ping An Communication Technology Co.,Ltd
@@ -7760,6 +7773,7 @@
 24008 # Hansen Technologies Doncaster
 24012 # Refinitiv Australia PTY Limited
 24015 # SPI Networks, Electricity Distribution, Victoria
+24017 # Foxtel Management Pty Ltd
 24018 # Yahoo Backbone Network, Asia Pacific
 24019 # KLA
 24021 # TUI experiment
@@ -7814,7 +7828,6 @@
 24146
 24148
 24149 # Internet Domain Name System Beijing Engineering Resrarch Center Ltd.
-24151 # China Internet Network Infomation Center
 24153 # AY SHANG SHIANG MAU CO., LTD.
 24156 # Sony Taiwan Limited
 24160 # Chi Mei Corporation
@@ -7831,7 +7844,6 @@
 24214 # CSLOXINFO
 24222 # OFFICETIGER DATABASE SYSTEMS INDIA PVT LTD
 24225 # ABS/SMA-INDONESIA
-24226 # Catalyst.Net Ltd
 24237 # Siam City Cement Public Company Limited (SCCC)
 24250 # Miyagin Digital Solutions Co.,Ltd.
 24252 # Japan Registry Service Co., Ltd.
@@ -7950,6 +7962,7 @@
 24681 # Sumix Ukraine LLC
 24690 # Szerencsejatek Zrt
 24707 # Melli Pakhsh Faravardehay Nafti Iran PJSC
+24708 # RAITEC GmbH
 24711 # Collecte Localisation Satellites SAS
 24712 # AXIGEN MESSAGING SRL
 24713 # CGI Suomi Oy
@@ -7957,6 +7970,7 @@
 24725 # LLC "Hostmaster"
 24727 # Slovensky plynarensky priemysel, a.s.
 24728 # REDOX d.o.o. Portoroz
+24730 # Garnier Projects BV
 24732 # Gielda Papierow Wartosciowych S.A
 24738 # CRIF Sp. z o. o.
 24740 # NTT DATA Business Solutions sp. z o.o.
@@ -8113,6 +8127,7 @@
 25445 # Austria Card-Plastikkarten und Ausweissysteme Gesellschaft m.b.H.
 25449 # Joint Stock Company "Gubernskie apteki"
 25450 # Toyota Boshoku Europe N.V.
+25455 # Guardfox SRL
 25464 # Telesign Mobile Limited
 25465 # Business Integrated Operating Systems M.E. LLC
 25473 # Vivicta Sweden AB
@@ -8338,7 +8353,6 @@
 25989 # StoneEagle Insurance Systems, Inc.
 25990 # OEC Graphics
 25991 # Bendix Commerical Vehicle Systems
-25993 # AT&T Enterprises, LLC
 25995 # California Telehealth Network
 25997 # O'Melveny & Myers LLP
 26000 # Cohn & Wolfe
@@ -8377,10 +8391,8 @@
 26062 # Kyndryl
 26063 # Alcon Labs, Inc.
 26065 # Anchin, Block & Anchin LLP
-26068 # OnShore, Inc.
 26070 # Xaccel Networks LLC
 26072 # FirstEnergy Corp.
-26073 # Cofractal, Inc.
 26074 # Fresh Direct, LLC
 26078 # J.R. Thompson Company
 26080 # Imprezzio Inc
@@ -8827,7 +8839,6 @@
 26964 # INGRAM BARGE COMPANY
 26965 # Factual Inc.
 26966 # Spraying Systems Co.
-26967 # Sangoma US Inc.
 26970 # DV TRADING, LLC
 26971
 26973 # Colbeck Capital Management, LLC
@@ -9075,6 +9086,7 @@
 27550 # Orgill, Inc.
 27554 # 1010Data, Inc.
 27555 # Black & Veatch International Company
+27556 # Frac Rack LLC
 27558 # Florida Assoc of Realtors
 27559 # Peets Coffee & Tea
 27560 # Universal Leaf Tobacco Company Inc.
@@ -9289,7 +9301,6 @@
 28407 # KBEST TECHNOLOGIES DE MEXICO
 28421 # Farmacias de Similares S.A de C.V
 28422 # Comision Federal de Electricidad
-28423 # Truxgo S. de R.L de C.V
 28437 # DUPLICACION DIGITAL SA DE CV
 28441 # INTERNET EXCHANGE SERVICES YUCATAN
 28446 # NUEVA WAL MART DE MEXICO
@@ -9325,6 +9336,7 @@
 28570 # Ryder Capital, S. de R.L. de C.V.
 28574 # CEPEL - CENTRO PESQUISAS DE ENERGIA ELETRICA
 28581 # Banco Santander (Brasil) S.A.
+28585 # NLINK SERVICOS E TECNOLOGIA DE INTERNET LTDA
 28586 # BANCO BRADESCO SA
 28588 # LEVEL UP! INTERACTIVE LTDA
 28595 # GetNet Adquirência e Serviços para Meios de Pagame
@@ -9333,6 +9345,7 @@
 28603 # STIHL Ferramentas Motorizadas LTDA
 28604 # Globo Comunicação e Participaçoes SA
 28608 # ERICSSON TELECOMUNICACOES S.A.
+28609 # Instituto Nupef
 28619 # TAM Linhas Aereas S/A
 28627 # EMBRAER - Empresa Brasileira de Aeronáutica SA
 28628 # ERICSSON TELECOMUNICACOES S.A.
@@ -9385,10 +9398,12 @@
 28819 # Merkle EOOD
 28827 # BNP Paribas Fortis NV
 28829 # JSC "BM-Bank"
+28831 # Phoenix Informatica SRL
 28837 # Avola Solutions d.o.o.
 28846 # ITV Services Limited
 28853 # Raiffeisen Bank SA
 28857 # DXC Technology Austria GmbH
+28859 # Convotis Schweiz AG
 28862 # INA Industrija Nafte d.d.
 28863 # Thales UK Limited
 28865 # Sekerbank T.A.S.
@@ -9791,6 +9806,7 @@
 30133 # Internet Systems Consortium, Inc.
 30137 # SPIDERROCK HOLDINGS, LLC
 30138 # Artech Information Systems LLC
+30139 # United Technology Services Group Inc.
 30140 # BOSTON PROPERTIES LIMITED PARTNERSHIP
 30141 # Democratic National Committee
 30143 # KBR
@@ -9891,7 +9907,6 @@
 30356 # Blue Cross Blue Shield of Michigan Mutual Insurance
 30357 # Wm. Wrigley Jr. CompaNY
 30358 # SHC Direct, LLC
-30361 # Swiftwill, Inc.
 30363 # Global Response Corporation
 30365 # Pittsburgh Internet Exchange
 30367 # Strategic Value Partners
@@ -10096,7 +10111,6 @@
 30775 # UAB "Worldline Lietuva"
 30786 # Swisscom Directories AG
 30787 # Jumo GmbH & Co. KG
-30795 # BRS Networks AB
 30800 # Infor (Deutschland) GmbH
 30816 # Krajowa Izba Rozliczeniowa S.A.
 30821 # H & M Hennes & Mauritz GBC AB
@@ -10146,6 +10160,7 @@
 31050 # The Framestore Limited
 31051 # Online Travel AG
 31054 # TUEV Rheinland i-sec GmbH
+31055 # Consultix GmbH
 31061 # LLC "Ukrainian Automobile Corporation"
 31067 # SEAC S.p.A.
 31074 # Unicredit Bank SA
@@ -10188,7 +10203,6 @@
 31262 # EDICOM CAPITAL S.L.
 31264 # ADVANIA NORGE AS
 31267 # Stroeer Polska Sp. z o.o.
-31273 # Bistech Managed Services Ltd
 31280 # Bank Polskiej Spoldzielczosci SA
 31285 # HSBC Trinkaus & Burkhardt GmbH
 31303 # National Iranian Oil Company
@@ -10776,7 +10790,6 @@
 32677 # Dekalb Medical Center
 32679 # Connex Intl
 32680 # Community Health Network of Connecticut
-32681 # Bay Area Mesh Inc.
 32683 # Warehouse Direct Office Products
 32684 # Ariens Company
 32685 # AEG Vision
@@ -11208,6 +11221,7 @@
 33518 # Ingenix, Inc.
 33519 # Baxter Credit Union
 33520 # Hughes Hubbard & Reed LLP
+33522 # cPanel, LLC.
 33524 # BlueTie, Inc.
 33525 # LG CNS America Inc.
 33526 # IH Systems Inc.
@@ -11520,6 +11534,7 @@
 34648 # Unicredit Bank SA
 34650 # ALFA DI ADB LUPOTTO & ASSOCIATI SOCIETA' DI CONSULENZA FINANZIARIA SPA BREVEMENTE ALFA SCF SPA
 34652 # Comprehensive Security Sweden AB
+34655 # JWE S.a r.l.
 34656 # COMPENSA TOWARZYSTWO UBEZPIECZEN SPOLKA AKCYJNA VIENNA INSURANCE GROUP
 34662 # VTB Bank (Public Joint-Stock Company)
 34671 # Tomskneftehim Ltd.
@@ -11529,7 +11544,6 @@
 34684 # Allianz Sigorta A.S.
 34685 # Anders & Ganz GmbH
 34693 # CME Operations Limited
-34694 # Stadtwerke Woergl GmbH
 34697 # Emerson Electric UK Limited
 34698 # JSC "Logistics company MOLCOM"
 34701 # Witzenmann GmbH
@@ -11593,12 +11607,12 @@
 34905 # BWT Holding GmbH
 34906 # AVIANET Network Management GmbH
 34913 # Payplug Enterprise SAS
-34914 # Syntec LTD
 34915 # METROPOLITAN SERVICES SRL
 34919 # SysAid Technologies Ltd
 34922 # CSC Administrative Services Limited
 34928 # regio iT gesellschaft fur informationstechnologie mbh
 34930 # LHR AIRPORTS LIMITED
+34931 # Awareness Software Limited
 34936 # Daniel Niewerth
 34944 # LLC Zenit-Arena
 34947 # Alibaba Travel Company (LTD)
@@ -11639,6 +11653,7 @@
 35065 # Leipziger Messe GmbH
 35069 # Tibra Trading Europe Limited
 35070 # PS Mobile Access SAS
+35076 # LLC Service
 35079 # Mapfre Sigorta AS
 35083 # JSC "DOM.RF"
 35084 # Euroclear SA
@@ -11662,7 +11677,6 @@
 35163 # Procter & Gamble Service GmbH
 35167 # Promocion Tecnologica y Comercial S.A.
 35169 # Euro Protection Surveillance SAS
-35170 # InfraLeuna GmbH
 35171 # Uniway Technologies SL
 35172 # Procne S.R.L.
 35176 # Dynamo Software Bulgaria Ltd
@@ -12081,6 +12095,7 @@
 36318 # Zachary Seguin, Sole Proprietorship
 36321 # Castle Global Inc.
 36323 # Ezri Inc
+36324 # VOSTROM
 36325 # Operations & Compliance Network LLC
 36328
 36329 # Intrado Life & Safety, Inc.
@@ -12138,6 +12153,7 @@
 36456 # Velocity Credit Union
 36457 # District Photo, Inc.
 36458 # Bausch & Lomb
+36459 # GitHub, Inc.
 36460 # Watts Water Technologies, Inc.
 36461 # S&P Global Inc.
 36462 # TEGNA Inc.
@@ -12293,6 +12309,7 @@
 36725 # Collectors Universe, Inc.
 36726 # Arrow International Inc.
 36729 # Brash Concepts, Inc.
+36730 # Transformyx, Inc.
 36736 # UT Medical Group
 36737 # PeopleFinders
 36738 # Athenahealth
@@ -12534,6 +12551,7 @@
 37893 # Tradeweb Japan
 37894
 37896
+37897 # AXEL ENTERMEDIA, INC.
 37898 # digitiminimi, inc.
 37902 # Nomura Research Institute, Ltd.
 37903
@@ -12834,7 +12852,7 @@
 38837 # AION TECHNOLOGIES Inc.
 38842 # DNS INTERNATIONAL
 38853 # Paramita Digital Ltd.,
-38857 # e. Soft Technologies Private Limited
+38857 # E. SOFT TECHNOLOGIES PRIVATE LIMITED
 38859 # Linkly Technologies Pty Ltd
 38862 # TullettPrebon Singapore multihoming ISP connection AS
 38866 # Mediterranean Shipping Company (Hong Kong) Limited
@@ -13076,7 +13094,6 @@
 39750 # Coutts & Co AG
 39753 # Kai Liu
 39759 # Passepartout
-39761 # ABAK, Co.Ltd.
 39764 # F24 Schweiz AG
 39768 # Haifa Negev Technologies Ltd
 39771 # Renault Trucks SAS
@@ -13539,7 +13556,6 @@
 40707 # Kinaxis Inc.
 40708 # Sabre GLBL Inc.
 40711 # Interactive Brokers LLC
-40714 # SpaceX Services, Inc.
 40717 # VeriSign Global Registry Services
 40718 # Wings Credit Union
 40719 # One William Street Capital Management, L.P.
@@ -13747,6 +13763,7 @@
 41220 # Building Service LLC
 41223 # CPM Ltd.
 41226 # VTB Bank (Public Joint-Stock Company)
+41228 # eDataWorks Ltd
 41231 # Canonical Group Limited
 41233 # Worldline SA
 41234 # Axway Bulgaria Ltd.
@@ -13789,7 +13806,6 @@
 41356 # Spoldzielnia Mieszkaniowa w Grudziadzu
 41358 # ADAMED-PHARMA-SA
 41362 # Royal London Management Services Limited
-41363 # DI Gabriele Maria Plutzar
 41365 # Aurubis AG
 41367 # Wood Group UK Limited
 41370 # Alinto Group SAS
@@ -13817,6 +13833,7 @@
 41442 # Axians IT Services Poland Sp. z o. o
 41448 # Future Publishing Ltd
 41452 # Zracna luka Zagreb d.o.o.
+41453 # SITEL spol. s r.o.
 41455 # Cementownia WARTA spolka akcyjna
 41459 # Delta Technologies SAS
 41460 # Korporatsia STS LLC
@@ -13956,7 +13973,6 @@
 41880 # Bose Products BV
 41889 # BORICA AD
 41893 # Cyberport SE
-41898 # SIA "Datu Tehnologiju Grupa"
 41899 # Slovenske elektrarne, a.s.
 41902 # TURKUVAZ HABERLESME VE YAYINCILIK A.S.
 41906 # AIC TRAVEL GROUP SA
@@ -13972,6 +13988,7 @@
 41935 # Dassault Systemes SE
 41940 # Eurocomputer LTD
 41941 # Mueller Service GmbH
+41943 # Vaddo Media Information IS AB
 41945 # AITON CALDWELL S.A.
 41948 # Stefan Wahl trading as open 7 e.Kfm
 41949 # VIEW Group ITC AS.
@@ -14054,7 +14071,6 @@
 42215 # medien holding:nord gmbh
 42217 # The Goodwood Estate Company Limited
 42219 # KC City Call Ltd.
-42220 # TREVENQUE SISTEMAS DE INFORMACION S.L.
 42223 # LLC MARS
 42224 # JSC "BM-Bank"
 42225 # ANKATEL SOFT SRL
@@ -14062,7 +14078,6 @@
 42231 # PJSC Promsvyazbank
 42234 # Constanta South Container Terminal SRL
 42236 # DTU Science Park a/s
-42244 # eServer s.r.o.
 42246 # PGE Gornictwo i Energetyka Konwencjonalna S.A.
 42249 # TUEV Rheinland Service GmbH
 42258 # Geodis IT Infrastructures SAS
@@ -14224,6 +14239,7 @@
 42872 # Comnica Kft.
 42874 # Gilead Sciences, Inc.
 42875 # National Car Parks Limited
+42876 # Unit IT A/S
 42879 # Hannover Rueck SE
 42880 # EntServ UK Limited
 42881 # Contrust Solutions S.R.L.
@@ -14329,7 +14345,6 @@
 43255 # Assured Guaranty UK Limited
 43259 # Leidos Innovations UK LTD
 43265 # RN Telecom Ltd.
-43279 # Telespazio S.p.A.
 43281 # Privredno Drustvo Za Trgovinu I Usluge Stepanovic & Sipka Doo, Beograd
 43283 # IBM Romania S.R.L.
 43290 # CashBill S.A.
@@ -14572,7 +14587,6 @@
 44120 # SC PEDERSEN & PARTNERS CONSULTING SRL
 44121 # R-Klimat LLC
 44122 # LLC PORTMONE
-44123 # Telavox AB
 44127 # J&A GARRIGUES S.L.P.
 44131 # KZVWL
 44138 # Arab National Bank Saudi Stock Co.
@@ -14585,7 +14599,6 @@
 44162 # SE Chinkova Yuliya Viktorovna
 44165 # PJSC Sovkombank
 44174 # Public Joint-Stock-Company Territorial Generating Company-1
-44176 # VNext AB
 44179 # Progress Software EAD
 44183 # SKK Spolka Akcyjna
 44184 # BCR ASIGURARI DE VIATA VIENNA INSURANCE GROUP SA
@@ -14696,6 +14709,7 @@
 44576 # Leumit Health Services
 44577 # Saudi Energy Company
 44580 # ARECA BUSINESS CENTER SRL
+44585 # Efor Global Technology SL
 44588 # Adevinta Information Services S.L.
 44591 # ING Bank N.V.
 44594 # Austrian Airlines AG
@@ -14773,6 +14787,7 @@
 44809 # Associazione Italiana Internet Provider
 44815 # TSG INTERACTIVE SERVICES (IRELAND) LIMITED
 44817 # M Alhuda
+44819 # LB GmbH
 44823 # Engrotus d.d.
 44825 # Oesterreichisches Rotes Kreuz, Landesverband Oberoesterreich
 44829 # MSCI Barra (Suisse) Sarl
@@ -14783,7 +14798,6 @@
 44846 # CEVA D.S.P. Ltd.
 44855 # Aptitude Software (Poland) Sp. z o.o.
 44857 # JSC Vyksa Steel Works
-44858 # PROXSYS B.V.
 44860 # RAFAKO S.A.
 44861 # SOFTWARE IMAGINATION & VISION SRL
 44865 # STANDARD Verlagsgesellschaft m.b.H.
@@ -14845,7 +14859,6 @@
 45073
 45075 # China Central Television
 45076 # Beijing Baidu Netcom Science and Technology Co., Ltd.
-45079 # GDS CHANGAN SERVICES Ltd.
 45084 # BTV
 45085 # Beijing Baidu Netcom Science and Technology Co., Ltd.
 45087 # China Duty Free group
@@ -15085,6 +15098,7 @@
 45888 # Societe Generale
 45892 # Westpac Banking Corporation
 45893 # DMMI
+45894 # FPT Online JSC
 45901 # Vietnam Export Import Commercial JSC
 45902 # Hai Phong Securities Company
 45908 # WISERS
@@ -15679,6 +15693,7 @@
 47092 # ITR America, LLC
 47093 # VOLCORP
 47094 # Itron
+47096 # Compudyne, Inc.
 47097 # AmeriPharm Inc.
 47102 # Giesecke & Devrient Systems Canada, Inc.
 47105 # Vault Dweller OU
@@ -15737,11 +15752,11 @@
 47287 # Stardoll AB
 47290 # HAITONG BANK SA
 47291 # Refrig Co Industrial SRL
-47295 # NTT Data Business Solutions Global Managed Services GmbH
 47296 # HIFX EUROPE LIMITED
 47299 # Intesa Sanpaolo Wealth Management SA
 47301 # XTB S.A.
 47305 # DEVELIA SA
+47309 # q.beyond AG
 47312 # Zipping Care S.L.
 47314 # VINCI SA
 47315 # Television studio "News service" LLC
@@ -15896,6 +15911,7 @@
 47769 # Elektrobau Mulfingen GmbH trading as ebm-papst Mulfingen GmbH & Co. KG
 47770 # Varonis Systems, LTD
 47772 # LLC "MANAGEMENT COMPANY ULF"
+47777 # Mightycare Solutions GmbH
 47780 # Cebeo NV
 47781 # "DELTA-X" LTD
 47783 # CJSC "Ferrero Russia"
@@ -16102,7 +16118,6 @@
 48448 # Embark Studios AB
 48450 # Buzachi Operating Ltd.
 48451 # Prazska energetika, a.s.
-48452 # Telco power Ltd
 48455 # Man Investments Limited
 48458 # Uniqa Insurance JSC
 48463 # Tradition Financial Services Ltd.
@@ -16126,7 +16141,6 @@
 48525 # JSC Uzum Bank
 48527 # Uralskaya energosbytovaya kompaniya Ltd.
 48536 # TSG Interactive Services Limited
-48539 # Bifrost Systems OU
 48540 # METTLER-TOLEDO INTERNATIONAL INC., Wilmington, Delaware, Greifensee Branch
 48543 # DATAGROUP BIT GmbH
 48545 # ING-DiBa AG
@@ -16237,6 +16251,7 @@
 48875 # Goldman Sachs International
 48879 # GEEKNODE Association
 48884 # Linea Directa Aseguradora, S.A.
+48886 # Communications Security Net B.V.
 48890 # SOLVO ltd
 48891 # JSC "ALEF-BANK"
 48895 # Alternatifbank A.S.
@@ -16269,7 +16284,6 @@
 48996 # CENTRE HOSPITALIER PRINCESSE GRACE
 48997 # Stichting RSO Zorgring Noord-Holland Noord
 49003 # PJSC Perm Powersale Company
-49011 # MACS THD
 49012 # Lenta Ltd
 49013 # Fusion Media, s.r.o.
 49014 # Wirtschaftskammer Oesterreich
@@ -16301,6 +16315,7 @@
 49090 # Budapest Stock Exchange Ltd.
 49092 # Bayerische Boerse AG
 49094 # Omer GOLGELI
+49097 # Manage Now GmbH
 49099 # Tadbir Pardaz IT Group LTD
 49104 # Boursa Kuwait Stock Exchange
 49108 # RCIT LLC
@@ -16386,12 +16401,10 @@
 49404 # TEZITON LLC
 49407 # PharmaSwiss d.o.o. Ljubljana
 49408 # Securitas AB
-49409 # IVER NORGE AS
 49411 # Petrov Dmitriy Sergeevich
 49412 # Raiffeisen banka ad Beograd
 49416 # Exchange West
 49417 # eTarg Media ApS
-49419 # Iver Sverige AB
 49420 # Aplitt Sp. z o.o.
 49421 # Linux Ltd.
 49430 # Pihlajalinna Terveys Oy
@@ -16434,7 +16447,6 @@
 49563 # Multinet Kurumsal Hizmetler Anonim Sirketi
 49564 # EMPIK S.A.
 49569 # Microcredit Company Zaymer PJSC
-49570 # "DELTA-X" LTD
 49572 # Fujitsu Services Ltd.
 49574 # ECIT SOLUTIONS AS
 49575 # Dong Ran Yang
@@ -16442,6 +16454,7 @@
 49578 # Fregat Ltd.
 49580 # Monet +, a.s.
 49582 # UPSTREAM TELECOMMUNICATIONS AND SOFTWARE SYSTEMS S.M.S.A
+49586 # Intility AS
 49587 # JSA Group LLC
 49590 # IN.SIST d.o.o.
 49591 # Gral Medical SRL
@@ -16505,6 +16518,7 @@
 49799 # Public joint-stock company Prio-Vneshtorgbank
 49807 # Elementa Workspace Limited
 49812 # Lincoln Electric Europe B.V.
+49813 # Innova Solutions FZ LLC
 49819 # Skimbit Ltd
 49820 # Vitec Memorix B.V.
 49823 # Hastingwood Securities Ltd
@@ -16743,7 +16757,6 @@
 50559 # Stichting Dutch Institute for Vulnerability Disclosure
 50562 # IT PAYS AS
 50570 # J.F. Hillebrand IT B.V.
-50572 # Nordlo Improve AB
 50573 # Martin Gomez Hermida
 50583 # Index Education SAS
 50586 # CMRBank (LLC)
@@ -16830,6 +16843,7 @@
 50865 # AMIAD WATER SYSTEMS LTD
 50878 # BrokerCreditService Ltd.
 50881 # ESET, spol. s r.o.
+50889 # NVIDIA Ltd
 50894 # Kindred IP Limited
 50904 # Nordlo Elevate AB
 50905 # LAND-DATA Beteiligungs GmbH
@@ -16875,7 +16889,6 @@
 51058 # Sascha Bielski
 51061 # DECHEMA Gesellschaft fuer Chemische Technik und Biotechnologie e V
 51065 # Banca Passadore & C. S.p.A.
-51066 # Austro Control Oesterreichische Gesellschaft fuer Zivilluftfahrt mit beschraenkter Haftung
 51080 # Watani Investment Company KSC (closed)
 51084 # Idea Ltd.
 51090 # "Internet Society" Public Organisation
@@ -17018,14 +17031,12 @@
 51508 # Uzum Technologies FE LLC
 51509 # NEO IT d.o.o.
 51510 # DFDS A/S
-51511 # LLC "Teleradio Company Traide-Express"
 51512 # DIGITALSIGN - CERTIFICADORA DIGITAL S.A.
 51513 # Klimawent S.A.
 51514 # Spotler Nederland B.V.
 51516 # Fexco Unlimited Company
 51527 # Hyundai AutoEver Europe GmbH
 51529 # UPGREAT AG
-51531 # DE-CIX Management GmbH
 51533 # FREEDOM BANK A.S.
 51536 # Gazprombank (JSC)
 51537 # Aegean Airlines S.A.
@@ -17153,6 +17164,7 @@
 51860 # Joint Stock Company The Exhibition of Achievements of National Economy - JSC VDNH
 51861 # Eric Dorr
 51870 # La Francaise des Jeux
+51873 # Arcade Solutions AG
 51877 # MMR Invest AG
 51879 # CCIG Group sp. z o.o
 51881 # PAYU ROMANIA SERVICES S.A.
@@ -17404,6 +17416,7 @@
 53054
 53063 # Andrade Gutierrez Engenharia S/A
 53064 # Curupira S/A
+53070 # T-Systems do Brasil Ltda.
 53071 # Tecnoasp Tecnologia e Serviços de Comunicação Ltda
 53083 # C & M Software Ltda.
 53124 # Totvs S.A.
@@ -17985,7 +17998,6 @@
 54292 # Starr International USA, Inc.
 54293 # Vocera Communications, Inc.
 54296 # Gibson Energy Inc.
-54300 # Lightspeed Voice
 54303 # FILMON.COM, INC.
 54306 # Guggenheim Services LLC
 54308 # RETOUCHUP.COM
@@ -18416,7 +18428,6 @@
 55078 # DIVING BELL DEV LLC
 55079 # Third Gear Networks
 55080 # Emerge212
-55083 # Numerex Corp
 55084 # DuBois Regional Medical Center
 55085 # Fiserv Solutions, LLC
 55086 # Pinnacle Data Systems, L.L.C.
@@ -18694,7 +18705,6 @@
 55844 # PROCESSINGCENTER
 55845 # Tradeweb Australia Pty Ltd
 55848 # Access Innovation Media
-55853 # Nova Energy Ltd
 55854 # LOREAL
 55855 # PLAYPARK PTE. LTD.
 55857 # Harvest Electronics NZ Limited
@@ -18762,6 +18772,7 @@
 56014 # Zhonggongfu Gonghuiyijia Information Service Co., Ltd.
 56026 # GPO Box 656
 56027 # SONYHK
+56028 # BTG Networks
 56033 # Rakushasu Inc
 56035 # Reseau
 56036 # UberGroup Limited
@@ -18809,6 +18820,7 @@
 56174 # Eagle Technology Group Ltd
 56175 # 198 Yishun Ave 9
 56176 # Beijing Hejushuzi Technology Corporation Limited
+56179 # Symphox Information Co., LTd.
 56180 # One Village Way
 56187 # YunGang Technology Co. Ltd.
 56195 # IST
@@ -19068,6 +19080,7 @@
 57108 # Atlanta LLC
 57117 # Rural Servicios Informaticos SL
 57122 # PSP Bulgaria Ltd.
+57123 # OOO Garant
 57126 # ADRIA SRL
 57127 # Internet Exchange Association of Georgia
 57130 # Secpral COM SRL
@@ -19146,7 +19159,6 @@
 57381 # Daniel Husand
 57387 # Islamic Republic of Iran Post PJSC
 57392 # ONLINESHOP SRL
-57395 # synaforce GmbH
 57397 # SPEX YAZILIM VE SIBER GUVENLIK HIZMETLERI ANONIM SIRKETI
 57400 # Van Veen Beheer B.V.
 57406 # Zero-Distance
@@ -19227,7 +19239,6 @@
 57648 # Civey GmbH
 57649 # JSC "GAZPROM-MEDIA-HOLDING"
 57650 # Nomios UK&I Limited
-57653 # Central Technology Ltd
 57655 # LLC "RUNTIME"
 57656 # ALTIA CONSULTORES S.A.
 57658 # Joint Stock Company "AUTOASSISTANCE"
@@ -19634,6 +19645,7 @@
 59080 # Beijing Jingwang Weixin Technology Co., Ltd.
 59081 # Shanghai Giant Network Technology Co., Ltd.
 59086 # Beijingyinduntaianwangluokejiyouxiangongsi
+59094 # esu2 Corporation
 59095 # ACCELIA
 59103 # SoftEther Corporation
 59106 # Cyber and Internet Association
@@ -19759,7 +19771,6 @@
 59586 # CAG Datastod AB
 59589 # LLC KA-2
 59590 # LINKZONE MEDIA S.R.L.
-59597 # 4COM TECHNOLOGIES LIMITED
 59601 # Limited Liability Company HeadHunter
 59602 # FORTPOST Ltd.
 59604 # InfoTeCS JSC
@@ -19804,6 +19815,7 @@
 59746 # ABRITES LTD.
 59748 # Kaiser Beteiligungen Anstalt
 59750 # Anders Holck
+59752 # JPRU Services & Consulting GmbH
 59754 # Bank of Industry and Mine PJSC
 59756 # Enquest Britain Limited
 59757 # Sarmad Insurance PJSC
@@ -19938,6 +19950,7 @@
 60186 # Eurasian Development Bank
 60189 # WEGLOKOKS S.A.
 60190 # East Metals AG in Liquidation
+60194 # Anchor Computer Systems Ltd
 60200 # Victor Connect Ltd.
 60201 # DISTRIBUTIE ENERGIE ELECTRICA ROMANIA S.A.
 60204 # Enterprise Services France SAS
@@ -20101,6 +20114,7 @@
 60686 # IMA PROTECT SAS
 60688 # CSP Partnership
 60689 # Jung von Matt TECH GmbH
+60690 # Opin Kerfi hf
 60691 # JSC "Tander"
 60697 # Association de moyens klesia
 60702 # VTB Bank (Public Joint-Stock Company)
@@ -20351,6 +20365,7 @@
 61825 # GITEL TELECOMUNICACOES
 61835 # Unimed Est. SP - Federeção est. das coop. médicas
 61843 # ADP Brasil LTDA
+61852 # Fundacão para Inovações Tecnológicas - FITec
 61866 # INTELBRAS S.A. INDUSTRIA DE TELECOMUNICACAO ELETRO
 61867 # GIGACOM DO BRASIL LTDA
 61879 # América Latina Educacional Adm. e Serviços LTDA
@@ -20359,6 +20374,7 @@
 61892 # MONISAT SISTEMA DE INFORMAÇÃO E MONITORAMENTO
 61894 # FreeBSD Brasil LTDA
 61899 # CERVEJARIA PETROPOLIS SA
+61907
 61956 # TCC The Computer Company B.V.
 61962 # Sepahan Mapna Equipment Engineering and Manufacturing PJSC
 61963 # REVTON GENERAL TRADING L.L.C
@@ -20475,7 +20491,6 @@
 62308 # Bibus Menos Sp. z o.o.
 62311 # Intersensor SRL
 62313 # Proact IT UK Limited
-62314 # Atmospherica Ltd.
 62315 # NN Lease SRL
 62316 # OOO "Contact-center GRAN"
 62318 # Bimeh Ma PJSC
@@ -20493,6 +20508,7 @@
 62346 # MARKETAXESS POST-TRADE LIMITED
 62350 # INFRAWEB MANAGE SERVICES PROVIDER S.R.L.
 62355 # Bautec Services AB
+62357 # 2M-IT Oy
 62358 # Mosenergosbyt PJSC
 62368 # Kafeel Al Omnnea for the Distribution of Communication equipments LTD
 62369 # Quick Sigorta A.S.
@@ -20634,6 +20650,7 @@
 62709 # MedExpress
 62713 # PubMatic, Inc.
 62714 # Phillips Data, Inc.
+62715 # CrashPlan
 62716 # Telecom Trainings LLC
 62719 # Corserva, Inc.
 62721 # AECHELON TECHNOLOGY, INC.
@@ -20791,7 +20808,6 @@
 62995 # Neopost USA, Inc.
 62996 # Unwin Company
 63000 # Auk LLC
-63005 # Nexusguard, Inc
 63006 # TruHearing, Inc
 63009 # Fibercast Corporation
 63011 # RIMKUS CONSULTING GROUP, INC
@@ -21306,6 +21322,7 @@
 64415 # Ashgoal Limited
 64424 # NETSECURITY AS
 64431 # Better World Security Sarl
+64436
 64440 # Kongsberg Aviation Maintenance Services AS
 64442 # Securitas AG Schweizerische Bewachungsgesellschaft
 64447 # Fiba Holding A.S.
@@ -21446,7 +21463,6 @@
 131382 # S3WORK Technology Co., Ltd.
 131383 # PVI Holdings
 131385 # VTV-VN
-131386 # Long Van System Solution JSC
 131387 # Sun Life Vietnam Insurance Company Limited
 131389 # SeABank
 131390 # Center for E-commerce and Digital Technology Development
@@ -21467,7 +21483,6 @@
 131420
 131425 # Dien May Xanh Investment Joint Stock Company
 131426 # MISA-VN
-131428 # Rainbow E-Commerce Company Limited
 131430 # Bao Viet Commercial Joint Stock Bank
 131431
 131433
@@ -21720,6 +21735,7 @@
 132034 # SARKAR IT
 132037 # Enterprise Managed Services Sdn. Bhd.
 132039 # THALES DIS FRANCE SAS
+132046 # Sunbridge worldwide LTD
 132049 # Endeavour Foundation
 132053 # Qualcomm Inc
 132055 # Ernst & Young Global Services Ltd.
@@ -22770,6 +22786,7 @@
 135397
 135399 # Blackmores Ltd
 135400 # Contact Energy Limited
+135402 # Wired ISP Inc.
 135404 # THE WATCH TOWER BIBLE AND TRACT SOCIETY OF INDIA
 135412 # Singapore Network Information Centre
 135415 # RACQ Operations Pty Ltd
@@ -22803,6 +22820,7 @@
 135498 # Kmart Australia Limited
 135499 # Tiger Resort Leisure & Entertainment, Inc. (TRLEI)
 135500 # R Systems International Limited
+135510 # PT Trimafa Network Indonesia
 135512 # BIZ-LYNX Technology Pty Ltd
 135514 # United Technologies Corporation
 135518 # Evercare Hospital Dhaka
@@ -23266,6 +23284,7 @@
 137027 # NEXION TECHNOLOGIES (M) SDN. BHD.
 137036 # The Bethanie Group Inc
 137044 # VICTORIA AMATEUR TURF CLUB (INCORPORATING) THE MELBOURNE RACING
+137045 # ADANI KATTUPALLI PORT LIMITED
 137049 # Performance Peripherals Australasia
 137051 # CYBERCX NEW ZEALAND LIMITED
 137052 # NZX Limited
@@ -23955,6 +23974,7 @@
 139464 # KMC Mag Solutions
 139466 # LATROBE COMMUNITY HEALTH SERVICE LIMITED
 139467 # Community Bank Bangladesh Limited
+139468 # DC Communications Inc.
 139470 # OCX GROUP INC.
 139472 # Catalina Marketing Japan K.K.
 139478 # Bitwise Solutions Pvt. Ltd.
@@ -24169,6 +24189,7 @@
 140524
 140526 # The Bank of Khyber
 140540 # HINDUJA GLOBAL SOLUTIONS LTD
+140542 # Jh Infotech And Networks Pvt. Ltd.
 140546 # United Enterprises & CO Ltd.
 140550 # MEDLAB PATHOLOGY PTY LTD
 140552 # Co-operative Bank Public Company Limited
@@ -24417,6 +24438,7 @@
 141413 # KAMAR Limited
 141423 # UCB FinTech Company Ltd
 141424 # CARA COM MY SDN BHD
+141430 # CHECKMATE TELE PRIVATE LIMITED
 141435 # Bayer (South East Asia) Pte Ltd
 141437 # Officeworks Ltd
 141438 # Bangladesh SEZ Ltd.
@@ -28865,7 +28887,6 @@
 146831 # SiChuan XunYou Network Technologe Limit, co
 146832 # SiChuan XunYou Network Technologe Limit, co
 146833 # SiChuan XunYou Network Technologe Limit, co
-146834 # SiChuan XunYou Network Technologe Limit, co
 146835 # Nanchang index technology development Co.,LTD
 146836
 146843 # Haining Sihe Intelligent Technology Co., Ltd.
@@ -28901,7 +28922,6 @@
 146964 # SATHYA Technosoft India Private Limited
 146965 # UNITED PETROLEUM PTY LTD as trustee for THE TRUSTEE FOR UNITED PETROLEUM UNIT TRUST
 146968 # COMSQUARE Co.,Ltd.
-146969 # SoftBank Corp.
 146972 # TOYO Engineering Corporation
 146974 # Woven by Toyota, Inc.
 146981 # Nekojarashi Inc.
@@ -29348,6 +29368,7 @@
 150356 # GMO BRAND SECURITY Inc.
 150362 # Mamireimu Net Work's
 150366 # demae-can co. ltd
+150367 # Future Corp.
 150376 # Turtseo
 150378 # THE ADVENTUS CONSULTANTS PTE LTD
 150380 # NUOZEN
@@ -29414,7 +29435,6 @@
 150688 # David Tat Yuen Goh t/aTertius Computing
 150691 # Prime Commercial Bank Ltd
 150700 # Welab Bank Limited
-150706 # Hong Kong Zhengxing Technology Co., Ltd.
 150714 # Danish Foods Limited
 150717 # Deere & Company
 150724 # AKD Securities
@@ -30049,6 +30069,7 @@
 152853 # BABUL IT
 152856 # Genex Infosys Limited
 152858 # Woven by Toyota, Inc.
+152859 # UNIADEX, LTD.
 152860 # GANJINGWORLD K.K.
 152868 # THX Corp.
 152871 # TAIYO NIPPON SANSO CORPORATION
@@ -30614,6 +30635,7 @@
 155209 # PT Golden Akses Solusindo
 155212 # HostGrit
 155213 # IO Global Net Services Limited
+155214 # Quad Core Communication
 196615
 196618 # Claudio Jeker
 196621 # Matthias Cramer
@@ -30643,7 +30665,6 @@
 196743 # OU Interframe
 196744 # Capita Business Services Ltd
 196762 # ALKOM Security, a.s.
-196763 # Key-Systems GmbH
 196765 # iMDEO SAS
 196766 # Aleph Zero Labs
 196772 # Nuklearna Elektrarna Krsko d.o.o.
@@ -30692,6 +30713,7 @@
 196984 # Hermes Airports Ltd
 196987 # Inetum Belgium NV
 196990 # Shawbrook Bank Limited
+196991 # System Operator of the United Power System, JSC
 196992 # IKOS CIF Ltd
 196999 # Nestbank S.A.
 197000 # RIPE NCC Authoritative DNS
@@ -30989,6 +31011,7 @@
 197778 # Lacour Concept SAS
 197782 # Chaostreff Dortmund e.V.
 197783 # Joint Stock Company "Management Company "Bryansk Engineering Works"
+197784 # Gibon Ljungby AB
 197787 # Mehran Heidari
 197788 # MONEXT SAS
 197789 # 3-102-955837 LIMITADA
@@ -31430,6 +31453,7 @@
 198876 # STATE OIL COMPANY OF THE REPUBLIC OF AZERBAIJAN
 198877 # UTair Aviation JSC
 198879 # Alexandra
+198881 # GETRESPONSE Sp.z o.o.
 198884 # RAINBOW TOURS S.A
 198885 # Spotting Brands Technologies S.L
 198888 # Adam Wojewoda trading as RNet
@@ -31775,7 +31799,6 @@
 199694 # PIRIOS S.A
 199697 # LLC "IT PROSTEER"
 199699 # GAMGROUP SRL
-199707 # HONGKONG XING TONG HUI TECHNOLOGY CO., LIMITED
 199708 # IT-Finance SARL
 199709 # Valeant sp. z o.o. sp. j.
 199710 # DAZN MEDIA SERVICES LIMITED
@@ -32126,7 +32149,6 @@
 200591 # Workorder Solutions Sverige AB
 200595 # Gestioniza Infraestructuras S.L.
 200596 # Adyen N.V.
-200599 # eins energie in sachsen GmbH & Co. KG
 200600 # Seznam.cz datova centra, s.r.o.
 200603 # FIXME GmbH
 200605 # Alexander Samoylyk
@@ -32185,6 +32207,7 @@
 200744 # Iraqi Islamic Bank For Investment & Development PJS
 200756 # Huawei Technologies (Netherlands) B.V.
 200757 # Axel Springer SE
+200760 # Dinova Srl
 200762 # Commersant KARTOTEKA LLC
 200765 # Orange Cyberdefense Sweden AB
 200766 # Kerry Lynn brown jr
@@ -32785,6 +32808,7 @@
 202189 # NS Groep N.V.
 202191 # SERVICE ORGANISATIE NASCHOLING JOINT VENTURE EN ADMINISTRATIE NV
 202194 # Horden Engineering Limited
+202195 # ropa GmbH
 202196 # Booking.com BV
 202197 # Volodymyr Chystiakov
 202199 # Sochetra Than
@@ -32821,6 +32845,7 @@
 202286 # MM Service GmbH
 202288 # Matthew Martin
 202291 # ALTERNATIVE CREDIT CENTRE "EXPRESS CREDIT" LLC
+202296 # MicroGroup Europe AB
 202300 # Nextologies Limited
 202307 # Michal Dominiak
 202311 # Noki Eiendom AS
@@ -32862,7 +32887,6 @@
 202404 # LLC Publishing House "Media-DK"
 202405 # Liechtensteinische Landesbank AG
 202410 # FASCINATINGSEARCH - UNIPESSOAL LDA
-202412 # Omegatech LTD
 202413 # Pronkin Timofei
 202418 # Hendrik George Koren
 202419 # Inflexum Services B.V.
@@ -32952,7 +32976,6 @@
 202629 # Inmarsoft LLC
 202633 # Transoil LLC
 202634 # Petar Petrov
-202636 # Invermae Solutions SL
 202639 # ON24, Inc
 202640 # KENTRO POLITISMOU IDRYMA STAVROS NIARCHOS MONOPROSOPI A.E.
 202642 # CJSC Container terminal Saint-Petersburg
@@ -33004,6 +33027,7 @@
 202771 # Codenmore AG
 202773 # BM Technologies Ltd.
 202778 # Medsoft LLC
+202780 # Advania Sverige AB
 202785 # Neoss S.r.l.
 202787 # Withers LLP
 202798 # Andisheh Yavaran Tamadon Emrooz LLC
@@ -33132,7 +33156,7 @@
 203143 # Banque et Caisse d'Epargne de l'Etat Luxembourg
 203150 # E.G. Servizi Industriali Srl
 203153 # AVASAD - Association Vaudoise Aide et de Soins Domicile / Institut de droit public
-203159 # Aramco Overseas Company BV
+203159 # Aramco Europe B.V.
 203160 # Open Text Corporation
 203162 # Charisma Financial Information Processing PJSC
 203164 # Booking.com Transport Limited
@@ -33550,7 +33574,6 @@
 204226 # I-Teco JSC
 204227 # SAP SE
 204228 # Jan Egil Vestbo
-204230 # Gazprom EP International Services B.V.
 204231 # Systematica LLC
 204233 # Lotto24 AG
 204236 # Daniel Ionita
@@ -33698,11 +33721,13 @@
 204591 # AMALYZE AG
 204593 # OVS Spa
 204594 # Galliker Transport AG
+204595 # UUS PROGRAMM
 204596 # PATHE CINEMAS SERVICES SNC
 204597 # Wayfair Stores Ltd
 204600 # Atlantic LLC.
 204604 # Marcel Noah Weixelbaum
 204605 # S.A.C.B.O. s.p.a
+204607 # JN DATA A/S
 204608 # AGGARA LLC
 204610 # I.M.A. Software Future Solutions Ltd
 204611 # Giuseppe Augiero
@@ -33952,6 +33977,7 @@
 205202 # Cloudflight Austria GmbH
 205205 # Badawi information systems Ltd
 205208 # Tjado Maecke
+205209 # BINAT BUSINESS LTD
 205213 # Emirates National Oil Co. Ltd. (ENOC) LLC
 205214 # Hrvoje Cavrak
 205216 # VASKIANI VENTURES LIMITED
@@ -36019,6 +36045,7 @@
 210460 # Fatemeh Nekouei
 210462 # DENIC eG
 210463 # Crytek GmbH
+210465 # SAC-IT A/S
 210466 # CODE AND CONDUCTIVITY AB
 210468 # Eniwa AG
 210470 # Sarmayeh Bank Public Joint Stock
@@ -36169,7 +36196,6 @@
 210866 # Tomasz Ciesla trading as AB-ENGINEERING
 210867 # Middle East Mines and Mineral Industries Development Holding PLC
 210871 # "VPI Development Center" Ltd
-210876 # Invermae Solutions SL
 210877 # Towse'e Saman Information Technology Co. PJS
 210878 # Treadstone Business Development S.R.L.
 210879 # Sparteo SAS
@@ -36484,7 +36510,6 @@
 211690 # Thomas Soo trading as flessio
 211691 # Acronis SAS
 211697 # CJSC Processing Center "CardStandard"
-211698 # PE Kolomiiets Mykola Volodymyrovych
 211701 # BUSINESS SOFTWARE DEVELOPMENT SRL
 211705 # Iranian Electronic Counter Anzali Free Zone(Private Joint Stock Company)
 211708 # Callum Cardy
@@ -36947,7 +36972,6 @@
 212767 # Sigfried Seldeslachts
 212768 # Infosystem Security s.r.l.
 212769 # MeDirect Tech Limited
-212772 # AdGuard Software Limited
 212773 # Conneqtech B.V.
 212774 # Meinl Internet Commerce GmbH
 212776 # ASE JSC
@@ -37328,6 +37352,7 @@
 213829 # SOYUZSNAB JSC
 213831 # Toby Dixon
 213834 # LLC ROCKWELL CAPITAL
+213835 # Solidity Technology Services SA
 213836 # ABN AMRO Bank N.V.
 213839 # FRANK SOLLI
 213845 # Cylix Pte. Ltd.
@@ -37441,7 +37466,6 @@
 214120 # LOGIC INFOTECH ELECTRICAL SPARE PARTS TRADING L.L.C.
 214121 # XPAX GmbH
 214135 # Oguz Emre Solmaz
-214136 # NACION SOLAR SL
 214137 # Invest Bank LPS
 214139 # Private.coffee- Verein zur Forderung von Privatsphare und digitaler Souveranitat
 214145 # Seyed Pouria Mousavizadeh Tehrani
@@ -37467,7 +37491,6 @@
 214203 # Nanning Huifa Technology Co., Ltd.
 214204 # Zenvoo Sagl
 214207 # Xiao Wang
-214208 # Elisteka UAB
 214210 # PE Pigin Alexander Lirovich
 214214 # Threadneedle Asset Management Holdings Ltd
 214218 # PE Mironova Lyudmila Alexandrovna
@@ -37698,6 +37721,7 @@
 214812 # KM TREYDING 2012 OOD
 214818 # William Wilson
 214821 # Wen-Ju, Chiang
+214828
 214829 # Stichting Z-CERT
 214836 # KMM Groep B.V.
 214837 # Getswish AB
@@ -37784,6 +37808,7 @@
 215060 # Prosystem S.A.
 215061 # D-Trust GmbH
 215062 # Ji Xiaoyun
+215063 # Kungalv Energi AB
 215065 # LLC "La Farina"
 215069 # Office of Consensus Maintenance LLC
 215070 # LLC Wildberries
@@ -38334,6 +38359,19 @@
 216462 # GLOBALTRUST SRL
 216469 # Ismail Fayaz trading as OAKLABS
 216471 # Devout BV
+217769 # IGLG Network CZ s.r.o.
+217770 # Newage Live Technologies LLC
+217771 # Pilloni Elisabetta
+217772 # Lukas Hobi
+217773 # Axel BRUA
+217774 # Tytec AB
+217775 # NORTHERN TRANSIT SYSTEMS LTD
+217776 # CEDAR LANE HOSTING LTD
+217777 # Smedia Pro LTD
+217778 # Ukrlink LLC
+217779 # Tohou Company LLC
+217780 # STARRY OCEAN NETWORK TECHNOLOGY CO., LIMITED
+217781 # Dediswitch Datacentre Provider - FZCO
 217783 # SPRINTHOST LLC
 217784 # AXXEL NETWORK LLC
 217785 # HOPSET LTD
@@ -38592,7 +38630,6 @@
 218226 # digicom)) GmbH
 218227 # Ameneh Tondi
 218228 # Andrei Rachita
-218232 # Nexus Partners Limited
 218233 # Ruby Foster
 218234 # SHANLEY CAPITAL LTD
 218235 # Shawn Huebner
@@ -39094,6 +39131,7 @@
 219280 # Astrondo Ltd
 219281 # Dokutech srl
 219282 # EASYGO INFORMATION SERVICES PTY LTD
+219284 # Evgenii Konstantinov
 219287 # VENZ TEKNOLOJI LIMITED SIRKETI
 219290 # SmartGov SRL
 219292 # Otto Krahn Holding GmbH
@@ -39408,6 +39446,7 @@
 264529 # IW Group Solucoes em TI
 264534 # SPOT PROMOÇÕES, EVENTOS E MERCHAND LTDA
 264559 # Inovti Solucoes em Informatica Ltda
+264580 # NETLI TELECOMUNICAÇÕES LTDA - ME
 264583 # DigitalSign Certificação Digital LTDA.
 264594 # Bludata Processamento de Dados Ltda
 264608 # TECNO AZAR S.A.
@@ -39753,6 +39792,7 @@
 270421 # NU PAGAMENTOS SA
 270471 # IDIGITAIS SERVIÇOS DE INTERNET LTDA
 270517 # tryideas ltda
+270526 # ENTRETENIMENTO ARENA SERVIÇOS DE EVENTOS EIRELI-ME
 270530 # Companhia Paranaense de Energia - COPEL
 270566 # ANDREATA & ANDREATA
 270591 # Professional Service Servicos Profissionais em Inf
@@ -40001,6 +40041,7 @@
 273945 # ARELAUQUEN GOLF & COUNTRY CLUB S.A
 273987 # BANCO POPULAR Y DE DESARROLLO COMUNAL
 274010 # BANCO BILBAO VIZCAYA ARGENTARIA COLOMBIA S.A.
+274012 # TIME TOWER S.A.
 274017 # Floriano SAS
 274033 # DEVEL SECURITY, S.A.
 274037 # VICCOM SRL
@@ -40133,13 +40174,14 @@
 275341 # METALNODE LTDA
 275343 # AIST BRAZIL SOFTWARE LIMITADA
 275346 # EDNA DE SOUZA NEVES LTDA
-275347 # VixDatacenter LTDA
 275350 # Armazem Mateus Ltda
 275351 # Douglas Saraiva da Silva
 275353 # Grupo Sat
 275354
 275355
 275356
+275357
+275358
 275556 # Marco Antonio Diaz Diaz
 275557 # Jesus Manuel Aguilar Peralta
 275558 # ITZURISOFT DE LA MIXTECA
@@ -40305,6 +40347,7 @@
 328141 # Ostec limited
 328142 # Eclectics International Ltd
 328144
+328149
 328156 # Korbitec (PTY) LTD
 328161 # PayCorp Group (Pty) Ltd
 328163 # A 2 X (Pty) Ltd
@@ -40715,6 +40758,7 @@
 329863 # Kwote Ventures Limited
 329864 # Linka Technology cc
 329865 # MPS Technologies Limited
+329867 # Jacaranda Networks Limited
 393220 # ARIN Operations
 393222 # InterVoice, Inc.
 393224 # Invalid Network
@@ -40841,6 +40885,7 @@
 393432
 393433 # AdvantageCare Physicians, P.C.
 393435 # Lyle Research
+393436 # San Luis Valley Rural Electric Cooperative, Inc.
 393441 # NIOBRARA RESEARCH AND DEVELOPMENT CORPORATION
 393450 # Cubic Transportation Systems, Inc.
 393453 # Smile Direct Club, LLC
@@ -41415,6 +41460,7 @@
 394450 # McKinsey & Company, Inc.
 394451 # Elliot Health System
 394452 # McKinsey & Company, Inc.
+394453 # Ensono LP
 394454 # Withers Bergman LLP
 394455 # Duracell
 394457 # OMNI-MODE TRADE LLC
@@ -42041,7 +42087,6 @@
 395557
 395558 # Garden State Computing LLC
 395560 # The Culver Studios
-395563 # Southern California Edison
 395564 # James Alignay, Sole Proprietorship
 395568 # Communication Federal Credit Union
 395569 # Konica Minolta Business Solutions (Canada) LTD
@@ -42267,6 +42312,7 @@
 395970 # EAMONN NUGENT CONSULTING LLC
 395971 # Quest Software Inc
 395972 # Schreiber Foods, Inc.
+395973 # Google LLC
 395977 # AALP, INC
 395979 # Digital Insurance
 395981 # Penske System Inc
@@ -43087,7 +43133,6 @@
 397288 # McNaughton-McKay Electric Company
 397290 # Honda Federal Credit Union
 397291 # LogicMonitor, Inc.
-397293 # Victoria Electric Cooperative
 397294 # Columbia Memorial Hospital
 397296 # Computer Talk
 397297 # AVENU HOLDINGS, LLC
@@ -43159,7 +43204,6 @@
 397435 # Computer Talk
 397436 # GUADALUPE REGIONAL MEDICAL CENTER
 397437 # Auria Solutions USA Inc.
-397443 # Lower Colorado River Authority
 397445 # NATIONAL INDEMNITY COMPANY
 397448 # DH Business Services LLC
 397451 # ZeroBounce
@@ -43170,7 +43214,6 @@
 397463 # Washington Island Electric Cooperative, Inc.
 397464 # SAP America Inc.
 397466 # Microsoft Corporation
-397468 # Think On, Inc.
 397469 # SpecterOps
 397471 # Data Business Systems Inc.
 397473 # HighPoint Technology Group, LLC
@@ -43496,6 +43539,8 @@
 398134 # Benevis Corp
 398138 # Ciegate Technologies
 398140 # WB Games Inc.
+398141
+398142
 398144 # Fiserv Solutions, LLC
 398148 # MOATiT, LLC
 398150 # ONESOURCE VIRTUAL Inc.
@@ -43744,6 +43789,7 @@
 398776 # American Postal Workers Union, AFL-CIO Health Plan
 398780 # Bluebonnet Electric Cooperative, Inc.
 398781 # OCULUS NETWORKS INC
+398782
 398784 # Kubota Manufacturing of America Corporation
 398795 # RFPT COMPANY LLC
 398798 # Resource Stack, Inc
@@ -43883,6 +43929,7 @@
 399086 # FlightAware
 399088 # Nevada Power Company
 399090 # Ginkgo Bioworks, Inc.
+399091 # Inter Data Link Inc
 399095 # Uber Technologies, Inc
 399096 # CRH Americas Materials, Inc.
 399098 # Digital Commerce Bank
@@ -44312,7 +44359,9 @@
 400051 # GROUP O INC
 400054 # HEWLETT PACKARD ENTERPRISE COMPANY
 400055 # Avago Technologies U.S. Inc.
+400056
 400057 # Upstate Niagara Cooperatives
+400059
 400060 # Ernst & Young LLP
 400067 # BNP Media, INC
 400068 # LION TECHNOLOGY INC
@@ -44345,6 +44394,7 @@
 400137 # CozyCloud IT
 400138 # Databento, Inc.
 400140 # Transaction Applications Group, Inc.
+400143
 400144 # GreenSky, LLC
 400145 # Gladius Technology Solutions, LLC
 400151 # BB OPCO LLC
@@ -44453,6 +44503,7 @@
 400398 # Money Mart Financial Services Group
 400399 # Primary Digital LLC
 400400 # Clair Global
+400404 # STEUBEN COUNTY RURAL ELECTRIC MEMBERSHIP CORPORATION
 400406 # Kimberly-Clark Corporation
 400407 # TRONOX LLC
 400411 # Sisters of Charity Hospital
@@ -44570,6 +44621,7 @@
 400691 # The Wright Center
 400692 # BASF Corporation
 400693 # KPaul
+400696 # MIBURA, INC.
 400697 # Optimas OE Solutions, LLC
 400703 # Bankers' Bank
 400707 # Melissa Memorial Hospital
@@ -44608,6 +44660,7 @@
 400780 # ZOHO
 400781 # XenTegra Connect
 400783 # Dole Food Company, Inc.
+400784 # Rectitude 369, LLC
 400785 # MALL OF AMERICA
 400787 # NewsWare Inc.
 400788 # FOO.XYZ LLC
@@ -44661,6 +44714,7 @@
 400884 # Microsoft Corporation
 400885 # Optimus Communications
 400886 # Logan Health Medical Center
+400887
 400888 # Spy Fu, Inc.
 400889 # SPARC Group LLC
 400895 # Samsung Electronics America, Inc.
@@ -44702,6 +44756,7 @@
 400984 # Centralreach
 400985 # Three Rivers Casino and Resort
 400986 # Adsystech, Inc.
+400987
 400989 # Ydio LLC
 400991 # Zoot Enterprises, Inc.
 400997 # Gurtam Inc.
@@ -44850,6 +44905,7 @@
 401355 # Pharmascience Inc.
 401356 # Panda Technologies
 401357 # Solid Rock Network LLC
+401359
 401360 # Stearns Financial Services, Inc
 401364 # ARIAN DESIGN, L.L.C.
 401365 # Saia Motor Freight Line, LLC
@@ -44876,6 +44932,7 @@
 401412 # The Northern Trust Company
 401416 # Aurascape, Inc.
 401417 # ATLANTIC CONTAINER LINE (USA) LLC
+401419
 401426 # St. Mary's Medical Center, Inc.
 401427 # Solidigm
 401428 # bdCalling LLC
@@ -44883,6 +44940,7 @@
 401433 # Tower 33 Inc.
 401435 # CrowdStrike, Inc.
 401442 # Spur Intelligence Corporation
+401444
 401447 # Krim Enterprises
 401448 # Mars Services LLC
 401449 # GENS ARIZONA LLC
@@ -45124,7 +45182,6 @@
 402007 # GeekCloud LLC
 402017 # Radiologic Associates of Fredericksburg, LTD.
 402018 # Concentrate AI, Inc.
-402020 # Planisys Corp
 402022 # Ephraim McDowell Health, Inc.
 402027 # Canadian Payments Association
 402030 # Left Shift Logical, LLC
