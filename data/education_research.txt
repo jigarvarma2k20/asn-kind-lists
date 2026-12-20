@@ -41,7 +41,6 @@
 103 # Northwestern University
 104 # University of Colorado at Boulder
 111 # Boston University
-127 # Jet Propulsion Laboratory
 131 # University of California, Santa Barbara
 137 # Consortium GARR
 152 # SRI International
@@ -796,7 +795,6 @@
 3359 # University of Alberta
 3363 # Hong Kong University of Science and Technology
 3382 # University of Indonesia
-3384 # Center for Educational Leadership and Technology
 3388 # University of New Mexico
 3390 # University of Missouri - Kansas City
 3410 # Cornell College
@@ -941,7 +939,6 @@
 4665 # Yonsei University
 4667 # GNS Science New Zealand
 4690 # WIDE Project
-4697 # Nippon Telegraph and Telephone Corporation
 4717 # WIDE Project
 4718 # Cyber Kansai Project
 4729 # Japan Atomic Energy Agency
@@ -1144,6 +1141,7 @@
 8267 # Academic Computer Centre CYFRONET AGH
 8278 # Technical University of Crete
 8286 # Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Akademickie Centrum Informatyki
+8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8323 # Academic Computer Centre CYFRONET AGH
 8324 # South Ural State University
 8326 # Politechnika Bydgoska im. Jana i Jedrzeja Sniadeckich
@@ -1452,6 +1450,7 @@
 11677 # Instituto Tecnológico y de Estudios Superiores de Monterrey
 11694 # Universidad Simon Bolivar
 11714 # Network Nebraska
+11718 # Livingston ESA
 11736 # University of South Dakota
 11745 # University System of New Hampshire
 11773 # The University Of Texas M.D. Anderson Cancer Center
@@ -1753,7 +1752,6 @@
 16938 # Excelsior College
 16958 # Bucks County Intermediate Unit #22
 16969 # North East Florida Educational Consortium (Putnam County School District)
-16970 # MIDnet
 16989 # The University of Tennessee Health Science Center
 17001 # University of Manitoba
 17008 # Transit Yard Systems Management Funding LLC
@@ -2386,6 +2384,7 @@
 26174 # Saginaw Valley State University
 26206 # University of Regina
 26226 # Loyola High School of Los Angeles
+26247 # Hamilton-Clermont Cooperative Assn.
 26255 # Oakton Community College
 26283 # SchoolsFirst Federal Credit Union
 26287 # National Bureau of Economic Research, Inc.
@@ -2486,11 +2485,13 @@
 27605 # Community College of Rhode Island
 27609 # USC-University Hospital
 27616 # The New School
+27628 # Innovation Saskatchewan
 27654 # Universidad Francisco Marroquin
 27666 # INSTITUTO TECNOLOGICO DE TELEFONOS DE MEXICO
 27667 # Universidad Autonoma de la Laguna
 27670 # Universidad de San Buenaventura - Cali
 27676 # ALMA - Atacama Large Millimeter Array
+27678 # NIC Chile
 27686 # Universidad Centro Occidental Lisandro Alvarado
 27689 # Laboratorio Nacional de Informática Avanzada AC
 27733 # Centro Nacional de Computacion
@@ -2530,7 +2531,6 @@
 28193 # UNIVERSIDADE ESTADUAL DE LONDRINA
 28222 # INSTITUTO NACIONAL DE PESQUISAS ESPACIAIS
 28382 # Universidad Iberoamericana, A.C.
-28383 # Instituto Jalisciense de Tecnologias de la Informacion A.C.
 28390 # Universidad Autonoma de Nayarit
 28391 # Universidad Juarez Autonoma de Tabasco
 28417 # Universidad Autónoma de Chiapas
@@ -2628,11 +2628,13 @@
 30256 # Acadia University
 30279 # TOLLESON UNION HIGH SCHOOL DISTRICT #214
 30290 # Western Ohio Computer Organization
+30298 # META Solutions
 30314 # Kansas Research and Education Network
 30335 # Walla Walla University
 30350 # Region VII Education Service Center
 30368 # AMERICAN ACADEMY OF FAMILY PHYSICIANS
 30376 # College of St. Scholastica
+30405 # Capital Area Intermediate Unit
 30408 # Arkansas State University
 30451 # Lanier Technical College
 30454 # Copiah-Lincoln Community College
@@ -2656,6 +2658,7 @@
 30679 # California State Polytechnic University - Pomona
 30681 # John Carroll university
 30703 # State University of New York, Health Science Center at Syracuse
+30712 # META Solutions
 30713 # York Region District School Board
 30778 # Kielce University of Technology
 30812
@@ -2800,6 +2803,7 @@
 33207 # Cornell University
 33235 # San Juan Unified School District
 33246 # Bethany Lutheran College
+33254 # Ohio Mid Eastern Regional Education Service Agency
 33255 # Hampden-Sydney College
 33272 # Interlochen Center for the Arts
 33275 # Thomas Jefferson University Hospitals, Inc.
@@ -3000,7 +3004,6 @@
 38104 # Hyejeon University
 38105 # SOON CHUN HYANG UNIVERSITY
 38110 # Chungwoon University
-38113 # KUMC
 38131 # Mokpo National Maritime University
 38142 # Universitas Airlangga
 38153 # Universitas Pelita Harapan
@@ -3012,22 +3015,18 @@
 38270 # AS number for CNGI core network which is composed of
 38272 # China Education and Research Network (CERNET)
 38280 # Monash University Sunway Campus Malaysia
+38296 # National Science and Technology Development Agency
 38299 # REANNZ Corporate
 38300 # REANNZ Research and Development
 38305 # The University of Otago
 38307 # ISNet - Independent Schools Network
 38319 # Lincoln University, Canterbury, New Zealand
 38331 # Institut Teknologi Sepuluh Nopember
-38390 # Goyang Office of Education
-38394 # Gyeonggido Seongnam Office of Education
 38399 # Gyeonggi-do Yeoju Office of Education
-38400 # Gyeonggi-do Pyongtaek Office Education
-38402 # Gyeonggi Provincial Suwon Office of Education
 38405 # Gwang Myeong Office of Education
 38406 # Kyeonggi-Do Hwaseong Office of Education
 38407 # Gyeonggi-Do Ansan Office of Education
 38409 # Dongducheonyangju office of Education
-38411 # Yongin office of education
 38412 # Gyeonggi-Do Icheon office of Education
 38414 # Gyeonggi  siheung office of education
 38416 # Gyeonggi Yeoncheon Office of Education
@@ -3042,6 +3041,7 @@
 38597 # NSW Education Standards Authority
 38601 # Resaerch and Education Network
 38620 # National Knowledge Network
+38626 # NEW ZEALAND INSTITUTE FOR PUBLIC HEALTH AND FORENSIC SCIENCE LIMITED
 38635 # Keio University
 38641 # Osaka Sangyo University
 38649 # The University of Electro-Communications
@@ -3080,6 +3080,7 @@
 39857 # Aalto University Student Union
 39873 # Rzeszow University of Technology
 39909 # Institute of Soil Science and Plant Cultivation - State Research Institute
+39941 # Pacific Wave
 39942 # Lincoln Intermediate Unit 12
 39943 # St. Francis College
 39954 # Gateway Technical College
@@ -3163,6 +3164,7 @@
 41346 # AL-Quds University
 41347 # Islamic University of Gaza
 41352 # D. A. Tsenov Svishtov Academy of Economics
+41419 # KazRENA
 41485 # V.Shimanovsky Ukrainian Research and Design Institute of Steel Construction Ltd
 41566 # Federal State Budget Educational Institution of Higher Professional Education "Tomsk State University of Control Systems and Radio Electronics"
 41599 # Private higher education institution autonomous nonprofit organisation 'Regional Finance and Economic Institute'
@@ -3366,6 +3368,7 @@
 47212 # Republic of Macedonia State University GOCE DELCEV Stip
 47300 # Institut National Recherche Securite
 47306 # The International Scientifical and Educational Centre of Informational Technologies and Systems of National Academy of Sciences of Ukraine and Ministry Education of Ukraine
+47321 # Autonomous Non-Profit Organization "Institute of Engineering Physics"
 47404 # Akademia Leona Kozminskiego
 47497 # Hetman Petro Sahaidachnyi National Army Academy
 47558 # Kajeh Nasir Toosi University of Technology
@@ -3378,7 +3381,6 @@
 47799 # National I.I. Mechnikov University of Odessa
 47862 # Khalifa University
 47981 # Iran University of Medical Sciences
-48008 # Harmony Information Technologies and Education Development Fund
 48121 # Computer research center of Islamic seminary of Isfahan
 48136 # ZORG Robert Wozny
 48155 # University of Ruse "Angel Kanchev"
@@ -3536,7 +3538,6 @@
 53795 # Commission scolaire Des Samares
 53809 # Texas Tech University Health Sciences Center at El Paso
 53816 # Brentwood Academy
-53820 # Coop de solidarite du Suroit-CSUR
 53833 # Ionia County ISD
 53843 # SOUTHEASTERN UNIVERSITY, INC.
 53862 # McDaniel College
@@ -3553,6 +3554,7 @@
 54070 # Ontario College of Art & Design University
 54072 # Central Community College
 54079 # Bennington College
+54084 # REGION 14 EDUCATION SERVICE CENTER
 54147 # UMA Education, Inc.
 54162 # Aurora University
 54177 # St. John Fisher College
@@ -3716,7 +3718,6 @@
 56333 # FEDERAL STATE AUTONOMOUS EDUCATIONAL INSTITUTION OF HIGHER EDUCATION "NATIONAL RESEARCH NUCLEAR UNIVERSITY" MEPHI "
 56339 # Ionis Group - Ionis Schools of Technology and Management SAS
 56357 # Technical University of Munich
-56366 # VEGA - Parco Scientifico Tecnologico di Venezia S.c.a.r.l.
 56374 # Federal State Budgetary Educational Institution of Higher Education "M.I.Platov South-Russian State Polytechnic University (NPI)"
 56479 # Higher Colleges of Technology
 56507 # Faculty of Computer Science and Engineering - Ss. Cyril and Methodius University in Skopje
@@ -3929,7 +3930,6 @@
 63582 # Chinese Academy of Telecommunication Research
 63583 # Chinese Academy of Telecommunication Research
 63746 # Institute of Information Technology (IOIT)
-63771 # Border Gateway Protocol Network Analysis Project
 63777 # National Institutes of Natural Sciences National Astronomical Observatory of JAPAN
 63783 # Chiba University of Commerce
 63785 # Fukuoka University
@@ -6424,7 +6424,7 @@
 216398 # Hasso Plattner Institut fuer Digital Engineering gGmbH
 216414 # UPMC GLOBAL OPERATIONS CENTER LIMITED
 216467 # Universitaet Bern
-217801 # Supachok Phonchaiyasit
+217768 # Roland Moriz
 217827 # Jining Huang
 217898 # EDEN Network, Nonprofit Corporation
 217956 # Federal State Budgetary Institution of Culture "Polytechnic Museum"
@@ -7322,7 +7322,6 @@
 401924 # Spokane Public School District No. 81
 401965 # Southern Arkansas University
 401974 # Val Verde Unified School District
-401975 # Reaching Across Illinois Library System
 401989 # Gaylord Consulting
 401994 # Bayonne Board of Education
 401997 # Arkansas Northeastern College
