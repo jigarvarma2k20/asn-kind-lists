@@ -288,6 +288,7 @@
 7393 # CYBERCON, INC.
 7441 # Omega Datacenters, LLC
 7454 # ClicNet Telecom
+7469 # DODO K.K.
 7483 # Skycloud Computing co., Ltd.
 7488 # CNServer LLC
 7489 # HostUS
@@ -552,6 +553,7 @@
 10990 # Tulix Systems, Inc.
 10991 # CAPGEMINI AMERICA, INC.
 11022 # Alabanza, LLC
+11034 # IntelePeer Cloud Communications, LLC
 11041 # Atlantic.net, Inc.
 11049 # Oracle Corporation
 11051 # Evocative, Inc.
@@ -650,8 +652,11 @@
 11989 # HostPapa
 11990 # Unlimited Net, LLC
 12008 # Vercara, LLC
+12023 # IntelePeer Cloud Communications, LLC
 12025 # Iron Mountain Data Center
 12029 # TenSpire Network
+12040 # IntelePeer Cloud Communications, LLC
+12045 # IntelePeer Cloud Communications, LLC
 12060 # NAP OF CENTRAL FLORIDA, INC
 12069 # Rev.Net Technologies
 12070 # ANYCAST LLC
@@ -1160,7 +1165,6 @@
 17561 # LARUS Limited
 17589 # GABIA Inc.
 17619 # Powernetix
-17644 # ZORN TECHNOLOGIES
 17649 # DMZGlobal Ltd
 17650 # Orange Business Services - OCB Public Cloud Network (HONEY)
 17651 # AboveNet Communications Taiwan
@@ -2450,6 +2454,7 @@
 31981 # BlueTower Hosting LLC
 31984 # Akamai Technologies, Inc.
 31988 # Inuvo Inc.
+31994 # IntelePeer Cloud Communications, LLC
 32002 # RackGenius
 32007 # Equinix, Inc.
 32010 # Top Speed Internet Service
@@ -2488,6 +2493,7 @@
 32340 # ZenWalk
 32346 # SAKURA LTD.
 32374 # Nuclearfallout Enterprises, Inc.
+32385 # IntelePeer Cloud Communications, LLC
 32390 # Saratoga Technology Accelerator, LLC
 32392 # Newfold Digital, Inc.
 32408 # AECERO, INC.
@@ -2568,6 +2574,7 @@
 33127 # Integrated Systems Corp
 33139 # Canaca-com Inc.
 33141 # NOC SERVICES CORP.
+33143 # IntelePeer Cloud Communications, LLC
 33150 # ANAHEIM PALMS TELECOM CENTER, LLC
 33157 # Equinix, Inc.
 33182 # HostDime.com, Inc.
@@ -7077,7 +7084,6 @@
 138156 # CSNE Co., Ltd.
 138169 # China Telecom
 138188 # WAWAHOST TECHNOLOGY
-138190 # GLOBAL-ICT HONGKONG CO.LIMITED
 138195 # MOACK.Co.LTD
 138196 # OneAsia Network Limited
 138223 # Websupporters Technologies Private Limited
@@ -7402,7 +7408,6 @@
 141193 # EDGOO NETWORKS, UNIPESSOAL LDA
 141230 # Macquarie Technology Operations Pty Limited
 141235 # PrimeXM Networks (Singapore) PTE. LTD
-141280 # KHUSHI CABLE AND TELEINFRA PRIVATE LIMITED
 141294 # M21 Data Center
 141300 # Vrd Webservices Pvt Ltd
 141302 # Zybosys Networks India Private Limited
@@ -10954,7 +10959,6 @@
 211561 # ULTRA PACKET LLC
 211567 # Bitwise Yazilim Internet Ve Ticaret Limited Sirketi
 211571 # XT NETWORK SAS
-211575 # RuiNetwork
 211582 # ecomDATA GmbH
 211588 # Innovation Harbor B.V.
 211591 # Free Range Cloud Ltd.
@@ -13680,6 +13684,7 @@
 400041 # 247RACK.com
 400043 # IBRIDGE CLOUD TECHNOLOGIES, INC
 400058 # Right Networks, LLC
+400059 # Tamelio Hosting LLC
 400061 # Hyonix
 400064 # Questa Volta
 400072 # THUNDERBOX INC
