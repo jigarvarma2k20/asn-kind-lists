@@ -965,6 +965,7 @@
 5101 # The School District of Lee County
 5379 # Univerzitet "Sv. Kiril i Metodij"
 5386 # Federal State Budgetary Institution of Science "Space Research Institute of the Russian Academy of Sciences".
+5387 # "Computational technologies - consulting" LLC
 5397 # CINECA CONSORZIO INTERUNIVERSITARIO
 5408 # National Infrastructures for Research and Technology S.A.
 5421 # Sofia University "St. Kliment Ohridski"
@@ -1083,6 +1084,7 @@
 7377 # University of California, San Diego
 7386 # Illinois State University
 7396 # University of Oregon
+7408 # COMIMSA
 7419 # Monmouth University
 7472 # NUS Information Technology
 7475 # The University of Queensland
@@ -1111,7 +1113,6 @@
 7650 # The Education University of Hong Kong
 7651 # Lingnan University
 7660 # Asia Pacific Advanced Network - Japan
-7667 # KDDI Research, Inc.
 7774 # University of Alaska
 7860 # University of Prince Edward Island
 7885 # Yukon University
@@ -2303,6 +2304,7 @@
 24475 # ThaiREN.Thailand Research and Education Network Thailand
 24489 # Trans-Eurasia Information Network (TEIN2) - North
 24490 # Trans-Eurasia Information Network (TEIN2) - SG
+24510 # Optus Customer Network
 24514 # MINISTRY OF HIGHER EDUCATION MALAYSIA
 24526 # Bina Nusantara University
 24575 # FIT Center, Tsinghua University
@@ -2546,6 +2548,7 @@
 28519 # Universidad Autonoma de Guadalajara, A.C.
 28526 # Universidad Autonoma del Estado de Mexico
 28559 # Universidad Autonoma de Coahuila
+28563 # Instituto Nacional de Salud Pública
 28569 # Corporacion Universitaria para el Desarrollo de Internet, A.C.
 28571 # UNIVERSIDADE DE SAO PAULO
 28579 # Fundacao InoversaSul
@@ -3023,15 +3026,9 @@
 38307 # ISNet - Independent Schools Network
 38319 # Lincoln University, Canterbury, New Zealand
 38331 # Institut Teknologi Sepuluh Nopember
-38399 # Gyeonggi-do Yeoju Office of Education
-38405 # Gwang Myeong Office of Education
-38406 # Kyeonggi-Do Hwaseong Office of Education
-38407 # Gyeonggi-Do Ansan Office of Education
-38409 # Dongducheonyangju office of Education
-38412 # Gyeonggi-Do Icheon office of Education
-38414 # Gyeonggi  siheung office of education
 38416 # Gyeonggi Yeoncheon Office of Education
 38422 # Seowon University
+38426 # KOREA RURAL ECONOMIC INSTITUTE
 38473 # New Zealand Institute for Bioeconomy Science Limited
 38479 # Landcare Research
 38492 # REANNZ Customer - Endace
@@ -3091,6 +3088,7 @@
 40007 # St. Francis Xavier University
 40038 # Moraine Valley Community College
 40043 # Brown University Health
+40047 # Intermediate Unit 1
 40049 # Education Service Center, Region 2
 40070 # San Benito Consolidated Independent School District
 40072 # Technical College System of Georgia
@@ -3145,7 +3143,6 @@
 40674 # Rose Tree Media School District
 40684 # St. Clair County Community College
 40710 # College of Lake County
-40716 # DOT.Comm
 40722 # California Institute of the Arts
 40723 # The University of Virginia's College at Wise
 40732 # Toledo Public Schools
@@ -3187,7 +3184,6 @@
 43384 # State University of Intelligent Technologies and Telecommunications
 43470 # Slashme BV
 43475 # Science Technology Facilities Council
-43619 # Association pour l'union des reseaux des residences etudiantes (AURORE)
 43665 # Hogskolan i Jonkoping
 43703 # Scoala Nationala de Studii Politice si Administrative
 43844 # Uppsala Student Network
@@ -3572,7 +3568,6 @@
 54304 # Weld County School District Six
 54307 # Alberta University of the Arts
 54311 # DELGADO COMMUNITY COLLEGE
-54316 # AP GP Operations, LLC
 54341 # University of Louisville Physicians, Inc.
 54360 # USJ
 54364 # Rosen Research LLC
@@ -3750,7 +3745,6 @@
 58137 # RASH - Rrjeti Akademik Shqiptar
 58255 # Institute for Nuclear Research of the Russian Academy of Sciences
 58279 # Federal State Budgetary Institution "All Russia Research Geological Petroleum Institute" (FGBU VNIGNI)
-58302 # Studentersamfundet i Trondhjem
 58375 # Universitas Udayana
 58400 # Universitas Negeri Semarang
 58422 # UTS COLLEGE LTD
@@ -3812,7 +3806,6 @@
 60187 # London Grid for Learning Trust
 60258 # ENGINET LLC
 60307 # Fachbereich Finanzen der Hochschule des Bundes fur offentliche Verwaltung
-60326 # 0xDEADBEEF LTD
 60333 # The University of Manchester
 60334 # V.N.Karazin Kharkiv National University
 60382 # Cranleigh School
@@ -3848,7 +3841,6 @@
 61749 # FUNDACAO DE ENSINO E PESQ SUL DE MINAS
 61814 # Empresa Brasileira de Ens.Peq.Extensão S/A-EMBRAE
 61841 # FUNDAÇÃO EDUCACIONAL SEVERINO SOMBRA
-62048 # Avini cultural and Art Institute
 62078 # Tobias Fiebig
 62133 # RANHiGS
 62138 # Aarhus Universitet
@@ -3991,7 +3983,6 @@
 131734 # Universitas Islam Negeri Syarif Hidayatullah Jakarta
 131754 # Universitas Mulawarman
 131763 # Universitas Tadulako
-131778 # PT Dian Nuswantoro Teknologi
 131781 # Universitas Islam Negeri Maulana Malik Ibrahin (UIN Maliki)
 131795 # KOREA INSTITUTE OF ENERGY RESEARCH
 131822 # Korea National University of Transportation
@@ -6245,6 +6236,7 @@
 206887 # Istanbul Medeniyet Universitesi
 207129 # Universitatea de Stiinte Agronomice si Medicina Veterinara Bucuresti
 207186 # Kauno Technologijos Universitetas
+207263 # TUBITAK-BILGEM
 207300 # Stephane Blondeau
 207373 # Federal State Budgetary Educational Institution of Higher Education "Altai State Pedagogical University"
 207390 # Koulutuskuntayhtyma OSAO
@@ -6334,7 +6326,6 @@
 212023 # University of Plovdiv "Paisiy Hilendarski"
 212034 # Zezhu Yu
 212058 # Istanbul Bilgi University
-212123 # Jori Vanneste
 212167 # Pamukkale University
 212226 # Jana Steuber
 212227 # Ahvaz Jundishapur University of Medical Sciences
@@ -6372,7 +6363,6 @@
 213376 # HERVE ROUSSEAU
 213447 # ASTER GLOBAL CO. LTD
 213472 # Dr. Josef Koehr
-213510 # Eric Johnson
 213523 # National Research Center "Kurchatov Institute"
 213605 # Haoran Liu
 213625 # Xuluo Chen
@@ -6810,6 +6800,7 @@
 393564 # Washington State University
 393581 # Wayne County Regional Educational Service Agency
 393592 # Bonneville Joint School District no. 93
+393607 # Innovation Saskatchewan
 393609 # Massachusetts College of Pharmacy and Health Sciences
 393610 # Nicholls State University
 393650 # CCBC
