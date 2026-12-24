@@ -1439,6 +1439,7 @@
 11516 # Eastern Suffolk BOCES
 11534 # The School District of Philadelphia
 11537 # Internet2
+11540 # Research Triangle Institute
 11546 # The Board of Regents of the University of Nebraska
 11548 # Heritage University
 11558 # TUSCARORA INTERMEDIATE UNIT
@@ -3608,7 +3609,7 @@
 54925 # Fairbanks North Star Borough School District
 54933 # Austin Independent School District
 54941 # St Mary's University
-54965 # Polytechnic Institute of NYU
+54965 # New York University
 54973 # Sacred Heart University
 54997 # Purdue University
 55024 # Walters State Community College
@@ -4492,7 +4493,6 @@
 146999 # Ara Institute of Canterbury
 147013 # Our Lady of Mercy College Parramatta
 147016 # WEBSCHOOL.AU PTY LTD
-147035 # Ching Kuo
 147052 # BALLARAT &amp;amp; CLARENDON COLLEGE
 147071 # BOCHENG ZOU's Autonomous System Number
 147092 # Institut Agama Islam Negeri Kendari (IAIN KENDARI)
@@ -5945,7 +5945,6 @@
 151304 # Songshan Laboratory
 151305 # Songshan Laboratory
 151306 # Songshan Laboratory
-151350 # NIPPON COMMUNICATIONS INC.
 151463 # Mount Lilydale Mercy College
 151518 # SMK Negeri 22 Jakarta
 151532 # Institut Agama Islam Negeri Bone
@@ -7364,4 +7363,4 @@
 403300 # William Woods University
 403306 # La Jolla Institute for Immunology
 403322 # Camden County College
-403358 # REDBARON
+403358 # redbaron enterprises

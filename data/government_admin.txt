@@ -3918,6 +3918,7 @@
 56486 # Qom Municipality
 56506 # Main Department of Internal Affairs of the Samara region
 56519 # Ministerul Apararii Nationale
+56532 # Deutsche Gesetzliche Unfallversicherung e.V. (DGUV)
 56547 # Tehran Municipality ICT Organization
 56549 # AO "State Technical Service"
 56551 # Ayuntamiento Rivas Vaciamadrid
@@ -4524,7 +4525,6 @@
 136901 # Bangladesh Telecommunication Regulatory Commission (BTRC)
 136947 # DEPARTMENT OF FISHERIES Kaset-Klang,Ministry of Agriculture and Cooperatives
 136971 # Wyndham City Council
-136989 # Hong Kong Cyberport Management Company
 137024 # Australian Crime Commission
 137025 # Port of Brisbane Pty Ltd
 137058 # Aeronautical Radio of Thailand Ltd.
@@ -4579,7 +4579,6 @@
 137886 # Warrnambool City Council
 137896 # Hunter Water Corporation
 137911 # Prime Minister Office
-137924 # Gladstone Ports Corporation Limited
 137965 # Public Record Office Victoria
 138019 # Punjab Safe City Authority
 138050 # Dinas Komunikasi Provins Jawa Barat
@@ -4607,7 +4606,6 @@
 138424 # Federal Board of Revenue
 138427 # Thailand Institute of Nuclear Technology (Public Organization)
 138430 # AUSTRALIAN FINANCIAL SECURITY AUTHORITY
-138455 # Grampians Health
 138469 # Victorian Gambling and Casino Control Commission
 138488 # Moonee Valley City Council
 138580 # Ministry of Economy and Finance
@@ -4658,7 +4656,6 @@
 139402 # Pemerintah Kabupaten Pesisir Selatan
 139403 # PEMERINTAH KOTA PEMATANGSIANTAR
 139414 # Pemerintah Kabupaten Kudus
-139419 # PT GURITA CYBER NUSANTARA
 139422 # Dinas Komunikasi dan Informatika Kota Balikpapan
 139432 # Diskominfo Kab. Bogor
 139441 # Pemerintah Kabupaten Belitung Timur
@@ -4787,10 +4784,10 @@
 141295 # Madhya Pradesh Agency For Promotion   Of Information Technology
 141306 # Centre For Development Of Imaging Technology
 141316 # National Informatics Centre Services Incorporated
+141368 # ICT
 141400 # COMCARE
 141468 # Department of the Prime Minister and Cabinet
 141470 # ITC Services
-141476 # Gujarat Ujra Vikas Nigam Limited
 141499 # National Informatics Centre Services Incorporated
 141500 # National Informatics Centre Services Incorporated
 141501 # National Informatics Centre Services Incorporated
@@ -4811,7 +4808,6 @@
 141643 # Dinas Komunikasi dan Informatika Kabupaten Kendal
 141644 # Dinas Komunikasi dan Informatika Kabupaten Blora
 141646 # Dinas Komunikasi dan Informatika Kabupaten Karanganyar
-141650 # PT. JASA RAHARJA (PERSERO)
 141655 # Pemerintah Kabupaten Ogan Ilir
 141656 # Pemerintah Daerah Kabupaten Karo
 141657 # Dinas Komunikasi Informatika dan Statistika Kabupaten Brebes
@@ -5109,7 +5105,6 @@
 149381 # Dinas Komunikasi dan Informatika Kabupaten Tulungagung
 149384 # Dinas Komunikasi dan Informatika Kabupaten Tabalong
 149388 # Pemerintah Kota Gorontalo
-149395 # RSUD Tidar Magelang
 149402 # Diskominfo Pemerintah Kabupaten Probolinggo
 149406 # Lembaga Layanan Pendidikan Tinggi Wilayah VI
 149429 # Reserve Bank of Fiji
@@ -5183,7 +5178,6 @@
 151114 # Karimnagar Smart City Corporation Limited
 151273 # Emergency Communications Center of MIIT
 151334 # Land Transport Authority
-151355 # Software operation, Foreign trade
 151356 # Balai Besar Pengujian Perangkat Telekomunikasi dan Digital
 151414 # Commonwealth Superannuation Corporation
 151496 # Department of Customer Service
@@ -5198,6 +5192,7 @@
 151730 # Joint Director, Survey and Land Records
 151733 # DIRECTORATE OF EDCS
 151789 # Philippine National Computer Emergency Response Team
+151818 # State Bank of Pakistan
 151860 # Department of Information and Communications of Hai Duong province
 151867 # Department of Science and Technology of Dong Nai province
 151870 # Department of Radio Frequency - Ministry of Information and Communications
@@ -5205,6 +5200,7 @@
 151894 # Department of Science and Technology of Hai Phong City
 151903 # epartment of Science and Technology of Quang Tri province
 151913 # Department of Science and Technology of Tuyen Quang Province
+151922 # Vietnam National Credit Information
 151971 # Department of Communications and the Arts
 151973 # WA Police Force
 152035 # PUSDATIN KKP
@@ -5220,6 +5216,7 @@
 152212 # Korea Institute of Science and Technology Evaluation and Planning
 152217 # Korea Gas Safety Corporation
 152234 # GYEONGGI TRANSPORT CORPORATION
+152282 # National Fire Hospital
 152283 # Korea Elevator Safety Agency
 152302 # Public Transport Authority of Western Australia
 152308 # Bumthang Dzongkhag Administration
