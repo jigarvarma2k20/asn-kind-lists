@@ -41,7 +41,6 @@
 103 # Northwestern University
 104 # University of Colorado at Boulder
 111 # Boston University
-127 # Jet Propulsion Laboratory
 131 # University of California, Santa Barbara
 137 # Consortium GARR
 152 # SRI International
@@ -153,7 +152,6 @@
 786 # Jisc Services Limited
 789 # RENATER
 802 # York University
-819 # LARG*net London and Region Global Computer Network
 823 # University of Western Ontario
 838 # Canadian Research Network
 839 # Canadian Research Network
@@ -784,6 +782,7 @@
 3268 # University of Cyprus
 3275 # CINECA CONSORZIO INTERUNIVERSITARIO
 3314 # HUN-REN Wigner Research Centre for Physics
+3316 # Join-stock company "Internet Exchange"MSK-IX"
 3317 # Universiteit van Amsterdam
 3319 # User Association of Ukrainian Research and Academic Network URAN
 3323 # National Technical University of Athens
@@ -1144,7 +1143,6 @@
 8267 # Academic Computer Centre CYFRONET AGH
 8278 # Technical University of Crete
 8286 # Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Akademickie Centrum Informatyki
-8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8323 # Academic Computer Centre CYFRONET AGH
 8324 # South Ural State University
 8326 # Politechnika Bydgoska im. Jana i Jedrzeja Sniadeckich
@@ -1327,6 +1325,7 @@
 10156 # Seoul National University of Education
 10159 # Korea Aerospace University
 10180 # Duksung Womens University
+10187 # Korea Information Society Developement Institute
 10188 # Songdo Chadwick international School
 10190 # Joongbu University
 10197 # Chonnam National University
@@ -2071,7 +2070,6 @@
 21810 # Tempe School District #3
 21815 # Weatherford College
 21846 # Region One Education Service Center
-21873 # Northeast Service Cooperative (ASN-NEWMN)
 21895 # New York Law School
 21924 # Kern High School District
 21939 # Phillips Community College of the University of Arkansas
@@ -2494,7 +2492,6 @@
 27667 # Universidad Autonoma de la Laguna
 27670 # Universidad de San Buenaventura - Cali
 27676 # ALMA - Atacama Large Millimeter Array
-27678 # NIC Chile
 27686 # Universidad Centro Occidental Lisandro Alvarado
 27689 # Laboratorio Nacional de Informática Avanzada AC
 27733 # Centro Nacional de Computacion
@@ -3768,6 +3765,7 @@
 59096 # Meiji Gakuin University
 59100 # Kochi Gakuen College
 59104 # Soka University
+59105 # Home NOC Operators Group
 59111 # Akita International University
 59128 # Kyoto University Microcomputer Club
 59131 # Universitas Katolik Soegijapranata
@@ -6057,7 +6055,6 @@
 197553 # Federal State Budgetary Institution "State Research Institute of Aviation Systems"
 197652 # Universitaet Bremen
 197768 # FEDERAL STATE BUDGETARY EDUCATIONAL INSTITUTION OF HIGHER EDUCATION "NOVOSIBIRSK STATE ARCHITECTURAL AND CONSTRUCTION UNIVERSITY (SIBSTRIN)"
-197841 # Michael Newcomb, Sole Proprietorship
 197847 # Classic Private University
 197861 # Frej Mau Rye
 197982 # Polsko-Japonska Wyzsza Szkola Technik Komputerowych
@@ -6077,6 +6074,7 @@
 198500 # Masarykova univerzita - Ustav vypocetni techniky
 198559 # BELNET
 198562 # University of Mostar
+198590 # Ben Klinke
 198686 # Technische Universitaet Wien
 198723 # University of Reading
 198853 # Fundacion ikerbasque
@@ -6105,7 +6103,6 @@
 199677 # CRIANN Association declaree
 199729 # Ministry of Education
 199776 # Noah Steiniger trading as Noahprojects
-199793 # Bank Eskhata OJSC
 199895 # Arab American University
 199906 # Non-State Educational Institution "Moscow Center for Continuous Mathematical Education"
 199936 # Uniwersytet Przyrodniczy w Lublinie
@@ -6135,7 +6132,6 @@
 201756 # American University of Middle East
 201773 # University of Warwick
 201778 # FSBE Institution of HE "I.S. TURGENEV Orlovsky STATE UNIVERSITY"
-201842 # RCSI
 201865 # Yukhnovskii Institute for Condensed Matter Physics of the National Academy of Sciences of Ukraine
 201885 # Haskolinn i Reykjavik ehf.
 201920 # Research center "QUASAR" Limited company
@@ -6224,7 +6220,6 @@
 207129 # Universitatea de Stiinte Agronomice si Medicina Veterinara Bucuresti
 207186 # Kauno Technologijos Universitetas
 207263 # TUBITAK-BILGEM
-207300 # Stephane Blondeau
 207373 # Federal State Budgetary Educational Institution of Higher Education "Altai State Pedagogical University"
 207390 # Koulutuskuntayhtyma OSAO
 207427 # IBILLY MEDIA GROUP LTD
@@ -6309,7 +6304,6 @@
 211779 # Cyprus Research and Academic Network (CYNET)
 211817 # Wirtschafts- und Sozialwissenschaftliches Rechenzentrum
 211850 # Groupe ESIEA Association declaree
-211941 # UnternehmerTUM GmbH
 212023 # University of Plovdiv "Paisiy Hilendarski"
 212034 # Zezhu Yu
 212058 # Istanbul Bilgi University
@@ -6323,8 +6317,6 @@
 212387 # Alstra Solutions Ltd.
 212388 # Auraz Corporation Co.,Ltd.
 212397 # User Association of Ukrainian Research and Academic Network URAN
-212415 # Simon Brecht
-212422 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 212424 # Association des Reseaux de CentraleSupelec
 212458 # IESE, Universidad de Navarra
 212489 # ASSO EPITA
@@ -6375,7 +6367,6 @@
 214933 # Bingxin Liu
 215011 # Matthieu Gouel
 215045 # UPMC GLOBAL OPERATIONS CENTER LIMITED
-215088 # Stichting Internet Domeinregistratie Nederland
 215156 # Jerusalem College of Technology
 215168 # Akos Miklos
 215250 # Tobias Fiebig
@@ -6400,8 +6391,9 @@
 216398 # Hasso Plattner Institut fuer Digital Engineering gGmbH
 216414 # UPMC GLOBAL OPERATIONS CENTER LIMITED
 216467 # Universitaet Bern
-217768 # Roland Moriz
+217725 # Nico Rameder
 217827 # Jining Huang
+217870 # Catalin Rusu
 217898 # EDEN Network, Nonprofit Corporation
 217956 # Federal State Budgetary Institution of Culture "Polytechnic Museum"
 217995 # HM EI Zrt.
@@ -6658,6 +6650,7 @@
 274755 # Fundacao Getulio Vargas (RJ - Praia de Botafogo)
 274908 # SOTO RED S.A.S.
 275124 # UNIVERSIDAD SAN SEBASTIAN
+275148 # UNIDAD CENTRAL DEL VALLE DEL CAUCA
 275666 # UNIVERSIDADE FEDERAL DE ALAGOAS
 275670 # ASSOCIACAO EDUCACIONAL DOM BOSCO
 275798 # Universidade Federal de Santa Catarina
