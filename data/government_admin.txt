@@ -2077,7 +2077,6 @@
 13990 # County of Orange
 14030 # FINANCIADORA DE ESTUDOS E PROJETOS - FINEP
 14072 # Government of the District of Columbia
-14222 # Navy Federal Credit Union
 14223 # New York State Department of Health
 14227 # Brownsville Public Library System
 14235 # State of New Mexico
@@ -2561,7 +2560,6 @@
 26051 # City of Baltimore, Mayor's Office of Information Technology
 26059 # City of Pittsburgh
 26064 # City of Kings Mountain
-26075 # Municipal Credit Union of NY
 26100 # National Oceanic and Atmospheric Administration
 26118 # MINISTERIO PUBLICO DA UNIAO
 26155 # Legal Aid Ontario
@@ -3030,7 +3028,7 @@
 35482 # Region Auvergne-Rhone-Alpes
 35490 # Spitalul Clinic Judetean de Urgenta Cluj
 35503 # Ministry of Education Youth and Science
-35506 # INFORMATION SOCIETY S.A.
+35506 # KOINONIA TIS PLIROFORIAS MONOPROSOPI A.E.
 35587 # Public Association "Belarusian Railways"
 35668 # Municipal Unitary Enterprise "Information Technologies Center Minsk City Executive Committee"
 35677 # Deutsche Bundesbank
@@ -3248,7 +3246,6 @@
 39804 # Vlaamse Dienst voor Arbeidsbemiddelling en Beroepsopleiding
 39879 # Sozialversicherungs-Chipkarten Betriebs- und Errichtungsgesellschaft m.b.H - SVC
 39914 # Narodowy Fundusz Zdrowia
-39940 # Police and Fire Federal Credit Union
 39949 # City Of Vancouver
 39961 # San Francisco Department of Telecommunications and Information Services
 39983 # Pension Benefit Guaranty Corp.
@@ -3386,7 +3383,7 @@
 43409 # SKP "Kyivteleservis"
 43423 # Israel Postal Company Ltd.
 43485 # JSC UKRAINIAN RAILWAYS
-43497 # K-Link LLC
+43497
 43506 # Generalna Dyrekcja Drog Krajowych i Autostrad
 43522 # Austria Wirtschaftsservice GmbH
 43546 # Islamic Republic of Iran Post PJSC
@@ -6625,7 +6622,6 @@
 393399 # Sandia National Laboratories
 393438 # Calleguas Municipal Water District
 393452 # Flandreau Santee Sioux Tribe
-393479 # Army Aviation Center Federal Credit Union
 393481 # CITY OF ALLENTOWN
 393535 # Fort Bend County
 393555 # City of Baltimore, Mayor's Office of Information Technology
@@ -6663,7 +6659,6 @@
 393988 # Pittsburgh International Airport
 393992 # Town of Brookhaven
 393993 # City of Daytona Beach
-393995 # Police and Fire Federal Credit Union
 393998 # Elk Grove Village Police Department
 394020 # Lexington-Fayette Urban County Government
 394026 # Village of Schaumburg
@@ -6814,7 +6809,6 @@
 396400 # City of Olathe
 396408 # City of Greensboro, NC
 396416 # The Government of Saint Kitts and Nevis
-396429 # Navy Army Community Credit Union
 396439 # Hillsborough County Aviation Authority
 396459 # County of Venango
 396460 # San Francisco Bay Area Rapid Transit District
@@ -7225,3 +7219,4 @@
 403293 # Office of The Sheriff, City of Jacksonville, Florida
 403344 # City of Van Alstyne
 403357 # City of La Porte
+403385 # South Carolina Department of Public Health

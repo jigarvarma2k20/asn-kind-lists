@@ -3790,6 +3790,7 @@
 14215 # Sabre GLBL Inc.
 14216 # IShip.com
 14218 # Groupe Dynamite Inc.
+14222 # Navy Federal Credit Union
 14226 # Stifel Nicolaus and Company  Incorporated
 14228 # New Dulcina Agridata LLC
 14229 # Light & Wonder, Inc.
@@ -3958,6 +3959,7 @@
 14582 # Dickinson Financial Corporation
 14587 # International Payout Systems Inc
 14588 # Activision Publishing, Inc.
+14590 # Desert Schools Federal Credit Union
 14591 # Standard Process Inc.
 14592 # Makena Technologies Inc
 14594 # Payment Alliance International, Inc
@@ -4827,7 +4829,6 @@
 16920 # Wind River Systems, Inc.
 16927 # IHOPKC
 16928 # RTX Corporation
-16929
 16931 # Global Payments, Inc.
 16932 # Future Electronique Inc
 16936 # Synacor, Inc.
@@ -7628,7 +7629,6 @@
 23479 # Technology Specialists
 23480 # ZocDoc, Inc.
 23482 # Everbridge, Inc
-23485 # SEI LLC
 23488 # GLOBALECBUSINESS S.A.
 23490 # West Development, INC.
 23493 # Acuity, A Mutual Insurance Company
@@ -8441,6 +8441,7 @@
 26070 # Xaccel Networks LLC
 26072 # FirstEnergy Corp.
 26074 # Fresh Direct, LLC
+26075 # Municipal Credit Union of NY
 26078 # J.R. Thompson Company
 26080 # Imprezzio Inc
 26081 # Santee Cooper
@@ -8541,6 +8542,7 @@
 26280 # Polaris Industries, Inc.
 26281 # BlackBerry Limited
 26282 # Avago Technologies U.S. Inc.
+26283 # SchoolsFirst Federal Credit Union
 26286 # MysticDev LLC
 26289 # Southside Bancshares, Inc.
 26295
@@ -9785,6 +9787,7 @@
 29952 # Xvand Technology Corp.
 29954 # Jones Lang LaSalle, Inc.
 29956 # Waterfall Asset Management, LLC
+29959 # University of Wisconsin Credit Union
 29960 # Qualtrics LLC
 29963 # Mary Kay Inc.
 29964 # McCormick & Company Inc.
@@ -10737,6 +10740,7 @@
 32433 # Palliser Furniture Upholstery Ltd.
 32434 # Imperial Network
 32436 # Sheridan Radiology Management Services, Inc.
+32438 # Michigan State University Federal Credit Union
 32439 # Altova, Inc.
 32442 # Marco Technologies LLC
 32443 # Repsol Services Company
@@ -11074,6 +11078,7 @@
 33094 # Creative Associates International
 33095 # Mayer Networks Inc
 33100 # DHR INTERNATIONAL
+33101 # AIR ACADEMY FEDERAL CREDIT UNION
 33102 # PORTATIVE TECHNOLOGIES
 33103 # Infobip
 33106 # SEP Technology Consulting, LLC
@@ -13225,6 +13230,7 @@
 39935 # NETSMART (CYPRUS) LTD
 39936 # Paylocity Corporation
 39937 # LTech Solutions, Ltd.
+39940 # Police and Fire Federal Credit Union
 39945 # Nuspire Communications
 39946 # Chick-Fil-A, Inc
 39947 # TMG Health, Inc
@@ -13379,7 +13385,7 @@
 40225 # GE Appliances
 40226 # Global Credit Union
 40227 # IP Networked Services Inc.
-40228
+40228 # Levin & Levy, LLP
 40229 # MaineHealth Maine Medical Center
 40233 # SLOMIN'S INC.
 40234 # Rapidparts, Inc.
@@ -14988,7 +14994,7 @@
 45118 # Australian Nursing Federation Industrial Union of Workers Perth
 45119 # Tanla Platforms Ltd
 45139 # Microsoft Corp
-45148 # Digivision Entertainment Private Limited
+45148 # Digivive Services Pvt. Ltd.
 45150 # Mphasis Ltd,
 45153 # Sutherland Global Services Private Limited
 45154 # Appnomic Systems Pvt Ltd
@@ -15533,6 +15539,7 @@
 46546 # EKKUM INC
 46547 # Rmf Engineering, Inc.
 46550 # Logitech Inc
+46551 # Michigan State University Federal Credit Union
 46552 # RSM
 46554 # Baytex Energy Ltd.
 46555 # TAKE-TWO INTERACTIVE SOFTWARE, INC.
@@ -15701,6 +15708,7 @@
 46885 # Carlyle Investment Management L.L.C.
 46888 # Online Spam Solutions LLC
 46889 # Clearent LLC
+46890 # 3Com Net Router
 46891 # Info 2 Extreme, Inc.
 46893 # Norfolk Southern Railway Company
 46895 # CSG Systems Inc.
@@ -15796,6 +15804,7 @@
 47076 # Landauer, Inc.
 47077 # United Consumer Financial Services
 47078 # Heartland Regional Medical Center
+47079 # SchoolsFirst Federal Credit Union
 47082 # Birch, Stewart, Kolasch & Birch, LLP
 47084 # ROAM Data Inc.
 47087 # Ameritas Life Insurance Corp
@@ -19704,7 +19713,6 @@
 58653 # UD Trucks Corporation, Volvo Information Technology Japan
 58654 # BLESS Co.,Ltd.
 58664 # ADOBE-NET-INFRA
-58687 # Logi-Tech Pty Ltd
 58692 # DOTS Solutions Co., Ltd.
 58693 # NNI
 58696 # 100 Whale Beach Road
@@ -22782,7 +22790,6 @@
 134661 # SHINHAN INDO FINANCE
 134665 # PROFIT MAKING TRADING LIMITED
 134667 # IBM Singapore Pte Ltd
-134668 # Soniq Digital Media Pty Ltd
 134679 # Hillside (Australia New Media) Pty Ltd
 134680 # IPH Limited, Sydney
 134682 # KGI Securities (Thailand) Public Company Limited
@@ -29323,7 +29330,7 @@
 149094 # THM REFRIGERATION TECHNICIANS COMPANY LIMITED
 149095 # TRINH VIET DIGITAL TECHNOLOGY COMPANY LIMITED
 149099 # HUNG THINH GROUP CORPORATION
-149100 # SMARTMIND SECURITIES JOINT STOCK COMPANY
+149100 # KL Securities Joint Stock Company
 149104 # UNI JOINT STOCK COMPANY
 149108 # BAO LONG MANAGEMENT CONSULTANT COMPANY LIMITED
 149109 # GIAO HANG TIET KIEM JOINT STOCK COMPANY
@@ -30888,7 +30895,11 @@
 155223 # I.Smart Service And Trading Private Limited
 155224 # ERRORKICK TECHNOSOLUTIONS PRIVATE LIMITED
 155226 # Aloja Network and Data Solution
-155227
+155227 # Zishan Network Private Limited
+155228 # CG Finco Limited
+155231
+155233 # Binh Anh Electronic Technology Development Co., Ltd.
+155235 # J.R. & E.G. RICHARDS PTY LTD
 196615
 196618 # Claudio Jeker
 196621 # Matthias Cramer
@@ -31495,7 +31506,7 @@
 198348 # "Enterprise NIX" Ltd.
 198352 # Espresso Gridpoint BV
 198358 # Katherine Levi
-198359 # PJSCCB PRAVEX-BANK
+198359 # INTESA SANPAOLO BANK JSC
 198368 # EPROVIDER AS
 198370 # Meridian Tech d.o.o.
 198377 # Zylabs Tech Limited
@@ -32314,7 +32325,7 @@
 200306 # Ivan Stamov
 200308 # EMDYN AG
 200312 # Golrang System Co. P.J.S
-200314 # Algosystems S.A.
+200314 # Algosystems Anonymi Techniki Emporiki Etaireia Pliroforikis kai Aftomatismon S.A.
 200315 # NetConnect Innovations LLC
 200316 # DMT Software House Sp. z o.o.
 200317 # Simac IT NL B.V.
@@ -33554,7 +33565,7 @@
 203369 # KONMET sp. z o.o.
 203371 # "Trans inform" LLC
 203372 # GSA Capital Services Ltd
-203374 # Romuald Richard
+203374 # Romuald Richard trading as NAVISOFT
 203376 # Mailkit s.r.o.
 203382 # Yuzergeyt LLC
 203383 # Stena Rederi AB
@@ -33991,7 +34002,7 @@
 204455 # "DC-LINK PLUS" LLC
 204456 # E.N.A.I. Systems B.V.
 204460 # Stordata SA
-204462 # Algosystems S.A.
+204462 # Algosystems Anonymi Techniki Emporiki Etaireia Pliroforikis kai Aftomatismon S.A.
 204463 # Xin Zhao
 204466 # SYMRISE AG
 204469 # Sanevian
@@ -35980,7 +35991,7 @@
 209324 # Genius Sports UK Limited
 209327 # Thomas Steen Rasmussen trading as tyktech
 209330 # Transfer Solutions B.V.
-209331 # Banca Comerciala EXIMBANK S.A.
+209331 # Intesa Sanpaolo Bank S.A.
 209333 # Osy Technologies S.a r.l.
 209334 # Modat B.V.
 209337 # NATSIONALNA ELEKTRICHESKA KOMPANIA EAD
@@ -38811,13 +38822,24 @@
 216462 # GLOBALTRUST SRL
 216469 # Ismail Fayaz trading as OAKLABS
 216471 # Devout BV
+217694 # HAIXUAN GAO
+217695 # Smart Rents S.r.l.s
+217696 # Virtual infrastructures Ltd.
+217697 # Association CLOUDIX
+217699 # NDDS NETWORK LTD
+217700 # SPORVEIEN AS
+217703 # BEKA GETSADZE
+217704 # AILEMNET EKSPRESS LLC
+217705 # FREE LOGIC NETWORK LIMITED
+217706 # GEC LLC
+217707 # ConsulHosting B.V.
+217708 # MANTELEY LIMITED
 217709 # DIGITURE SRL, INC.
 217710 # AURALINK INNOVATIONS LLC
 217711 # NETFACTORY Services GmbH
 217712 # COREPATH LLC
 217713 # Evlos 2 AB
 217714 # ITQAN TECH FOR INFORMATION TECHNOLOGY LLC
-217715 # ADTELLIGENT INC.
 217716 # MB Uptime
 217717 # Simon Pinnock Olander
 217718 # Flipper Devices Inc.
@@ -40200,6 +40222,7 @@
 268832 # Arc - Plus Planejamento de Construções Ltda.
 268844 # DIMED S/A DISTRIBUIDORA DE MEDICAMENTOS
 268850 # Paris e Piva Sistemas Ltda - ME
+268896 # IBR Informática Ltda
 268918
 268933 # PRIMETEC PRESTADORA DE SERVIÇOS LTDA - ME
 268941 # PAGSEGURO INTERNET S.A.
@@ -40374,7 +40397,6 @@
 272234 # a ardizzon multimidas me
 272254 # D R GOMES INFORMATICA - ME
 272259 # Luana Aparecida Pereira Monteiro -me
-272263 # IStark Tecnologia Ltda
 272299 # Wolkit Soluciones de TI, S.A. de C.V.
 272315 # Fondo de Cultura Económica
 272316 # SPOT UNO SA DE CV
@@ -40631,7 +40653,7 @@
 275144 # NUETEL S.R.L.
 275145 # INTERTEL SATELITAL SAS
 275147 # SERVICTEK S.A.S.
-275149
+275149 # 275149
 275150
 275151
 275152
@@ -41379,6 +41401,7 @@
 393476
 393477 # The Corvallis Clinic
 393478 # Herbalife International of America, Inc.
+393479 # Army Aviation Center Federal Credit Union
 393480 # Kaltura Inc
 393483 # YEO & YEO CPAS & ADVISORS
 393485 # Tiffany and Company
@@ -41681,6 +41704,7 @@
 393985 # Freedom Financial Network, LLC.
 393989 # 3nom
 393991 # ONE NEVADA CREDIT UNION
+393995 # Police and Fire Federal Credit Union
 393997 # Red Coats, Inc
 393999 # AlpineWEB
 394000 # Primenet LLC
@@ -42667,6 +42691,7 @@
 395730 # Avago Technologies U.S. Inc.
 395732 # Internet Systems Consortium, Inc.
 395736 # Cary Street Partners
+395737 # University Federal Credit Union
 395738 # Oracle Corporation
 395741 # Tritech Financial Systems Inc.
 395742 # The Brookfield Group, LLC.
@@ -42843,7 +42868,6 @@
 396075 # Turn and Burn Metalworks, LLC
 396076 # Jordan Petroleum Refinery PLC
 396077 # UDR
-396079
 396080 # Edgewood Companies
 396081 # Oriental Trading Company, Inc.
 396083 # Framatome Inc.
@@ -43024,6 +43048,7 @@
 396424 # Florida Conference of Seventh-day Adventist
 396426
 396428 # SAP America Inc.
+396429 # Navy Army Community Credit Union
 396430 # Oxeegen
 396432 # JAMES HARDIE BUILDING PRODUCTS, Inc.
 396433 # Community Medical Center, Inc
@@ -43082,6 +43107,7 @@
 396534 # Deep Systems LLC
 396535 # adjust
 396536 # SentraCam
+396537 # University of Kentucky Federal Credit Union
 396539 # VeriSign Global Registry Services
 396540 # VeriSign Global Registry Services
 396541 # VeriSign Global Registry Services
@@ -46315,3 +46341,13 @@
 403372 # EntBox Ai Inc.
 403373 # PREFIXPORT LLC
 403374 # Insomnia Lighting
+403375 # Flapping Airplanes, Inc.
+403376 # Asindie, Inc.
+403377 # Wealthsimple Technologies (Alberta) Inc.
+403379 # Avenir Via lNC
+403380 # Vexelia
+403381 # Janicki
+403382 # BitVPS LLC
+403383 # Inland Empire Utilities Agency
+403384 # Radagast LLC
+403386 # Ro and Co LLC
