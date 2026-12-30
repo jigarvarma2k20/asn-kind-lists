@@ -921,6 +921,7 @@
 4431 # Lingnan University
 4460 # Raritan Valley Community College
 4476 # British Columbia Institute of Technology
+4492 # Antonios A. Chariton
 4493 # Universidad de Sonora
 4503 # Grady Memorial Hospital Corporation
 4507 # Sudbury District R.C.S.S. Board
@@ -3590,7 +3591,6 @@
 54689 # University of the Cumberlands
 54690 # California Lutheran University
 54700 # LEARN
-54722 # Museum of Science
 54734 # Park University
 54760 # Centre de services scolaire de Portneuf
 54762 # Ashland University
@@ -3736,6 +3736,7 @@
 58137 # RASH - Rrjeti Akademik Shqiptar
 58255 # Institute for Nuclear Research of the Russian Academy of Sciences
 58279 # Federal State Budgetary Institution "All Russia Research Geological Petroleum Institute" (FGBU VNIGNI)
+58283 # Institute of Applied Technology
 58375 # Universitas Udayana
 58400 # Universitas Negeri Semarang
 58422 # UTS COLLEGE LTD
@@ -3795,7 +3796,6 @@
 60158 # FUNDACJA UNIWERSYTETU IM. ADAMA MICKIEWICZA W POZNANIU
 60161 # Prince Sattam Bin Abdulaziz University
 60187 # London Grid for Learning Trust
-60258 # ENGINET LLC
 60307 # Fachbereich Finanzen der Hochschule des Bundes fur offentliche Verwaltung
 60333 # The University of Manchester
 60334 # V.N.Karazin Kharkiv National University
@@ -3836,7 +3836,7 @@
 62078 # Tobias Fiebig
 62133 # RANHiGS
 62138 # Aarhus Universitet
-62374 # Andy Mace
+62264 # Federal State Budgetary Institution "All-Russian Research Institute of Hydrometeorological Information - World Data Center"
 62436 # RIGAS AUSTRUMU KLINISKA UNIVERSITATES SLIMNICA
 62452 # Al-Imam Muhammad Ibn Saud Islamic University
 62509 # Waxahachie Independent School District
@@ -4084,7 +4084,6 @@
 133498 # De La Salle University
 133552 # B.M.S College Of Engineering
 133600 # ESSEC
-133644 # RESEARCH CENTER IMARAT
 133723 # Institute for Plasma Research
 133738 # Bangladesh Open University
 133763 # International School Bangkok
@@ -4152,6 +4151,7 @@
 135396 # TAFE Queensland
 135431 # EASTERN INSTITUTE OF TECHNOLOGY
 135481 # Universitas Negeri Makassar
+135482 # Indonesia Network Information Center
 135487 # UNTAR - YAYASAN TARUMANAGARA
 135496 # UNIVERSITI KEBANGSAAN MALAYSIA
 135501 # CERNET New Technology Co., Ltd
@@ -4230,7 +4230,6 @@
 136836 # PT Seameo Biotrop
 136837 # Universitas Muhammadiyah Palembang
 136839 # STMIK AKAKOM
-136843 # Dinas Komunikasi dan Informatika Pemerintah Kota Semarang
 136853 # Universitas Muhammadiyah Magelang
 136866 # Institut Seni Indonesia Surakarta
 136871 # Institut Teknologi Nasional
@@ -4281,6 +4280,7 @@
 137749 # NANJING FUTURE NETWORK INDUSTRY INNOVATION Co,.LTD
 137769 # Shenzhen Cyberspace Laboratory
 137770 # Shenzhen Cyberspace Laboratory
+137817 # KGISL Trust
 137837 # Children's Medical Research Institute
 137839 # IMU Education Sdn. Bhd.
 137850 # Mae Fah Luang University
@@ -4458,9 +4458,9 @@
 141578 # Universitas Pancasila
 141633 # Universitas Halu Oleo
 141635 # Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember
+141649 # Institut Agama Islam Negeri Madura
 141682 # APIDT Infrastructure Pty Ltd
 141714 # Nakhon Pathom Rajabhat University
-141841 # INDIAN INSTITUTE OF HARDWARE TECHNOLOGY LIMITED
 141936 # STIE YKPN Yogyakarta
 141951 # Politeknik Harapan Bersama Tegal
 141967 # Institut Agama Islam Negeri Salatiga
@@ -5935,7 +5935,6 @@
 150638 # SHRI GAJANAN MAHARAJ COLLEGE OF ENGINEERING
 150664 # APON COMPUTER TRAINING INSTITUTE
 150672 # Hutchins School Board of Management
-150685 # Ching Kuo
 150725 # National University of Singapore
 150969 # Politeknik Negeri Madiun
 151079 # ST MICHAEL'S COLLEGE
@@ -6051,6 +6050,7 @@
 197291 # Ken Marfilla
 197319 # Luca Maximilian Wannemacher
 197438 # Julius Birkhofen
+197440 # Consiglio Nazionale delle Ricerche
 197451 # Brno University of Technology
 197467 # Samara University named after Korolev
 197526 # ANO VO Russian New University
@@ -6066,7 +6066,6 @@
 198079 # Giorgio Maria Brullo
 198096 # Junta de Andalucia
 198135 # YONG LI
-198219 # Charlie Camilleri
 198222 # West Herts College
 198280 # Varna Free University Chernorizets Hrabar
 198336 # Cyprus University of Technology
@@ -6078,7 +6077,6 @@
 198500 # Masarykova univerzita - Ustav vypocetni techniky
 198559 # BELNET
 198562 # University of Mostar
-198590 # Ben Klinke
 198686 # Technische Universitaet Wien
 198723 # University of Reading
 198853 # Fundacion ikerbasque
@@ -6114,10 +6112,8 @@
 200122 # CENTRAL UNIVERSITY ANO VO
 200233 # Berner Fachhochschule
 200259 # The American University of Paris - association declaree
-200273 # Lisa Lucia Kowalsky
 200309 # The Kibbutzim Seminar - College of Education, Technology and Arts (AR)
 200323 # V.I.Ilichev Pacific Oceanological Institute, Far Eastern Branch, Russian Academy of Sciences
-200334 # Alptekin Sunnetci
 200375 # Istituto Nazionale di Geofisica e Vulcanologia
 200608 # University of Montenegro
 200674 # Szczecinski Park Naukowo - Technologiczny Sp. z o.o.
@@ -6126,7 +6122,6 @@
 200723 # South-West University "Neofit Rilski"
 200943 # Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.
 200971 # CRIANN Association declaree
-201125 # Instytut Fizjologii i Patologii Sluchu
 201263 # Brno University of Technology
 201305 # WOJSKOWY INSTYTUT LACZNOSCI
 201616 # Theo Holroyd
@@ -6142,12 +6137,11 @@
 202012 # GEANT Vereniging
 202079 # MERI JSC
 202121 # Politechnika Warszawska Filia w Plocku
-202224 # Giannis Kontos
 202571 # Kharazmi University
 202575 # University of Hull
 202653 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 202720 # Faculty of Electronic Engineering
-202734 # Junqi Tian
+202928 # Armin Fisslthaler
 202993 # Institute of Information Technologies of National Academy of Science Azerbaijan
 203102 # Kerman University of Medical Sciences
 203130 # Haute ecole d ingenierie et de gestion du canton de Vaud
@@ -6179,7 +6173,6 @@
 204122 # American Community School
 204185 # Yuchen Ma
 204235 # Nicolo Invernizzi
-204293 # TinyHomeLab Ltd
 204325 # Stichting NLnet Labs
 204388 # ZAKLAD DOSKONALENIA ZAWODOWEGO W KATOWICACH
 204437 # Federal Institute of Technology Zurich (ETHZ)
@@ -6203,6 +6196,7 @@
 205656 # User Association of Ukrainian Research and Academic Network URAN
 205667 # JSC Narxoz University
 205669 # Association ResEl
+205782 # TUBITAK NATIONAL METROLOGY INSTITUTE
 205802 # Zentrum fuer Sonnenenergie- und Wasserstoff-Forschung Baden Wuerttemberg
 205833 # Al-mustafa International University
 205970 # openbgpd
@@ -6233,24 +6227,25 @@
 207592 # Gesellschaft fuer wissenschaftliche Datenverarbeitung mbH, Goettingen
 207611 # Rheinische Friedrich-Wilhelms-Universitaet Bonn
 207635 # Matteo Zannini
+207698 # The Turner scientific research institute for children's orthopedics
 207714 # Fundacion Tecnalia Research and Innovation
-207846 # Lauren Renee Kelly
-207910 # Damien Lacoste
 207969 # Fundacao para a Ciencia e a Tecnologia, I.P.
 207978 # FITS KNTS SO RAN
-208059 # Hermann Lienstromberg
 208162 # Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.
 208275 # ETNA SARL
 208325 # European University at Saint Petersburg
+208520 # King Abdul Aziz City for Science and Technology
 208657 # Federal State Budgetary Educational Institution of Higher Education "Astrakhan State University"
 208671 # Universitatea de Stat de Medicina si Farmacie Nicolae Testemitanu din Republica Moldova
 208903 # Federal State Budgetary Institution Budker Institute of Nuclear Physics of Siberian Branch Russian Academy of Sciences
 209098 # University of Sarajevo
 209136 # Institut Mines Telecom (IMT) Atlantique - Bretagne - Pays de la Loire
+209209 # Fabrizio Lanotte
 209226 # Centre hospitalier universitaire de Tivoli - Institut medical des Mutualites socialistes
 209237 # NPL Management LTD
 209294 # Fan Zhang
 209300 # Wende Tan
+209306 # Jin Shaohai
 209314 # Akademia Sztuk Pieknych w Warszawie
 209335 # Technical University of Munich
 209356 # Landspitali - University Hospital (LUH)
@@ -6260,12 +6255,10 @@
 209574 # Xiao Tan
 209617 # University of Cyprus
 209631 # CONSORZIO TOPIX - TORINO E PIEMONTE EXCHANGE POINT
-209650 # Wu Zhiyuan
 209698 # Federal State Budgetary Educational Institution of Higher Education "Volga State University of Technology"
 209849 # Isfahan University of Technology
 209885 # ALTAI INSTITUTE OF DIGITAL TECHNOLOGIES AND EDUCATION QUALITY ASSESSMENT NAMED AFTER OLEG ROSTISLAVOVICH LVOV
 210023 # Christian Wieczorek
-210025 # Alice Cat Research Ltd
 210029 # Heinrich-Heine-Universitaet Duesseldorf
 210239 # The M.I. Krivosheev National Research Centre for Telecommunication
 210248 # NORTHERN BORDER UNIVERSITY
@@ -6297,7 +6290,7 @@
 211491 # Shahid Chamran University of Ahvaz
 211508 # Educational Fund "Talent and success"
 211532 # Moscow Technical University of Telecommunications and Informatics
-211638 # David Freyne
+211655 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 211670 # Fasa University
 211685 # Kim-Eirik Karlsen
 211688 # Julius Wolff
@@ -6306,20 +6299,18 @@
 211758 # Charles Frederick Fairchild
 211765 # Nagy Kristof
 211775 # London Grid for Learning Trust
+211776 # Anze Jensterle
 211779 # Cyprus Research and Academic Network (CYNET)
 211817 # Wirtschafts- und Sozialwissenschaftliches Rechenzentrum
 211850 # Groupe ESIEA Association declaree
 212023 # University of Plovdiv "Paisiy Hilendarski"
-212034 # Zezhu Yu
 212058 # Istanbul Bilgi University
 212167 # Pamukkale University
-212226 # Jana Steuber
 212227 # Ahvaz Jundishapur University of Medical Sciences
 212261 # Stowarzyszenie e-Poludnie
 212343 # Simon Kuznets Kharkiv National University of Economics
 212354 # Albert Soendergaard Pedersen
 212370 # Adrian Pekunov
-212387 # Alstra Solutions Ltd.
 212388 # Auraz Corporation Co.,Ltd.
 212397 # User Association of Ukrainian Research and Academic Network URAN
 212422 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
