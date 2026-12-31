@@ -3,6 +3,7 @@
 4 # University of Southern California
 8 # Rice University
 9 # Carnegie Mellon University
+10 # CSNET Coordination and Information Center (CSNET-CIC)
 11 # Harvard University
 12 # New York University
 14 # Columbia University
@@ -43,7 +44,6 @@
 111 # Boston University
 131 # University of California, Santa Barbara
 137 # Consortium GARR
-152 # SRI International
 156 # Northeastern University
 159 # Ohio State University
 160 # The University of Chicago
@@ -110,7 +110,6 @@
 589 # University of North Texas
 590 # EASInet Operations Center Riemenschneiderstrasse 11 D-5300 Bonn 2 DE
 593 # Easinet Air Base Cern, Geneva CH
-599 # SRI International
 600 # OARnet
 611 # NB-PEI Educational Computer Network
 614 # California State University, Office of the Chancellor
@@ -152,6 +151,7 @@
 786 # Jisc Services Limited
 789 # RENATER
 802 # York University
+804 # Institute for Space and Terrestrial Science
 823 # University of Western Ontario
 838 # Canadian Research Network
 839 # Canadian Research Network
@@ -189,6 +189,7 @@
 1118 # ASN-Graz
 1119 # ACOnet Testing AS
 1120 # ACONET
+1121 # VIX Route Server
 1122 # ACONET-AS for TNC17
 1123 # Technikum Vorarlberg
 1124 # Universiteit van Amsterdam Amsterdam The Netherlands
@@ -705,6 +706,7 @@
 2614 # Agentia de Administrare a Retelei Nationale de Informatica pentru Educatie si Cercetare
 2633 # National Academy of Sciences
 2637 # Georgia Institute of Technology
+2638 # CENTRO DE ADMINISTRACION NIC.NI
 2641 # The Scripps Research Institute
 2643 # Federal State Budgetary Institution "Institute of High Energy Physics named after A.A.Logunov of National Research Center "Kurchatov Institute"
 2683 # Federal State Budgetary Educational Institution of Higher Education Lomonosov Moscow State University
@@ -781,6 +783,7 @@
 3267 # SCIENTIFIC RESEARCH INSTITUTE FOR SYSTEM ANALYSIS OF THE NATIONAL RESEARCH CENTRE "KURCHATOV INSTITUTE"
 3268 # University of Cyprus
 3275 # CINECA CONSORZIO INTERUNIVERSITARIO
+3277 # Yury Gugel
 3314 # HUN-REN Wigner Research Centre for Physics
 3317 # Universiteit van Amsterdam
 3319 # User Association of Ukrainian Research and Academic Network URAN
@@ -892,6 +895,7 @@
 3933 # Oregon Public Education Network
 3935 # Eastern Washington University
 3968 # El Colegio de Mexico, A.C.
+3971 # Biomedical Research Institute of New Mexico
 3996 # Florida Information Resource Network
 3999 # The Pennsylvania State University
 4047 # Community Information & Referral
@@ -903,7 +907,9 @@
 4190 # Binghamton University
 4201 # Oregon State University
 4222 # University of Oregon
+4244 # INFOTEC CENTRO DE INVESTIGACION E INNOVACION EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACION
 4246 # New Jersey Institute of Technology
+4247 # CAPCON Library Network
 4253 # Robert Wood Johnson University Hospital
 4262 # California Education and Research Federation Network
 4263 # California Education and Research Federation Network
@@ -955,6 +961,7 @@
 4843 # China MST's High Speed Router Test Network
 4869 # Central New Mexico Community College
 4901 # The George Washington University
+4914 # Red Nacional de Honduras, HONDUNet
 5023 # Publication Services
 5040 # B+C Consulting, Inc.
 5050 # Pittsburgh Supercomputing Center
@@ -966,6 +973,7 @@
 5386 # Federal State Budgetary Institution of Science "Space Research Institute of the Russian Academy of Sciences".
 5387 # "Computational technologies - consulting" LLC
 5397 # CINECA CONSORZIO INTERUNIVERSITARIO
+5406 # BELNET
 5408 # National Infrastructures for Research and Technology S.A.
 5421 # Sofia University "St. Kliment Ohridski"
 5468 # Yeltsin UrFU, Ural Federal University
@@ -1682,7 +1690,6 @@
 15488 # Universidad del Pais Vasco - Euskal Herriko Unibertsitatea
 15496 # Aalto University
 15505 # King Abdulaziz University (KAU) - Deanship of Information Technology
-15606 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 15611 # Iranian Research Organization for Science & Technology
 15630 # Universidad Nacional de Educacion a Distancia - UNED
 15633 # Universitat Oberta de Catalunya
@@ -6135,7 +6142,6 @@
 201885 # Haskolinn i Reykjavik ehf.
 201920 # Research center "QUASAR" Limited company
 202012 # GEANT Vereniging
-202079 # MERI JSC
 202121 # Politechnika Warszawska Filia w Plocku
 202571 # Kharazmi University
 202575 # University of Hull
@@ -6146,7 +6152,6 @@
 203102 # Kerman University of Medical Sciences
 203130 # Haute ecole d ingenierie et de gestion du canton de Vaud
 203145 # Debdut Biswas
-203218 # Cyril Papadakis trading as Papadakis IT
 203236 # Lily Network
 203247 # Islamic Azad University
 203269 # Malte Nagel
@@ -6196,7 +6201,6 @@
 205656 # User Association of Ukrainian Research and Academic Network URAN
 205667 # JSC Narxoz University
 205669 # Association ResEl
-205782 # TUBITAK NATIONAL METROLOGY INSTITUTE
 205802 # Zentrum fuer Sonnenenergie- und Wasserstoff-Forschung Baden Wuerttemberg
 205833 # Al-mustafa International University
 205970 # openbgpd
@@ -6319,7 +6323,6 @@
 212489 # ASSO EPITA
 212543 # Danmarks Tekniske Universitet
 212674 # Karlsruhe Institute of Technology
-212732 # JSC TsNIIMash
 212747 # The M.I. Krivosheev National Research Centre for Telecommunication
 212795 # Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V.
 212837 # Osrodek Przetwarzania Informacji - Panstwowy Instytut Badawczy
@@ -6327,7 +6330,6 @@
 212864 # Lukas Michaels
 212899 # Federal State Budgetary Educational Institution of Higher Education "Mirea - Russian Technological University"
 212971 # ALAIN BITSCHINE
-213007 # Puget Sound Networks, LLC
 213068 # Karlsruhe Institute of Technology
 213088 # Centrum Medyczne Ksztalcenia Podyplomowego
 213133 # Corporate Networking Academy ANO
@@ -6339,7 +6341,6 @@
 213447 # ASTER GLOBAL CO. LTD
 213472 # Dr. Josef Koehr
 213523 # National Research Center "Kurchatov Institute"
-213625 # Xuluo Chen
 213634 # Universitatea din Craiova
 213675 # King Faisal Specialist Hospital and Research Centre
 213698 # Polish Air Force University
@@ -6353,7 +6354,6 @@
 214070 # SCES COMMUNS IMT BUSINESS SCHOOL TELECOM SUD PARIS
 214117 # Stuart Williams
 214201 # Federal State Budgetary Educational Institution of Higher Education "Mirea - Russian Technological University"
-214341 # Stefan Mincu
 214516 # Fundacion Universitaria San Pablo-CEU
 214626 # Bergische Universitaet Wuppertal
 214680 # Bu-Ali Sina University
@@ -6361,12 +6361,11 @@
 214788 # INSTITUTIA PUBLICA UNIVERSITATEA DE STAT DIN MOLDOVA
 214844 # Chemnitzer StudentenNetz KdoeR
 214906 # Cedric Hammes
-214933 # Bingxin Liu
 215011 # Matthieu Gouel
 215045 # UPMC GLOBAL OPERATIONS CENTER LIMITED
 215156 # Jerusalem College of Technology
-215168 # Akos Miklos
 215250 # Tobias Fiebig
+215271 # Isfahan Science & Technology Town
 215379 # Chadinar Geraldi Purnama
 215392 # Medizinische Universitaet Lausitz Carl Thiem
 215431 # Universitaetsklinikum Bonn
@@ -6390,9 +6389,7 @@
 217702 # Robin PREDENT
 217725 # Nico Rameder
 217726 # Serhii Antropov
-217827 # Jining Huang
 217870 # Catalin Rusu
-217898 # EDEN Network, Nonprofit Corporation
 217956 # Federal State Budgetary Institution of Culture "Polytechnic Museum"
 217995 # HM EI Zrt.
 218013 # Chaos Networks
@@ -6416,13 +6413,9 @@
 218614 # Hoehere Technische Bundeslehr und Versuchsanstalt Villach
 218744 # Aydan Abrahams
 218996 # University of Prishtina
-219011 # Giosue' Casagrande
 219078 # CHENG JIZHONG
-219210 # ZiMo Wang
 219360 # Brain-Shot Academy AG
 219489 # Zhengda Li
-219505 # Michael Gernoth
-219522 # Pupnet LTD
 262148 # Universidad APEC
 262156 # Universidad Nacional de Rosario
 262158 # FUNDACION UNIVERSITARIA DEL ÁREA ANDINA
@@ -6441,7 +6434,6 @@
 262511 # Universidade Federal do Pará
 262533 # Universidade do Estado do Pará
 262534 # Laboratório Nacional de Computação Científica
-262552 # BH - TEC
 262583 # Fundação Universidade de Passo Fundo
 262614 # Insper Instituto de Ensino e Pesquisa
 262639 # ESCOLAS PADRE ANCHIETA LTDA
@@ -6495,6 +6487,7 @@
 264029 # Universidade para o Desenv. do Alto Vale do Itajai
 264087 # FUNDACAO PAULISTA DE TECNOLOGIA E EDUCACAO
 264185 # FUNDACAO REGIONAL INTEGRADA - CAMPUS DE ERECHIM
+264304 # Serviço Nacional de Aprendizagem Industrial-SENAI
 264427 # FUNDAÇÃO INSTITUTO NACIONAL DE TELECOMUNICAÇÕES
 264454 # Sociedade Educacional Leonardo da Vinci S/S Ltda
 264466 # ASSOCIACAO CULTURAL E EDUCACIONAL DO ESTADO DO PAR
@@ -6543,7 +6536,6 @@
 266512 # FUNDACAO UNIVERSIDADE ESTADUAL DO PIAUI - FUESPI
 266589 # Sociedade de Educação Tiradentes S.A.
 266659 # UNIVERSIDAD NACIONAL DE RÍO NEGRO
-266717 # Academia Nacional de Ciencias
 266718 # Academia Nacional de Ciencias
 266736 # Universidad Tecnologica de Pereira
 266737 # UNIVERSIDAD DEL CAUCA
@@ -6660,7 +6652,6 @@
 327729 # Babcock University
 327763 # BOWEN UNIVERSITY
 327764 # Somali Research & Education Network(SomaliREN)
-327787 # Ampath
 327798 # BURUNDI EDUCATION AND RESEARCH NETWORK - BERNET
 327843 # Pan Atlantic University
 327853 # China Europe International Business School(AFRICA Campus)
@@ -6674,6 +6665,7 @@
 327944 # African Institute for Mathematical Sciences Ghana
 327945 # International Livestock Research Institute
 327947 # Kwame Nkrumah University of Science and Technology
+327961 # Speer Management Services (PTY)LTD
 327992 # Ghanaian Academic and Research Network
 328054 # University for Development Studies
 328076 # University of Mines and Technology
@@ -6739,7 +6731,6 @@
 329791 # REDE NACIONAL DE ENSINO E PESQUISA DA GUINE-BISSAU
 329809 # Réseau National d'Education et de Recherche du Niger (Niger REN)
 329814 # Université Djibo Hamani de Tahoua
-329817 # Internet Society South Sudan Chapter
 329823 # UNIVERSITE D'AGADEZ
 329840 # Zimbabwe Centre for High Performance Computing
 393216 # UCNJ Union College of Union County, NJ
@@ -6816,7 +6807,6 @@
 394062 # College Foundation, Inc.
 394072 # Abilene Independent School District
 394083 # Ridgefield Public Schools
-394119 # eXperimental Computing Facility Foundation
 394126 # The School District of Escambia County
 394137 # Southern California University of Health Sciences
 394167 # Dallas Independent School District
@@ -6887,7 +6877,6 @@
 394861 # La Jolla Institute for Immunology
 394894 # ANOKA-HENNEPIN PUBLIC SCHOOL DISTRICT
 394917 # San Diego Unified School District
-394934 # Union Bank and Trust Company
 394961 # Saint Anselm College
 394962 # PENNSYLVANIA COLLEGE OF TECHNOLOGY
 394971 # Okanagan College
@@ -6928,6 +6917,7 @@
 395464 # Berea College
 395468 # University of Nevada, Las Vegas
 395501 # The Reed Institute
+395511 # NY CREATES
 395534 # Syracuse City School District
 395537 # The Exploratorium
 395549 # Albert Einstein College Of Medicine Inc.
@@ -6956,6 +6946,7 @@
 395871 # SUNY College at Plattsburgh
 395889 # Pacific Wave
 395896 # Southeast Community College
+395899 # Commission Scolaire des Iles
 395926 # Ingham ISD
 395946 # Los Angeles Film Schools, LLC
 395960 # Buck Institute for Research on Aging
@@ -7065,7 +7056,6 @@
 397675 # Armstrong School District
 397680 # The School District of Pickens County, South Carolina
 397716 # Brenham Independent School District
-397730 # Wavelet Systems Ltd
 397734 # Radford University
 397737 # Red Lion Area School District
 397756 # PowerSchool
@@ -7158,7 +7148,6 @@
 399099 # petersburg city public schools
 399102 # Washington State School for the Blind
 399144 # Sequoia Union High School District
-399190 # Frontier Science & Technology Research Foundation, Inc.
 399193 # Navajotech
 399232 # Seton Home Study School
 399256 # Fontana Unified School District
@@ -7182,6 +7171,7 @@
 399607 # Louisa County Public Schools
 399620 # New Caney ISD
 399657 # Pasadena City College
+399663 # Kuehn Networks
 399697 # SUNY College at Brockport
 399708 # North Carolina Wesleyan College
 399717 # Newman University, Inc.
@@ -7234,7 +7224,6 @@
 400623 # Albert Einstein College Of Medicine
 400630 # Northwest Allen County Schools
 400632 # KUSD
-400644 # BGPKIT LLC
 400653 # University of Pennsylvania
 400718 # Fort Wayne Community Schools
 400776 # Sarasota County Schools
@@ -7248,6 +7237,7 @@
 400964 # College of the Holy Cross
 400990 # Shepherd University
 400994 # Oneida Special School District
+401017 # AAICE
 401031 # Faulkner University
 401046 # Rockport-Fulton Independent School District
 401062 # Hagerstown Community College
@@ -7326,7 +7316,6 @@
 402545 # University Medical Center of El Paso
 402562 # University of Central Arkansas
 402584 # Metropolitan State University of Denver
-402600 # UN9 LLC
 402603 # Southwestern College
 402627 # Denver Seminary
 402639 # Washtenaw Community College
@@ -7357,4 +7346,3 @@
 403300 # William Woods University
 403306 # La Jolla Institute for Immunology
 403322 # Camden County College
-403358 # redbaron enterprises

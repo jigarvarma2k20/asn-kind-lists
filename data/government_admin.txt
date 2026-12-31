@@ -52,6 +52,7 @@
 140 # United States Department of Defense (DoD)
 141 # Navy Network Information Center (NNIC)
 142 # Headquarters, USAISC
+143 # 1881CS/XPC
 146 # Air Force Systems Networking
 147 # United States Department of Defense (DoD)
 148 # Navy Network Information Center (NNIC)
@@ -421,6 +422,7 @@
 688 # U.S. Department of Interior Bureau of Reclamation
 694 # Headquarters, USAISC
 707 # Air Force Systems Networking
+708 # Sentinel Byte Community
 709 # Royal Air Force Base Upper Heyford GB
 710 # Royal Air Base Bentwaters GB
 711 # Torrejon Air Base
@@ -516,6 +518,8 @@
 909 # Toronto Port Authority
 910 # RTA
 930 # CITY OF CELINA
+985 # Collectivite-de-Saint-Martin
+1007 # Collectivite-de-Saint-Martin
 1009 # Air Force Technical Applications Center
 1052 # Coeur d' Alene Tribe
 1055 # City of Manteca
@@ -907,6 +911,7 @@
 3065 # NYCENET/Information Resources Unit
 3113 # U.S. Department of Commerce
 3114 # Department of Justice
+3117 # Texas Dept. of Mental Health & Mental Retardation
 3133 # U.S. Dept. of Health and Human Services
 3134 # U.S. Agency for International Development
 3135 # Maryland Information Technology Center
@@ -921,6 +926,7 @@
 3219 # Ministry of Local Government and Regional Development
 3234 # Parliament of the Czech Republic
 3240 # Styrelsen for it og laering
+3294 # ITER Organization
 3358 # Central Intelligence Agency
 3380 # Princeton Plasma Physics Laboratory
 3381 # Maui High Performance Computing Center
@@ -979,6 +985,7 @@
 3558 # Main Roads Western Australia
 3562 # Sandia National Laboratories
 3572 # Texas Youth Commission
+3583 # BPP Teknologi Networks Manager
 3608 # Korea Rural Community Corporation
 3631 # Ministry of Foreign Affairs
 3632 # SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION
@@ -996,7 +1003,9 @@
 3709 # City of San Antonio
 3719 # State of Connecticut Judicial Branch
 3724 # State of Alaska
+3726 # CSC- JCALS
 3734 # Santa Clara County Office of Education
+3739 # Smart Link Project Office
 3760 # Texas Department of Agriculture
 3765 # Shared Services Canada
 3766 # Shared Services Canada
@@ -1050,7 +1059,6 @@
 3926 # Fairfax County Dept of Information Technology
 3930 # Federal Energy Regulatory Commission
 3954 # United States Department of Defense (DoD)
-3969 # Software Technology Park
 4010 # Headquarters, USAISC
 4011 # Headquarters, USAISC
 4016 # Lane County
@@ -1169,7 +1177,6 @@
 4235 # 48 Intelligence Squadron/SC, Air Intelligence Agency
 4238 # Texas Treasury
 4241 # California State Franchise Tax Board
-4244 # INFOTEC CENTRO DE INVESTIGACION E INNOVACION EN TECNOLOGIAS DE LA INFORMACION Y COMUNICACION
 4252 # United States Department of Defense (DoD)
 4254 # Headquarters, USAISC
 4273 # Dod Joint Spectrum Center
@@ -1243,7 +1250,7 @@
 4820 # Department of Communities and Justice
 4822 # National Library of Australia
 4859 # The State Information Center of P.R.China
-4881 # City of Albany Water, Gas & Light Commission
+4872 # Alberta Health Services
 4887 # Port of Corpus Christi Authority
 4888 # United States Postal Service Office of Inspector General
 4889 # United States Postal Service Office of Inspector General
@@ -2201,6 +2208,7 @@
 17713 # Ministry of Education Computer Center
 17717 # Ministry of Education Computer Center Taipei, Taiwan
 17735 # China Ministry of Science and Technology
+17781 # XINHUA NEWS AGENCY
 17787 # Pakistan Software Export Board
 17792 # Metservice
 17793 # Leisure and Cultural Services Department
@@ -2934,7 +2942,6 @@
 32675 # Jefferson Parish Sheriff's Office
 32711 # Wake County Government
 32718 # Boston Public Library
-32747 # Atlantic Lottery Corporation
 32770 # CITY OF PLEASANTON
 32815 # Government of Yukon
 32843 # CITY OF HAYWARD
@@ -5643,6 +5650,7 @@
 205693 # Driver & Vehicle Licensing Agency
 205706 # Legnica Municipal Office
 205760 # Syddjurs Kommune
+205782 # TUBITAK NATIONAL METROLOGY INSTITUTE
 205807 # Essener Systemhaus
 205846 # Hillerod Kommune
 205858 # Ministerstvo Oboroni
@@ -5937,7 +5945,6 @@
 213275 # Die Autobahn GmbH des Bundes
 213283 # Bundesrepublik Deutschland vertreten durch das BMDS
 213315 # Comune di Misterbianco
-213317 # SI D ENERGIE ET DE E-COMMUNICATION DE L AIN SIVU
 213331 # Belgian Ministry of Defence
 213345 # service administratif a comptabilite autonome charge de la gestion des cartes d identite et du registre national
 213417 # Trabzon Buyuksehir Belediyesi
@@ -5948,7 +5955,6 @@
 213680 # Ministry of Foreign Affairs
 213701 # IT Kommuner i Skane AB
 213741 # ITZBund
-213830 # Konyvtarellato Kozhasznu Nonprofit KFT
 213833 # Ministry of Interior of Bulgaria
 213853 # FGUP "GRCHC"
 213932 # Bank Of Israel
@@ -5973,8 +5979,8 @@
 214685 # SE Diia
 214686 # FMV
 214692 # Valtion tieto- ja viestintatekniikkakeskus, TUVE-palvelut
-214792 # Hamburger Hochbahn AG
 214827 # Kassenaerztliche Vereinigung Baden-Wuerttemberg
+214839 # JSC "Center for Electronic Finance"
 214846 # TARIM SIGORTALARI HAVUZ ISLETMELESI ANONIM SIRKETI
 214859 # Congresos y Turismo de Sevilla , S.A.
 214898 # Kanton Basel-Stadt
@@ -5984,12 +5990,11 @@
 214966 # Wetterskip Fryslan
 214997 # Landesamt fuer Digitalisierung Breitband und Vermessung
 215020 # Eurojust
+215040 # National Bank of the Republic of Kazakhstan
 215048 # International Atomic Energy Agency
 215053 # Diwan of H.H. the Crown Prince
-215064 # Xecuro GmbH
 215138 # Kristianstads Kommun
 215215 # Bergen kommune
-215271 # Isfahan Science & Technology Town
 215324 # Latvijas Republikas Satversmes tiesa
 215371 # TC Cumhurbaskanligi Idari Isler Baskanligi
 215418 # Executive Committee of the Vinnytsia City Council
@@ -6035,12 +6040,12 @@
 218509 # Stadt Biel/Bienne
 218603 # IKT Nordhordland Kommunalt Oppgavefellesskap
 218657 # ADM General - Administracion General de la Comunidad Autonoma de Euskadi
+218738 # Interstate Bank
 218756 # Kanton Zug
 218784 # Luxembourg House of Cybersecurity
 218916 # Fiscale Inlichtingen en Opsporingsdienst (FIOD)
 218927 # Fundacion para la Transformacion de La Rioja
 218935 # Sociale Verzekeringsbank ZBO
-219028 # HayPost CJSC
 219102 # Departement de l'Herault
 219154 # URSIV
 219256 # Kanton Zug
@@ -6049,7 +6054,6 @@
 219532 # Public Works Authority - Ashghal
 262153 # Servicio Nacional de Aduanas de Chile
 262222 # Oficina Provincial de Tecnologias de la Información (O.P.T.I.C.)
-262233 # COORDINADOR INDEPENDIENTE DEL SISTEMA ELÉCTRICO NACIONAL
 262249 # Secretaria Legal y Tecnica
 262250 # Direccion Nacional de Contrataciones Publicas
 262264 # SECRETARIA DE GOBIERNO DE AMBIENTE Y DESARROLLO SUSTENTABLE
@@ -6162,6 +6166,7 @@
 265820 # SERVICIO DE ADMINISTRACIÓN DE RENTAS
 265884 # CONSEJO NACIONAL DE INVESTIGACIONES CIENTÍFICAS Y TÉCNICAS (CONICET)
 265939 # TRIBUNAL REGIONAL DO TRABALHO DA 16A. REGIAO
+265993 # ESTADO DO MARANHAO - PROCURADORIA GERAL DA JUSTICA
 265994 # ESTADO DO MARANHAO - SEGOV
 266031 # PRESIDÊNCIA DA REPÚBLICA
 266068 # Tribunal de Justiça do Estado de Sergipe
@@ -6430,7 +6435,6 @@
 274681 # MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO
 274712 # Prefeitura Municipal de Santa Maria
 274792 # Goias MP Procuradoria Geral de Justiça
-274855 # SEDAPAR S.A.
 274914 # DEPARTAMENTO DEL ARAUCA
 274926 # DEPARTAMENTO DE LA GUAJIRA
 275096 # MUNICIPIO DE ARAUQUITA
@@ -6460,7 +6464,6 @@
 327974 # Authorite de Regulation des Telecommunications/TIC de Cote d'Ivoire-ARTCI
 328006 # Ekurhuleni Metropolitan Municipality
 328017 # TANZANIA COMMUNICATIONS REGULATORY AUTHORITY  (TZCERT)
-328018 # National Housing Corporation
 328048 # Office National De Poste(La Poste Tunisienne)
 328089 # Kenya Revenue Authority
 328102 # Uganda Communications Commission
@@ -6503,7 +6506,6 @@
 328620 # Guichet Unique du Commerce Extérieur De Côte d'Ivoire
 328635 # Agence Ivoirienne de Gestion des Frequences radioelectriques (AIGF)
 328665 # Zambia Revenue Authority
-328666 # CAMPASS PLC
 328676 # Zanzibar Information Communication Technology Infrastructure Agency (ZICTIA)
 328690 # Royal Science and Technology Park
 328702 # Agence pour le Developpement du Numérique
@@ -6519,7 +6521,6 @@
 328930 # The National Examinations Council of Tanzania
 328956 # MINISTERE DES FINANCES ET DU BUDGET
 328960 # Ministry of Foreign Affairs African Cooperation and Moroccan Expatriates
-328996 # Botswana Postal Services Limited
 329072 # MNDPT
 329133 # East London Industrial Development Zone SOC LTD
 329189 # Rwanda Development Board(RDB)
@@ -6537,10 +6538,8 @@
 329423 # Centre d'informatique et de recherche de l'armée et de la sécurité (CIRAS)
 329428 # Agence des Technologies de lnformation et de la Communication (AGETIC)
 329432 # PORT AUTONOME DE KRIBI
-329440 # OFFICE NATIONAL DE L'EAU ET DE L'ASSAINISSEMENT - ONEA -
 329442 # L'Agence Nationale de Réglementation des Télécommunications (ANRT)
 329450 # Tanzania Commission for Science and Technology
-329476 # TRADE MODERNISATION PROJECT LIMITED
 329517 # LA DIRECTION GENERALE DES DOUANES
 329522 # South African National Space Agency (SANSA)
 329526 # AUTORITE DE REGULATION DE LA POSTE ET DES TELECOMMUNICATIONS DU CONGO
@@ -6557,7 +6556,6 @@
 329681 # Ministry of Information Communications Science Technology and Innovation
 329683 # Autorité de Régulation des Communications Electroniques et des Postes (ARCEP)
 329694 # Uganda Registration Services Bureau
-329726 # Comitè d'Organisation des Jeux Olympiques de la Jeunesse Dakar 2026
 329751 # National Cybersecurity Coordination Centre
 329824 # Caisse Nationale de Prévoyance Sociale
 329836 # Autorité Malienne de Regulation des Télécommincations/TIC et Postes (AMRTP)
@@ -6649,6 +6647,7 @@
 394516 # County of Napa MIS
 394534 # City of Chicago
 394547 # San Francisco Bay Area Rapid Transit District
+394549 # GEMA/HS
 394567 # Corporation of the County of Simcoe
 394576 # Miami International Airport
 394578 # State of California, Department of State Hospitals
@@ -6691,7 +6690,6 @@
 395215 # San Joaquin County
 395226 # Sacramento County Office of Education
 395272 # City of Montreal
-395285 # TVW
 395290 # Port of Portland
 395296 # MSFA
 395302 # Adams County, Colorado
@@ -6709,7 +6707,6 @@
 395474 # City of Plano, Texas
 395490 # County of Lake
 395545 # Graham County
-395604 # City of Cortez
 395612 # Montgomery County Commission
 395614 # City of Lansing
 395627 # City of Montgomery
@@ -6760,11 +6757,13 @@
 396322 # Peace Corps
 396339 # City of Tustin
 396369 # City of Lubbock
+396380 # ACCESS SERVICES
 396389 # Omaha Airport Authority
 396400 # City of Olathe
 396408 # City of Greensboro, NC
 396416 # The Government of Saint Kitts and Nevis
 396439 # Hillsborough County Aviation Authority
+396452 # Loudoun Water
 396459 # County of Venango
 396460 # San Francisco Bay Area Rapid Transit District
 396467 # CCAP
@@ -6805,7 +6804,6 @@
 397421 # Societe de l'Assurance Automobile du Quebec
 397430 # County of Kane
 397432 # City of Fort Worth
-397434 # Conference of State Bank Supervisors, Inc.
 397438 # Village of West Jefferson
 397447 # ARANSAS COUNTY
 397450 # City of Fairfield
@@ -6841,6 +6839,7 @@
 397830 # City of Glendale
 397835 # Glendale Water and Power
 397871 # City Of Detroit
+397883 # City of Hilliard
 397885 # Tuscaloosa County Commisssion
 397908 # Alabama Department of Transportation
 397922 # Government of Prince Edward Island
@@ -6926,6 +6925,7 @@
 398637 # Legislative Council Service
 398665 # COUNTY OF SAN BERNARDINO
 398707 # Pueblo de Cochiti
+398720 # Wapole Island First Nation
 398723 # The Government of Antigua and Barbuda
 398740 # Worker's Compensation Board Alberta
 398744 # Worker's Compensation Board Alberta
@@ -6941,7 +6941,6 @@
 398897 # Henderson County, NC
 398901 # Government of Saint Vincent and the Grenadines - Information Technology Services Division
 398905 # Ville de Gatineau
-398909 # Tsuut'ina Nation
 398919 # Hillsborough County Board of Commissioners
 398923 # MainePERS
 398936 # Surface Transportation Board
@@ -7040,7 +7039,6 @@
 400436 # Kentucky Communications Network Authority (KCNA)
 400448 # Town of Castle Rock
 400461 # City of Midland
-400466 # County Commissioners Association of Pennsylvania
 400477 # Alaska Court System
 400487 # Toronto Public Library Board
 400512 # City of Opelika
@@ -7086,6 +7084,7 @@
 401244 # Medina County
 401253 # City of Gulfport
 401259 # Winnebago Tribe of Nebraska
+401269 # Greenville Water
 401271 # Wisconsin Department of Justice
 401317 # Boulder Public Library District
 401324 # Martin County Texas
