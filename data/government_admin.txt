@@ -1820,7 +1820,6 @@
 6720 # Magistrat der Stadt Wien, Magistratsabteilung 01
 6733 # Bundesinstitut fuer Arzneimittel und Medizinprodukte (BfArM)
 6769 # Kertinis valstybes telekomunikaciju centras
-6780 # Swedavia AB
 6829 # Vestland Fylkeskommune
 6882 # Regione Toscana
 6883 # Parlamentsdirektion
@@ -1842,8 +1841,8 @@
 7306 # Asian Development Bank
 7391 # Navy Network Information Center (NNIC)
 7417 # Ministry of Economy
-7444 # Systel S.A.R.L.
 7465 # PROCERGS - Cia de Processamento de Dados do RGS
+7466 # Federal Reserve Bank
 7471 # City of Darebin
 7547 # The East China regional network of CEInet
 7548 # The hainan regional network of CEInet
@@ -1856,6 +1855,7 @@
 7635 # Townsville City Council
 7637 # State Library Of Victoria
 7665 # Okayama Prefectural Government
+7692 # China Engineering Technology Informations Networks
 7764 # National Oceanic and Atmospheric Administration
 7773 # South Dakota State Government
 7818 # Town of Queen Creek
@@ -1865,6 +1865,7 @@
 7872 # United States Antarctic Program
 7887 # Cuyahoga County Public Library
 7946 # Metropolitan Government of Nashville and Davidson County Tennessee
+7972 # The Gauteng Provincial Government[GPG.gov.za]
 8076 # Department of Housing and Urban Development
 8103 # Florida Department of Management Services - Division of Telecommunications
 8140 # Instituto Federal Electoral
@@ -1900,6 +1901,7 @@
 9383 # Department of Employment and Workplace Relations
 9401 # National Library of China
 9402 # State Information Center
+9403 # Institute of Scientific and Technical Information of China
 9413 # Shoalhaven City Council
 9424 # Qld Dept Local Govt and Planning
 9487 # Korea Technology Finance Corporation
@@ -1965,11 +1967,11 @@
 10581 # Thomson Municipal
 10616 # National Oceanic and Atmospheric Administration
 10622 # National Institute of Environmental Health Sciences (NIEHS)
-10635 # GTE Law Enforcement Services
 10670 # COMPANHIA DE TECNOLOGIA DA INFORMAÇÃO ESTADO MG
 10671 # Comision Nacional de Actividades Espaciales
 10702 # Idaho National Laboratory
 10754 # Federal Reserve Board
+10824 # BANQUE DE LA REPUBLIQUE D'HAITI
 10840 # California Department of Technology
 10851 # St Johns County BOCC
 10871 # National Oceanic and Atmospheric Administration
@@ -1995,7 +1997,6 @@
 11493 # Hillsborough County Sheriff's Office
 11543 # NYS BOARD OF ELECTIONS
 11577 # Vermont Agency of Digital Services
-11592 # FUNDACAO DE AMPARO A PESQUISA DO ESTADO DE ALAGOAS
 11622 # Orland Fire Protection District
 11663 # State of Utah
 11678 # U.S. Department of Energy
@@ -2045,6 +2046,7 @@
 12891 # Genel Kurmay Baskanligi
 12991 # Amt der Ooe. Landesregierung
 13011 # RA Monitorul Oficial
+13027 # Ukrainian National News Agency UKRINFORM
 13029 # Budget Institution of Chuvash Republic "Center of Information Technologies" of the Ministry of Digital Development, Information policy and Mass Communication of Chuvash Republic
 13042 # Oesterreichische Nationalbank
 13128 # IT-Dienstleistungszentrum Berlin
@@ -2065,13 +2067,11 @@
 13606 # City of Leander, Texas
 13611 # U.S. Center For Disease Control and Prevention
 13648 # Virginia State Lottery Department
-13705 # City of Colquitt
 13708 # Navy Network Information Center (NNIC)
 13731 # Oneida Nation
 13784 # Air Force Systems Networking
 13788 # US Courts
 13829 # Pima County
-13874 # Núcleo de Inf. e Coord. do Ponto BR - NIC.BR
 13918 # City of Tucson
 13923 # Ontario Pension Board
 13940 # San Joaquin County Office of Education
@@ -2101,7 +2101,6 @@
 14432 # NTRC-Grenada
 14456 # Peterborough Utilities Commission
 14470 # CITY OF FALLS CHURCH
-14546 # Midwestern Intermediate Unit IV
 14583 # Virginia Information Technologies Agency (VITA)
 14596 # DC-Net
 14621 # National Park Service
@@ -2126,6 +2125,7 @@
 15029 # U.S. Department of Health & Human Services
 15049 # Tompkins County
 15052 # CITY OF BURNABY
+15061 # Insurance Corporation of British Columbia
 15099 # County of Monroe
 15110 # Hillsborough County -  Clerk of Circuit Court
 15124 # Town of Ridgefield
@@ -2206,7 +2206,6 @@
 17663 # KAINGA ORA HOMES AND COMMUNITIES
 17706 # Airport Authority Hong Kong
 17713 # Ministry of Education Computer Center
-17717 # Ministry of Education Computer Center Taipei, Taiwan
 17735 # China Ministry of Science and Technology
 17781 # XINHUA NEWS AGENCY
 17787 # Pakistan Software Export Board
@@ -2218,6 +2217,7 @@
 17844 # National Pension Service
 17845 # Gyeonggi Technopark
 17847 # Financial Supervisory Service
+17851 # KPETRO
 17865 # Supreme Court of Korea
 17869 # Supreme Court of Korea
 17874 # National Pension Corporation
@@ -3017,6 +3017,7 @@
 35135 # Bank of Lithuania
 35160 # Communications and Media Commission (CMC)
 35175 # Oulun kaupunki
+35225 # Hrvatske ceste
 35264 # Gobierno de Cantabria
 35338 # Ministry of Interior
 35340 # State Organization "Deposit Guarantee Fund Of Physical Persons"
@@ -5245,6 +5246,7 @@
 153693 # Kepolisian Daerah Jawa Tengah
 153715 # General Department of Public Financial Management Information Technology
 153760 # City of Rockingham
+153769 # RSUD Pandan Arang Boyolali
 153807 # Dinas Komunikasi, Informatika, Statistik Dan Persandian Kabupaten Balangan
 153843 # Lembaga Ketahanan Nasional
 153864 # National Social Security Fund
@@ -5422,6 +5424,7 @@
 200145 # Aarhus Kommune
 200188 # Krajowy Instytut Mediow
 200189 # Banca Nationala a Moldovei
+200244 # Centralny Osrodek Informatyki
 200265 # National Power Company "Ukrenergo"
 200294 # State Autonomous Institution of the Republic of Dagestan "Information Technology Center"
 200340 # Gbuz Sk "Meditsinskiy Informatsionno-Analiticheskiy Tsentr"
@@ -5491,6 +5494,7 @@
 201680 # Ministry of Communication and Information Technology - Qatar
 201688 # Bilgi Teknolojileri ve iletisim Kurumu
 201720 # IT-Forsyningen I/S
+201753 # Wojewodzkie Pogotowie Ratunkowe w Katowicach
 201762 # Royal Borough of Kingston Council
 201780 # State Enterprise Information Court Systems
 201816 # Region Kalmar Lan
@@ -5631,7 +5635,6 @@
 205066 # Ministry of Telecommunication & Digital Economy
 205078 # VA SYD
 205101 # STAVANGER KOMMUNE
-205139 # Lepida S.c.p.A.
 205155 # Republican Unitary Enterprise "National Centre of Electronic Services"
 205195 # EFSA - European Food Safety Authority
 205250 # Turun Kaupunki
@@ -5650,7 +5653,6 @@
 205693 # Driver & Vehicle Licensing Agency
 205706 # Legnica Municipal Office
 205760 # Syddjurs Kommune
-205782 # TUBITAK NATIONAL METROLOGY INSTITUTE
 205807 # Essener Systemhaus
 205846 # Hillerod Kommune
 205858 # Ministerstvo Oboroni
@@ -6349,7 +6351,7 @@
 272309 # FONDO DE GARANTIA Y FOMENTO PARA LA AGRICULTURA, GANADERIA Y AVICULTURA
 272310 # COMISION NACIONAL PARA LA MEJORA CONTINUA DE LA EDUCACION
 272317 # INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO
-272318 # SECRETARIA DE EDUCACION PUBLICA ORGANO ADMINISTRATIVO DESCONCENTRADO COORDINACION NACIONAL DE BECAS PARA EL BIENESTAR BENITO JUAREZ
+272318 # BECAS BIENESTAR COORDINACION NACIONAL
 272319 # SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA SERVICIO DE PROTECCION FEDERAL
 272320 # SECRETARIA DE LA DEFENSA NACIONAL
 272321 # Sociedad Hipotecaria Federal, S.N.C.
@@ -6665,7 +6667,6 @@
 394796 # City of Midlothian
 394798 # Chicago Park District
 394812 # Decatur County E911 Board
-394813 # Karuk Tribe
 394817 # The Salvation Army
 394819 # NNSA Office Of Secure Transportation
 394850 # City of Cape Coral
@@ -6763,7 +6764,6 @@
 396408 # City of Greensboro, NC
 396416 # The Government of Saint Kitts and Nevis
 396439 # Hillsborough County Aviation Authority
-396452 # Loudoun Water
 396459 # County of Venango
 396460 # San Francisco Bay Area Rapid Transit District
 396467 # CCAP
@@ -6805,6 +6805,7 @@
 397430 # County of Kane
 397432 # City of Fort Worth
 397438 # Village of West Jefferson
+397443 # Lower Colorado River Authority
 397447 # ARANSAS COUNTY
 397450 # City of Fairfield
 397452 # Town of Andover MA
@@ -7069,6 +7070,7 @@
 401030 # The Corporation of the City of Markham
 401045 # Knox County Government
 401047 # Lyndon Township
+401085 # Lower Colorado River Authority
 401114 # Columbia County
 401121 # Hennepin County
 401151 # Marion County
@@ -7084,7 +7086,6 @@
 401244 # Medina County
 401253 # City of Gulfport
 401259 # Winnebago Tribe of Nebraska
-401269 # Greenville Water
 401271 # Wisconsin Department of Justice
 401317 # Boulder Public Library District
 401324 # Martin County Texas
@@ -7093,7 +7094,6 @@
 401475 # CIGIE
 401492 # Winding Rivers Library System
 401504 # City of Long Beach
-401596 # Texas Association of Counties
 401606 # Colorado Department of Transportation
 401627 # County of Powhatan
 401638 # City of Bathurst

@@ -785,6 +785,7 @@
 3275 # CINECA CONSORZIO INTERUNIVERSITARIO
 3277 # Yury Gugel
 3314 # HUN-REN Wigner Research Centre for Physics
+3316 # Join-stock company "Internet Exchange"MSK-IX"
 3317 # Universiteit van Amsterdam
 3319 # User Association of Ukrainian Research and Academic Network URAN
 3323 # National Technical University of Athens
@@ -1032,7 +1033,6 @@
 6199 # Cooper Union
 6200 # University of Illinois Chicago
 6219 # University of New Brunswick
-6240 # Chilenet Ltda.
 6251 # UCLA Physical Sciences Division
 6262 # Commonwealth Scientific and Industrial
 6342 # Instituto Tecnológico y de Estudios Superiores de Monterrey
@@ -1077,6 +1077,7 @@
 7085 # ISI
 7125 # Universidad de Monterrey
 7150 # Commonwealth University of Pennsylvania
+7159 # New Trier Technology Cooperative
 7173 # Instituto Nacional de Astrofisica, Optica y Electronica
 7184 # Universidad Veracruzana
 7202 # Florida A & M University
@@ -1086,7 +1087,6 @@
 7276 # University of Houston
 7301 # National Academy of Sciences
 7316 # North East Technologies
-7318 # Focalink
 7325 # UNIVERSIDAD AUTONOMA DE TAMAULIPAS
 7326 # Northwestern University
 7328 # The Children's Hospital of Philadelphia
@@ -1152,7 +1152,6 @@
 8267 # Academic Computer Centre CYFRONET AGH
 8278 # Technical University of Crete
 8286 # Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Akademickie Centrum Informatyki
-8308 # NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY
 8323 # Academic Computer Centre CYFRONET AGH
 8324 # South Ural State University
 8326 # Politechnika Bydgoska im. Jana i Jedrzeja Sniadeckich
@@ -1234,7 +1233,6 @@
 9323 # DONGGUK University
 9355 # National Institute of Information and Communications Technology
 9367 # Institute of Science Tokyo
-9403 # Institute of Scientific and Technical Information of China
 9404 # NETSLAND Center
 9405 # Test platform Service Center
 9406 # NSFC High Speed Testbed
@@ -1254,7 +1252,6 @@
 9486 # King Mongkut's Institute of Technology Ladkrabang
 9488 # Seoul National University
 9489 # Korea Aerospace Research Institute
-9504 # Darkness Reigns (Holding) B.V.
 9517 # Brisbane Catholic Education
 9521 # Korea Automotive Technology Institute
 9523 # Mokwon University
@@ -1281,7 +1278,6 @@
 9708 # Pukyong National University
 9711 # Kyonggi provin educational information research institute
 9713 # Victorian Tertiary Admissions Centre
-9743 # Nippon EDUIX
 9753 # Dong-A Universirty
 9754 # CHOSUN UNIVERSITY
 9769 # Sejong University
@@ -1385,6 +1381,7 @@
 10875 # FUNDACAO DE APOIO DA UNIVERSIDADE FEDERAL DO
 10881 # FUNPAR - Fundacao da UFPR para o DCTC
 10886 # University of Maryland
+10900 # Educational Network Provider
 10920 # John Paul the Great Catholic University
 10952 # East Carolina University
 10955 # WILLIAM PATERSON UNIVERSITY
@@ -1408,6 +1405,7 @@
 11131 # University of Maryland Baltimore County (UMBC)
 11132 # ARKANSAS SCHOOL FOR MATHEMATICS, SCIENCES & THE ARTS
 11136 # Instituto Tecnológico y de Estudios Superiores de Monterrey
+11162 # Los Nettos
 11164 # Internet2
 11200 # Regis University
 11204 # Kings Park Central School District
@@ -1454,6 +1452,7 @@
 11558 # TUSCARORA INTERMEDIATE UNIT
 11570 # Eastern New Mexico University
 11576 # Thunderbird
+11592 # FUNDACAO DE AMPARO A PESQUISA DO ESTADO DE ALAGOAS
 11602 # South Dakota School of Mines & Technology
 11607 # South Dakota State University
 11628 # Ontario Institute for Cancer Research
@@ -1583,6 +1582,7 @@
 13838 # Emerson College
 13862 # North Carolina State University
 13864 # Commission scolaire des Patriotes
+13873 # Kaplan Educational Centers
 13881 # California Institute of Integral Studies
 13930 # The Children's Mercy Hospital
 13939 # Southwest Texas Junior College
@@ -1634,6 +1634,7 @@
 14513 # Des Moines Area Community College
 14518 # Sanford Burnham Prebys Medical Discovery Institute
 14529 # Saint Joseph's University
+14546 # Midwestern Intermediate Unit IV
 14550 # Middlebury College
 14553 # FACULDADES CATOLICAS
 14581 # Oakland University
@@ -1652,6 +1653,7 @@
 14767 # 'Iolani School
 14773 # Lancaster Lebanon Intermediate Unit 13
 14801 # Hawaii Pacific University
+14819 # American College of Cardiology
 14834 # University of Illinois at Springfield
 14845 # Universidad Nacional del Sur
 14859 # CENTRAL ARIZONA COLLEGE
@@ -1660,6 +1662,7 @@
 14940 # LIGO Livingston Observatory
 14983 # Law School Admission Council
 15017 # Malverne Union Free School District
+15046 # Syracuse University
 15116 # Pittsburg State University
 15118 # Southern Illinois University - School of Medicine
 15119 # Southern Illinois University Carbondale
@@ -1729,6 +1732,7 @@
 16489 # Webster University
 16496 # Colorado State University
 16498 # LaSalle University
+16499 # Los Nettos
 16519 # University of Colorado Denver
 16549 # Papillion La Vista Community Schools
 16573 # Santa Monica Community College District
@@ -1818,10 +1822,10 @@
 17711 # National Dong Hwa University
 17712 # National Chung Cheng University
 17716 # National Taiwan University
+17717 # Ministry of Education Computer Center Taipei, Taiwan
 17721 # International Rice Research Institute,
 17733 # Office of Communications & IT
 17764 # Hong Kong Metropolitan University
-17821 # ASN for APNICTRAINING LAB ISP
 17827 # Sukhothai Thammathirat Open University
 17843 # Sahmyook University
 17856 # Konyang University
@@ -3479,6 +3483,7 @@
 52636 # CESB-Centro de Educacao Superior de Brasilia LTDA
 52703 # Fundação São Paulo
 52728 # CESBOM-CENTRO DE ENSINO SUPERIOR DE BOM DESPACHO
+52750 # Fundação Centros de Ref. em Tecnologias Inovadoras
 52834 # FERJ - Fundação Educacional Regional Jaraguaense
 52853 # UFLA - UNIVERSIDADE FEDERAL DE LAVRAS
 52888 # UNIVERSIDADE FEDERAL DE SAO CARLOS
@@ -6201,6 +6206,7 @@
 205656 # User Association of Ukrainian Research and Academic Network URAN
 205667 # JSC Narxoz University
 205669 # Association ResEl
+205782 # TUBITAK NATIONAL METROLOGY INSTITUTE
 205802 # Zentrum fuer Sonnenenergie- und Wasserstoff-Forschung Baden Wuerttemberg
 205833 # Al-mustafa International University
 205970 # openbgpd
