@@ -1948,7 +1948,6 @@
 10115 # Australian Taxation OAffice
 10161 # QIA
 10165 # KOREA CUSTOMS SERVICE
-10166 # Korea Water Resources Corporation
 10170 # The Bank of Korea
 10176 # Daejon Metropolitan Office of Education
 10183 # Korea Culture Information Service Agency
@@ -2046,7 +2045,6 @@
 12891 # Genel Kurmay Baskanligi
 12991 # Amt der Ooe. Landesregierung
 13011 # RA Monitorul Oficial
-13027 # Ukrainian National News Agency UKRINFORM
 13029 # Budget Institution of Chuvash Republic "Center of Information Technologies" of the Ministry of Digital Development, Information policy and Mass Communication of Chuvash Republic
 13042 # Oesterreichische Nationalbank
 13128 # IT-Dienstleistungszentrum Berlin
@@ -2238,6 +2236,7 @@
 18333 # at(Korea Argo-Fisheries   Food Trade Corporation)
 18402 # NATIONAL LIBRARY BOARD
 18409 # Bank of Thailand, Bangkok, Thailand
+18418 # Taiwan IPv6 Development Program.
 18431 # Department of Foreign Affairs and Trade
 18472 # Canadian Museum for Human Rights
 18482 # City of Raleigh
@@ -2303,6 +2302,7 @@
 19902 # Department of Administrative Services
 19904 # City of Longview
 19985 # California Department of Insurance
+19992 # Caloptima
 20010 # INTERNATIONAL DEVELOPMENT RESEARCH CENTRE
 20033 # National Oceanic and Atmospheric Administration
 20047 # City of Virginia Beach, Virginia
@@ -2363,6 +2363,7 @@
 21617 # National Archives and Records Administration
 21631 # Colorado Housing and Finance Authority
 21633 # U.S. Department of the Interior
+21640 # Shared Services Canada
 21669 # New Jersey State Library
 21692 # SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO
 21694 # Fresno County Office of Education
@@ -2419,7 +2420,6 @@
 22735 # Government of the Republic of Namibia
 22757 # City of Akron
 22767 # National Aeronautics and Space Administration
-22797 # THE ENERGY AUTHORITY
 22825 # Ramapo Catskill Library System
 22828 # United States Food and Drug Administration
 22902 # United States Department of Defense (DoD)
@@ -2481,12 +2481,14 @@
 24035 # Ministry of Foreign Affairs of Vietnam - MOFA
 24066 # Vietnam Internet Network Information Center
 24089 # Vietnam Internet Network Information Center
+24136 # China Internet Network Information Center
 24151 # China Internet Network Infomation Center
 24175 # Department of Scientific Information, Statistics, and Evaluation
 24184 # Maldives Digital Service, Male', Maldives
 24227 # Australian Defence Organisation
 24230 # Australian Defence Organisation
 24318 # Ministry of Education
+24340 # Optus Customer Network
 24393 # The Secretariat of House of the Representive
 24394 # DEPARTMENT OF THE PREMIER AND CABINET
 24406 # China Internet Network Infomation Center
@@ -2499,29 +2501,20 @@
 24595 # Belastingdienst
 24675 # Irish Government
 24736 # Ministry of Communications and Information Technology
-24737 # Islamic Republic of Iran Post PJSC
-24741 # Islamic Republic of Iran Post PJSC
 24777 # Preparatory Commission for the Comprehensive Nuclear-Test-Ban Treaty Organization
-24779 # Islamic Republic of Iran Post PJSC
 24825 # Lietuvos Respublikos Uzsienio reikalu ministerija
 24845 # Landeshauptstadt Muenchen, it@M
 24869 # Presidenza del Consiglio dei Ministri
+24878 # Bibliotheca Alexandrina
 24882 # State enterprise "National Information Systems"
 24987 # AFMIC
-24988 # Islamic Republic of Iran Post PJSC
 25016 # Utenriksdepartementet
-25017 # Slovenski drzavni holding, d.d. (SDH, d.d.)
-25020 # Slovenski drzavni holding, d.d. (SDH, d.d.)
 25021 # Etat de Fribourg
 25060 # Instituto Nacional de Estatistica, I.P.
 25094 # Centre des technologies de l'information de l'Etat
-25202 # Islamic Republic of Iran Post PJSC
-25207 # Islamic Republic of Iran Post PJSC
 25231 # State Budget Enterprise of Novosibirsk region "Novosibirsk region center of information technologies"
 25237 # ISRAEL PORTS DEVELOPMENT and ASSETS COMPANY LTD
-25239 # Islamic Republic of Iran Post PJSC
 25241 # Information Centre of the Ministry of the Interior
-25243 # Islamic Republic of Iran Post PJSC
 25278 # Autoritatea pentru Digitalizarea Romaniei
 25285 # Boletin Oficial del Estado
 25319 # Information Technology and Cyber Security Service
@@ -2747,6 +2740,7 @@
 27629 # National Oceanic and Atmospheric Administration
 27673 # Instituto Nacional de Estadistica Geografia e Info
 27674 # SERVICIO METEOROLOGICO NACIONAL
+27741 # Superintendencia de Valores y Seguros
 27780 # Aeropuertos y Servicios Auxiliares
 27782 # Electricidad de Caracas
 27807 # Fundación Centro Nacional de Innovación Tecnológica (CENIT)
@@ -2755,7 +2749,6 @@
 27834 # Infomed
 27835 # Ministerio de Educacion Superior
 27894 # PODER JUDICIAL DE MENDOZA
-27909 # Correos Chile
 27938 # Ministerio de Obras Públicas
 27946 # Dirección General del Territorio Marítimo
 27949 # ANSES - Administración Nacional de la Seguridad Social
@@ -2867,7 +2860,7 @@
 30659 # Orange County Comptroller
 30668 # Madison County New York
 30687 # National Weather Service Southern Region Headquarters
-30717 # Greer CPW
+30696 # Texas Education Agency
 30754 # Eduskunta
 30761 # Interpol
 30853 # Main Radio Meteorological Centre (MRMC)
@@ -2913,6 +2906,7 @@
 31904 # Northern Water
 31951 # NASA Deep Space Network (DSN)
 32027 # Port of Seattle
+32055 # National Telecommunications Regulatory Commission
 32099 # New York State Office of the Attorney General
 32102 # Massachusetts Convention Center Authority
 32143 # The Village of Niles
@@ -2979,6 +2973,7 @@
 33642 # Nlets
 33738 # United States Holocaust Memorial Museum
 33773 # NIC.MW
+33782 # Bibliotheca Alexandrina
 33789 # Ministry of Communications and Information Technology
 33831 # Royal Hashemite Court
 33845 # Swiss Federation represented by FOITT
@@ -3027,6 +3022,7 @@
 35482 # Region Auvergne-Rhone-Alpes
 35503 # Ministry of Education Youth and Science
 35506 # KOINONIA TIS PLIROFORIAS MONOPROSOPI A.E.
+35649 # National Anti-Corruption Bureau of Ukraine
 35668 # Municipal Unitary Enterprise "Information Technologies Center Minsk City Executive Committee"
 35677 # Deutsche Bundesbank
 35679 # Stadtverwaltung Offenbach
@@ -3042,7 +3038,6 @@
 35958 # MCCARRAN INTERNATIONAL AIRPORT
 35960 # City of Beverly Hills
 35963 # Greenville-Spartanburg Airport Commission
-35965 # Electrical District No.3 of Pinal County
 35973 # Clark County Water Reclamation District
 36045 # City of Kansas City Missouri
 36081 # The Governor's Office of Information Technology
@@ -3076,7 +3071,6 @@
 36740 # Volusia County Clerk of the Courts
 36750 # City of Mississauga
 36757 # Department of State Office of Inspector General
-36784 # SOCRATES
 36809 # City of Coral Gables
 36844 # San Antonio Water System
 36855 # Louisiana Department of Insurance
@@ -3140,6 +3134,7 @@
 38128 # Gyeonggi Hosing Urban Development Corporation
 38157 # Tentara Nasional Indonesia Angkatan Udara (TNI-AU)
 38189 # Parliamentary Services
+38214 # Optus Customer Network
 38228 # Ministry Of Defence, Thailand
 38236 # Gosford City Council
 38287 # Cenitex
@@ -3188,7 +3183,6 @@
 38536 # Software Technology Parks of India,
 38574 # LCSD, HKSARG
 38603 # LCSD, HKSARG
-38672 # KOREA HOUSING MANAGEMENT
 38682 # National Institute of Environmental Research
 38683 # National Electoin Commission
 38692 # Jeonbuk State office of Education Future Education Research Institute
@@ -3282,6 +3276,7 @@
 40795 # County of Lake
 40814 # City of Regina
 40821 # City of Port Moody
+40832 # Union Township Ohio
 40863 # Bossier Parish Police Jury
 40876 # City of Largo
 40879 # Incorporated County of Los Alamos
@@ -3289,6 +3284,7 @@
 40959 # City and County of Denver -  Denver International Airport
 40973 # Junta de Comunidades de Castilla-La Mancha
 41029 # State Historical Museum
+41040 # civillent GmbH
 41072 # Fabrica Nacional de Moneda y Timbre
 41094 # Provincia di Terni
 41118 # Private institution "SCC of Rosatom"
@@ -3304,7 +3300,6 @@
 41312 # CAPITAL CITY OF WARSAW
 41325 # REGIONE MARCHE
 41336 # Financijska agencija
-41361 # Joint Stock Company Goznak
 41373 # NATIONAL HEALTH SERVICE
 41376 # Jurmalas pilsetas dome
 41385 # KONIN-MIASTO NA PRAWACH POWIATU
@@ -3334,14 +3329,12 @@
 42092 # Narodowy Fundusz Zdrowia
 42121 # The Federal Guard Service of the Russian Federation
 42142 # Agentia Nationala pentru Protectia Mediului
-42143 # Iran Airports & Air Navigation Company (Private Joint Stock)
 42164 # State Service of Ukraine for Emergencies
 42165 # European Commission - Directorate General - Joint Research Centre
 42186 # Kancelarija za informacione tehnologije i elektronsku upravu
 42191 # State Fund Agriculture
 42207 # Agencija za komunikacijska omrezja in storitve republike Slovenije
 42211 # Ministerio de Defensa
-42241 # Safety Capital, S.L
 42251 # Lindesbergs Kommun
 42287 # KKTC Merkez Bankasi
 42307 # Sveriges Meteorologiska och Hydrologiska Institut
@@ -3401,7 +3394,6 @@
 43985 # Wojewodztwa Slaskiego - Urzad Marszalkowski Wojewodztwa Slaskiego
 43988 # Agenzia per L'Italia Digitale
 44008 # Royal Borough of Kensington and Chelsea
-44025 # KazNIC Organization
 44201 # Bulgarian National Bank
 44280 # Diputacio de Girona
 44328 # Region Syddanmark
@@ -3430,16 +3422,17 @@
 45074 # Data Management Centre National Bureau of Statistics of China
 45077 # China science and technology museum
 45078 # Shaanxi Broadcast&Television Monitoring Center
+45094 # 53A Xibianmennei Ave, Xuanwu Distract, Beijing, China , BJ
 45128 # Australian Nuclear Science and Technology Organisation,
 45160 # Lotteries Commission of Western Australia
 45175 # Medicare Australia Cross Site AS
+45191 # Ecans Corporation Christchurch ASN
 45229 # United Nation - Property Management Sub-unit, Thailand
+45239 # Departemen Luar Negeri Indonesia
 45292 # Lembaga Ilmu Pengetahuan Indonesia - LIPI
-45311 # Indonesia Network Information Center
 45313 # Dinas Perhubungan,komunikasi, informasi dan Telematika -NAD
 45316 # Kantor Komunikasi Dan Informatika Kota Bogor
 45320 # Departemen Komunikasi dan Informasi Republik Indonesia
-45322 # Indonesia Network Information Center
 45353 # NITC: IT Agency of Government of Nepal
 45377 # Jeju Special Self Governing Provincial office of Education
 45381 # Seoul Housing Communities Corporation
@@ -3461,17 +3454,15 @@
 45537 # C/o Cs Loxinfo Public Company Limited
 45554 # Vietnam Internet network information center (VNNIC)
 45596 # Centre For Railway Information Systems
+45623 # Optus Customer Network
 45657 # NSW Rural Fire Service
 45692 # Department of Customer Service
 45696 # Pusat Pelaporan dan Analisis Transaksi Keuangan
 45703 # Badan Koordinasi Penanaman Modal (BKPM)
-45704 # Indonesia Network Information Center
 45708 # Pemerintah Kota Surabaya
 45712 # Departemen Luar Negeri Republik Indonesia
 45715 # PUSDATIN KEMHAN RI
-45717 # Indonesia Network Information Center
 45720 # Lembaga Pengelola Dana Bergulir
-45728 # Indonesia Network Information Center
 45732 # Pusat Sistem Informasi dan Teknologi Keuangan ( Pusintek )
 45752 # Provincial waterworks authority
 45770 # Bagian Administrasi Pembangunan Pemerintah Kota Surabaya
@@ -3494,8 +3485,6 @@
 46027 # Direktorat Jenderal Pos dan Telekomunikasi (Dirjen Postel)
 46034 # Departemen Kesehatan
 46039 # Badan Pengawas Pasar Modal dan Lembaga Keuangan
-46040 # Indonesia Network Information Center
-46043 # Indonesia Network Information Center
 46070 # State Library of Victoria
 46087 # U.S. Department of Housing and Urban Development - Office of Inspector General
 46093 # Palm Beach County
@@ -3624,6 +3613,7 @@
 49272 # Trafikverket
 49278 # IKT-KAPASITETER
 49324 # Nottingham City Council
+49366 # Kassenaerztliche Bundesvereinigung
 49369 # Staff Governor and Government of the Orenburg region
 49384 # ADMINISTRATIA ROMANA A SERVICIILOR DE TRAFIC AERIAN ROMATSA RA.
 49450 # Federal State Budget Institution NATIONAL MEDICAL RESEARCH CENTER FOR OBSTETRICS, GYNECOLOGY AND PERINATOLOGY named after academician V. I. Kulakov of the Ministry of Healthcare of the Russian Federation
@@ -3656,6 +3646,7 @@
 50290 # Valtion tieto - Ja viestintatekniikkakeskus Valtori
 50303 # Ternopil Municipal Public Organization "Ternopil Education Communication Center"
 50355 # Ministerstwo Spraw Wewnetrznych
+50430 # Interstate Bank
 50451 # Ministry of Digital Development and Communications of the Novosibirsk Region
 50460 # Iranian Blood Transfusion Organization (IBTO)
 50501 # HELLENIC CADASTRE
@@ -3810,7 +3801,6 @@
 54371 # City of Roseville - Minnesota
 54385 # City of Tolleson
 54413 # General Services Administration
-54422 # Riverside Center for Innovation
 54439 # Montgomery County Government, Maryland
 54451 # Fairfax Water
 54469 # City of Vacaville
@@ -3881,8 +3871,9 @@
 55938 # Expressway Authority of Thailand
 55951 # Lembaga Hasil Dalam Negeri Malaysia
 56010 # Development Research Center Of The State Council
-56015 # China Sports Lottery Technology Development Co., Ltd
 56051 # Department of Water (WA)
+56084 # Optus Customer Network
+56104 # Optus Customer Network
 56105 # Department of Education and Training - Victoria
 56118 # OCSC
 56128 # Asian Development Bank
@@ -3947,9 +3938,9 @@
 57350 # European Maritime Safety Agency
 57366 # Islamic Republic of Iran Post PJSC
 57377 # LONDON BOROUGH OF MERTON
-57379 # RP SIA "Rigas Satiksme"
 57385 # Islamic Republic of Iran Post PJSC
 57386 # Islamic Republic of Iran Post PJSC
+57387 # Islamic Republic of Iran Post PJSC
 57431 # Neatliekamas Medicinas Palidzibas dienests
 57441 # Municipal Company "Kharkov Metropolitan"
 57445 # Administration of the President of Georgia
@@ -3970,20 +3961,14 @@
 57968 # Ministry of Foreign Affairs
 58031 # Government Communication Agency, republic of Abkhazia
 58035 # Urzad Miejski w Zabrzu
-58046 # The Ministry of Digital Transformation
+58046 # Ministry of the Interior and Public Administration
 58083 # Gemeente Zaanstad
 58125 # Trade Promotion Organization Of Iran
 58131 # Organization for Security and Co-operation in Europe
 58151 # National Library of Turkey
-58161 # Islamic Republic of Iran Post PJSC
-58168 # Islamic Republic of Iran Post PJSC
 58169 # Iran Grid Management Company (IGMC)
 58185 # Ministry of Justice of Georgia
-58200 # Islamic Republic of Iran Post PJSC
-58201 # Islamic Republic of Iran Post PJSC
-58248 # Islamic Republic of Iran Post PJSC
 58258 # FGAU "OK "Rublevo-Uspenskiy"
-58263 # Islamic Republic of Iran Post PJSC
 58282 # Statens IT
 58320 # Skogsstyrelsen
 58335 # Urzad Miejski w Slupsku
@@ -4020,6 +4005,7 @@
 59326 # DSO National Laboratories
 59361 # Dhaka Electric Supply Company Limited (DESCO)
 59383 # Office of Finance and Services T/A Department of Finance and Services (NSW)
+59399 # FAI Russian Maritime Register of Shipping
 59401 # Fondul de Garantare a Depozitelor in Sistemul Bancar
 59420 # Medical Information Analityc Center of Kirov Region, Public Company
 59503 # LEPL Digital Governance Agency
@@ -6042,6 +6028,7 @@
 218509 # Stadt Biel/Bienne
 218603 # IKT Nordhordland Kommunalt Oppgavefellesskap
 218657 # ADM General - Administracion General de la Comunidad Autonoma de Euskadi
+218719 # FAI Russian Maritime Register of Shipping
 218738 # Interstate Bank
 218756 # Kanton Zug
 218784 # Luxembourg House of Cybersecurity

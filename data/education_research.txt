@@ -1905,6 +1905,7 @@
 18378 # National Institute of Water and Atmospheric Research Ltd
 18394 # Universitas Pendidikan Indonesia
 18401 # DAEGU UNIVERSITY
+18414 # National Center for High-performance Computing
 18420 # National Central University
 18422 # Industrial Technology Research Institute
 18426 # National Applied Research Laboratories
@@ -1940,7 +1941,6 @@
 18818 # LSU Health Shreveport
 18838 # DeKalb County School District
 18857 # USD 231 Gardner Edgerton
-18932 # StepBroBD, Inc.
 18948 # New York Medical College
 18963 # MIDLAND ISD
 18967 # Goucher College
@@ -1985,7 +1985,6 @@
 19611 # Associação Antônio Vieira - Unisinos
 19616 # ACCESS
 19673 # LAKE FOREST COLLEGE
-19705 # NextEd Limited
 19718 # MCNC
 19737 # Royal Military College of Canada
 19742 # Fairfield-Suisun Unified School District
@@ -2089,7 +2088,6 @@
 21976 # NJEDge.Net, Inc.
 21984 # Fairfax County Public Schools
 21995 # Canadian Light Source Inc.
-22000 # ALLIANCE FOR ACADEMIC INTERNAL MEDICINE
 22050 # School District of Lancaster
 22063 # J. Paul Getty Trust
 22068 # Tyler Junior College
@@ -2234,7 +2232,6 @@
 23799 # National Defense Academy
 23803 # The University of Tokyo
 23807 # Ritsumeikan University
-23811 # JANOG59 Meeting
 23814 # WIDE Project
 23826 # Daido University
 23855 # Singapore Advanced Research and Education Network
@@ -2262,7 +2259,6 @@
 24101 # University of New England
 24152 # Computer Network Information Center of
 24167 # Academia Sinica
-24239 # TWD2 Education and Research Network
 24248 # Wakayama University
 24254 # Kyoto Sangyo University
 24260 # Board of trusty: Kinjo-Gakuen
@@ -2325,7 +2321,6 @@
 24686 # University of Pecs
 24839 # Universitatea Babes-Bolyai
 24848 # Kielce University of Technology
-24878 # Bibliotheca Alexandrina
 24922 # Hacettepe Universitesi
 25072 # Institutet for Rymdfysik
 25075 # SWPS UNIWERSYTET
@@ -2559,6 +2554,7 @@
 28563 # Instituto Nacional de Salud Pública
 28569 # Corporacion Universitaria para el Desarrollo de Internet, A.C.
 28571 # UNIVERSIDADE DE SAO PAULO
+28574 # CEPEL - CENTRO PESQUISAS DE ENERGIA ELETRICA
 28579 # Fundacao InoversaSul
 28601 # UNIVERSIDADE DO ESTADO DE SANTA CATARINA
 28614 # Fundacao Universidade Regional de Blumenau
@@ -2681,6 +2677,7 @@
 31060 # DOBA Fakulteta
 31145 # State Higher Educational Institution 'Precarpathian National University of Vasyl Stefanyk'
 31206 # National University Of Food Technologies
+31230 # Slovak University of Technology in Bratislava
 31248 # CINECA CONSORZIO INTERUNIVERSITARIO
 31249 # Instituto de Empresa, S.L.
 31344 # Joint Stock Company "State Scientific Center of the Russian Federation - Physical and Energy Institute named after A.I. Leipunsky"
@@ -2703,6 +2700,7 @@
 31848 # Deer Valley Unified School District #97
 31861 # West Texas A&M University
 31871 # Graceland University
+31878 # J. Craig Venter Institute, Inc.
 31886 # University of Guelph
 31921 # Malone University
 31930 # Ecole de technologie superieure
@@ -2848,7 +2846,6 @@
 33692 # Macalester College
 33703 # Hofstra University
 33726 # GENEVA COLLEGE
-33782 # Bibliotheca Alexandrina
 33819 # Federal State Budgetary Educational Institution of Higher Education "Vladivostok State University"
 33847 # Khalifa University
 33888 # Federal State Unitary Enterprise "State Scientific-research Institute of the Civil Aviation"
@@ -2942,6 +2939,7 @@
 36704 # Colorado School of Mines
 36719 # Mount Mercy University
 36748 # St. Edwards University
+36784 # SOCRATES
 36786 # Universite Laval
 36794 # META Solutions
 36831
@@ -2984,6 +2982,7 @@
 37528 # American International School Abuja
 37532 # Zambia Research and Education Network (ZAMREN)
 37568 # National University of Science and Technology
+37598 # Eb@le
 37608 # iRENALA
 37635 # Eduardo Mondlane University
 37661 # Nigerian Research and Education Network Limited by Guarantee
@@ -3035,7 +3034,6 @@
 38426 # KOREA RURAL ECONOMIC INSTITUTE
 38473 # New Zealand Institute for Bioeconomy Science Limited
 38479 # Landcare Research
-38492 # REANNZ Customer - Endace
 38545 # University of NSW Asia
 38585 # China University Internet Test Environment Project (CUTE)
 38589 # Education Network
@@ -3070,6 +3068,7 @@
 38906 # Otago Polytechnic.
 39031 # Khalifa University
 39131 # State Educational Institution of higher professional Education "Dagestan State University"
+39186 # SPb Scientific Center RAS
 39200 # Institute for Research in Fundamental Sciences
 39214 # Kyrgys Russian Slavic University named after First President of Russia B.N. Yeltsin
 39244 # Sanoma Schoologica B.V.
@@ -3101,6 +3100,7 @@
 40119 # Northern Alberta Institute of Technology
 40143 # University of Technology, Jamaica
 40149 # University of Bridgeport
+40150 # K12 Inc.
 40151 # Old Dominion University
 40159 # Princeton Public Schools
 40166 # Daemen University
@@ -3181,6 +3181,7 @@
 42506 # Palestine Polytechnic University (PPU)
 42594 # FUNDACJA UNIWERSYTETU IM. ADAMA MICKIEWICZA W POZNANIU
 42626 # ATATURK-UNIVERSITESI
+42850 # Yury Gugel
 42873 # Max-Planck-Gesellschaft zur Forderung der Wissenschaften e.V.
 42907 # Research Institute Of Petroleum Industry
 43030 # Tajik Academician Research and Educational Network Association
@@ -3188,7 +3189,6 @@
 43141 # Associazione SWISS INNOVATIVE ARTS & TECHNOLOGIES INSTITUTE (SIATI)
 43206 # Ternopil Ivan Pul'uj National Technical University
 43384 # State University of Intelligent Technologies and Telecommunications
-43470 # Slashme BV
 43475 # Science Technology Facilities Council
 43665 # Hogskolan i Jonkoping
 43703 # Scoala Nationala de Studii Politice si Administrative
@@ -3210,9 +3210,9 @@
 45081 # University of Science and Technology of China
 45131 # REANNZ Head Office
 45133 # Singapore Polytechnic
-45135 # Snap National Distributed
 45138 # Christchurch Polytechnic Institute
 45140 # Christ College Christchurch ASN
+45163 # TUI experiment
 45170 # Nepal Research and Education Network
 45209 # University of the Philippines, Los Banos Campus
 45213 # University of Southern Queensland,
@@ -3259,7 +3259,6 @@
 45984 # Dongnam Institute of Radiologycal Sciences
 46012 # Induk University
 46019 # Universitas Brawijaya
-46021 # Abi Ummi Corporation
 46042 # Gunadarma University
 46044 # Universitas Padjadjaran
 46047 # Politeknik Negeri Sriwijaya
@@ -3395,11 +3394,8 @@
 48568 # Haskoli Islands
 48665 # Bukovinian State Medical University
 48731 # FEDERAL STATE BUDGETARY EDUCATIONAL INSTITUTION OF HIGHER EDUCATION "VORONEZH STATE AGRARIAN UNIVERSITY NAMED AFTER EMPEROR PETER I"
-48752 # Volodymyr Chystiakov
 48811 # Atilim Universitesi
 48898 # Medical Science University Of Kashan
-49132 # Aaron Russell
-49134 # 10VPN Research Network LTD
 49228 # Hormozgan University Of Medical Sciences
 49339 # GOU VPO Yugra State University
 49365 # Universitatea Politehnica din Timisoara
@@ -3409,11 +3405,8 @@
 49554 # P.P.Shirshov Institute of Oceanology RAS
 49638 # Consorci de Serveis Universitaris de Catalunya
 49660 # FH Campus Wien
-49697 # Joey-Network
 49704 # PETASCALE SUPERCOMPUTER CONSORTIUM - BULGARIA - DZZD
-49752 # Hackerspace Brussels
 49792 # Amirkabir University of Technology
-49904 # Xiaodong Qi
 49929 # Federal State Autonomous Educational Institution of Higher Education "National Research Technological University "MISIS"
 49976 # Area di Ricerca Scientifica e Tecnologica di Trieste - Area Science Park
 50112 # Fondazione Ugo Bordoni
@@ -3421,13 +3414,11 @@
 50237 # The College of Management, Academic Studies, Founded by the Union Officials in Tel Aviv, Corporation for Public-Benefit Ltd.
 50276 # Federal State Budgetary Educational Institution of Higher Education "Russian University of Chemical Technology named after D.I. Mendeleev"
 50325 # Hetman Petro Sahaidachnyi National Army Academy
-50395 # Julian Lannert
 50433 # State educational institution of higher professional education "Tomsk State Pedagogical University"
 50483 # State Educational Insitution of Higher Professional Education Kazan State Technical University of A. N. Tupolev
 50502 # Kamchatka Branch, Geophysical Service, Russian Academy of Science
 50507 # Accademia Europea di Bolzano
 50517 # King Saud University
-50555 # Keaton Alexander Guger Lair
 50561 # Akademia Nauk Stosowanych w Elblagu
 50569 # Institute for Software Systems of National Academy of Sciences of Ukraine
 50595 # Hochschule RheinMain
@@ -3445,13 +3436,11 @@
 50999 # King Abdullah University of Science and Technology
 51039 # FSUE "RFNC - VNIITF named after Academ. E.I. Zababakhin"
 51073 # Aarhus Business College
-51103 # EDS SYSTEMS OU
 51172 # Kauno Technologijos Universitetas
 51181 # State educational institution for higher professional education SIBERIAN STATE AEROSPACE UNIVERSITY named after M.F.Reshetnev
 51182 # The United Arab Emirates University
 51350 # Fachhochschule Technikum Wien
 51352 # State Educational Institution of higher professional Education 'Vladimir State University'
-51391 # Tommy Bowditch
 51539 # The American University of Iraq-Sulaimani
 51562 # Federal Medical Research Center of Almazova
 51652 # National University of Life and Environmental Sciences of Ukraine
@@ -3466,7 +3455,6 @@
 52118 # State Autonomous Institution of Additional Professional Education of the Yaroslavl Region "Institute for Education Development"
 52146 # Federal State Autonomous Educational Institution of High Education National Research Nuclear University MEPhI
 52188 # Univerzitet "Sv. Kiril i Metodij"
-52192 # Hugo Blom
 52314 # Universidad Nacional del Noroeste de Buenos Aires (UNNOBA)
 52343 # UNIVERSIDAD UTE
 52378 # UNIVERSIDAD NACIONAL DE VILLA MARIA
@@ -3625,12 +3613,12 @@
 55027 # Independent School District 625
 55032 # The Jackson Laboratory
 55033 # University of the West Indies
+55038 # Internet2
 55111 # Calvert County
 55113 # University of Redlands
 55126 # High Performance Data Facility
 55133 # St. Croix Central School District
 55135 # High Performance Data Facility
-55168 # All Computers Are Brilliant, Inc.
 55181 # Keuka College
 55187 # Assumption University
 55194 # Bowling Green State University
@@ -3737,7 +3725,6 @@
 57686 # Company "Dobrobut" Association for Students, PhD Students and Doctors National Technical University
 57745 # Tarbiat Modares University
 57856 # MOU Lyceum N 1
-57859 # CERN - European Organization for Nuclear Research
 57867 # Federal State Budgetary Educational Institution of Higher Education "G.V. Plekhanov Russian University of Economics"
 57961 # RASH - Rrjeti Akademik Shqiptar
 58042 # State Educational Institution of Higher Vocational Education The Bonch-Bruevich Saint-Petersburg State University of Telecommunications
